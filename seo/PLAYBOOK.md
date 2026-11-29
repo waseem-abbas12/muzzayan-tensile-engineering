@@ -11,11 +11,14 @@ HARD RULES: no prices anywhere; no invented projects, numbers, clients or review
 - Extra sections/FAQs on existing pages: src/seo/guides.ts (GUIDES[path].sections / faqs).
 - Routes/sitemap/schema are automatic from those files.
 
-## Daily run (2 items max)
-1. Take the first 2 unchecked lines of seo/queue.md (skip items whose notes say "confirm" unless confirmed).
+## Daily run (4 items)
+1. Take the first 4 unchecked lines of seo/queue.md (skip items whose notes say "confirm" unless confirmed).
 2. Write each (article 700-1100 words; section 150-300 words; FAQs 2-3 lines each). Unique angle, local detail, no copying other pages.
 3. Run: npm ci (once) && npx tsc --noEmit -p . (ignore existing siteData.ts errors) && npm run build. Fix errors.
 4. Branch seo/YYYY-MM-DD, commit, push (git -c push.negotiate=true), open PR with gh, wait for Vercel status success, squash-merge.
 5. Mark queue lines [x] with date + URL; add 1 line to seo/log.md. Commit those in the same PR.
 6. If the queue has < 10 open items, append 10 new ones based on seo/keywords.md gaps and Search Console notes in seo/log.md.
 Token rules: don't read files you don't need; no web browsing unless a fact must be checked; keep replies to a 3-line summary.
+
+## Google listing photos (separate daily task, on Waseem's PC)
+Photos: C:\Users\HP\Pictures\MTE-Project-Photos\all (280 unique project photos). Up to 5 vetted photos per day are uploaded to the GBP; progress is tracked in uploaded.txt in the same folder.

@@ -1,0 +1,44 @@
+# Content queue (top = next). Mark done as [x] with date + URL.
+# Format: [ ] type | target keyword(s) | path | notes
+[ ] article | wall mounted car shade lahore, wall mounted shed | /blog/wall-mounted-car-shade-guide | narrow driveways, wall check, 5-10 marla
+[ ] article | pole parking shed, 4 post car shade | /blog/pole-parking-shed-guide | 2-post vs 4-post, farmhouses, lots
+[ ] article | car porch design pakistan, porch shade design | /blog/car-porch-shade-designs | elevations, DHA/Bahria rules
+[ ] article | tensile shade for restaurant rooftop lahore | /blog/restaurant-rooftop-tensile-shade | Gulberg/MM Alam, wind, rain
+[ ] article | hospital parking shade, hospital walkway canopy | /blog/hospital-parking-and-walkway-shades | patients, drop-off
+[ ] article | padel court shade cost factors pakistan | /blog/padel-court-roof-guide | span, height, lighting (no prices)
+[ ] article | swimming pool shade design pakistan | /blog/swimming-pool-shade-guide | chlorine, UV, privacy
+[ ] article | tensile marquee vs steel marquee hall | /blog/tensile-marquee-vs-steel-hall | wedding venues GT Road
+[ ] article | car shade in bahria town lahore rules | /blog/bahria-town-car-shade-guide | society approvals, designs
+[ ] article | car parking shade islamabad cda rules | /blog/car-shade-islamabad-cda-guide | sectors, setbacks
+[ ] article | hail proof car shade islamabad | /blog/hail-proof-car-shade-islamabad | slope, tension, fabric
+[ ] article | heat proof shade lahore summer | /blog/heat-proof-shade-lahore | reflectance, height, PVDF
+[ ] article | pvc fabric colours car shade | /blog/pvc-fabric-colours-guide | white/beige/grey heat effect
+[ ] article | tensile fabric replacement | /blog/tensile-fabric-replacement-guide | when to replace, re-tension
+[ ] article | car shade foundation design | /blog/car-shade-foundation-guide | footing, anchor bolts, wall fix
+[ ] article | galvanized vs painted steel shade frame | /blog/galvanized-vs-painted-steel-frame | rust, coastal Karachi
+[ ] article | dome shed, hyper shed, pyramid shade | /blog/tensile-shapes-explained | shapes, where each fits
+[ ] article | school canopy islamabad rawalpindi | /blog/school-shades-islamabad-rawalpindi | local angle of school guide
+[ ] article | mosque shed lahore | /blog/mosque-shed-lahore | local angle of mosque guide
+[ ] article | factory shed design lahore | /blog/factory-shed-design-lahore | span, cranes, ventilation
+[ ] article | cold storage shed pakistan | /blog/cold-storage-shed-guide | PU panels, insulation
+[ ] article | poultry shed design pakistan | /blog/poultry-shed-design-guide | confirm service with owner first
+[ ] article | sandwich panel roof vs ppgi sheet | /blog/sandwich-panel-vs-ppgi-roof | heat, cost factors
+[ ] article | shed extension existing factory | /blog/extend-existing-factory-shed | survey, connections
+[ ] article | car parking shade for offices plazas islamabad | /blog/commercial-parking-shades-islamabad | Blue Area, I-9
+[ ] article | car parking shade karachi coastal | /blog/car-shade-karachi-coastal-guide | corrosion, wind
+[ ] article | tensile shade vs concrete porch | /blog/tensile-vs-concrete-porch | cost factors, approvals
+[ ] article | car shade for SUV, double car shade size | /blog/double-car-shade-size-guide | widths, door space
+[ ] article | car shade monsoon maintenance | /blog/monsoon-shade-checklist | pre-monsoon checks
+[ ] article | tensile structure lifespan pvc vs pvdf | /blog/pvc-vs-pvdf-lifespan | grades, warranty in writing
+[ ] urdu   | کار پارکنگ شیڈ لاہور | /blog/car-parking-shade-lahore-urdu | rtl article, Urdu script
+[ ] urdu   | ٹینسائل شیڈ کیا ہے | /blog/tensile-shed-kya-hai-urdu | rtl article
+[ ] urdu   | انڈسٹریل شیڈ | /blog/industrial-shed-urdu | rtl article
+[ ] page   | car parking shades gulberg lahore | section on /car-parking-shades-lahore | add area section, not new page
+[ ] page   | car parking shades johar town | section on /car-parking-shades-lahore | add area section
+[ ] page   | car parking shades F-sectors islamabad | section on /car-parking-shades-islamabad | add area section
+[ ] page   | car parking shades DHA islamabad | section on /car-parking-shades-islamabad | add area section
+[ ] faq    | add 3 Roman Urdu FAQs | /industrial-sheds | guides.ts faqs
+[ ] faq    | add 3 Roman Urdu FAQs | /swimming-pool-shades | guides.ts
+[ ] faq    | add 3 Roman Urdu FAQs | /tensile-marquee-structures | guides.ts
+[ ] faq    | add 3 Roman Urdu FAQs | /padel-court-shades | guides.ts
+[ ] refresh| update dates + add 1 section | oldest blog article | keep content fresh

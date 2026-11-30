@@ -1,5 +1,6 @@
 # Run log (newest first)
 
+2026-11-30 (run 3): added area sections Gulberg + Johar Town on https://www.muzzayantensileengineering.com/car-parking-shades-lahore and F-sectors + DHA on https://www.muzzayantensileengineering.com/car-parking-shades-islamabad (competitor gap vs sztensile.com)
 2026-11-30 (run 2): added https://www.muzzayantensileengineering.com/blog/restaurant-rooftop-tensile-shade (+ link from /tensile-structures-lahore)
 2026-11-30 (run 2): added https://www.muzzayantensileengineering.com/blog/hospital-parking-and-walkway-shades (+ links from /swimming-pool-shades, /tensile-structures-islamabad)
 2026-11-30 (run 2): added https://www.muzzayantensileengineering.com/blog/padel-court-roof-guide (+ link from /padel-court-shades)

@@ -87,6 +87,28 @@ export const GUIDES: Record<string, PageGuideDef> = {
         links: [{ label: 'How to choose a tensile shade company', href: '/blog/how-to-choose-a-tensile-shade-company' }],
       },
 
+      {
+        h2: 'Car parking shades in Gulberg, Lahore',
+        paras: [
+          'Gulberg mixes old kanal houses, newer apartments and busy commercial strips like MM Alam Road and Main Boulevard. Houses here often have a wide front lawn but a short driveway behind a high boundary wall, so a cantilever shade that stands at the back, or a wall mounted shade fixed to a strong boundary wall, keeps the gate area clear. For offices and restaurants on the commercial roads, parking is usually in front of the building, where long cantilever runs cover several cars without poles in the way of doors.',
+          'Many Gulberg owners want the shade to match the elevation of the house, so we offer white, off-white and grey fabric with a clean, painted steel frame. We check the boundary wall, setbacks and underground lines during the free survey before any design is fixed.',
+        ],
+        links: [
+          { label: 'Wall mounted car shade guide', href: '/blog/wall-mounted-car-shade-guide' },
+          { label: 'Restaurant rooftop shade guide', href: '/blog/restaurant-rooftop-tensile-shade' },
+        ],
+      },
+      {
+        h2: 'Car parking shades in Johar Town, Lahore',
+        paras: [
+          'Johar Town has a lot of 5, 10 and 1-kanal houses on fairly narrow plots, plus plazas and hospitals along the main boulevards. On a 5 or 10 marla house, the driveway is often only one car wide, so the choice is usually between a wall mounted shade and a compact 2-post shade that leaves room to open both doors. A light colour helps here because houses are close together and the shade is close to bedroom windows.',
+          'We have also worked on commercial projects in Johar Town, including the tensile entrance canopy at Emporium Plaza. For plazas, the same cantilever and walkway systems can cover visitor parking and the path to the entrance.',
+        ],
+        links: [
+          { label: 'Car shade size guide', href: '/blog/car-parking-shade-size-guide' },
+          { label: 'Pole parking shed: 2-post vs 4-post', href: '/blog/pole-parking-shed-guide' },
+        ],
+      },
     ],
     faqs: [
       {
@@ -157,6 +179,28 @@ export const GUIDES: Record<string, PageGuideDef> = {
         links: [{ label: 'DHA, LDA and CDA approval guide', href: '/blog/car-shade-approval-dha-lda-cda' }],
       },
 
+      {
+        h2: 'Car parking shades in the F-sectors, Islamabad',
+        paras: [
+          'Houses in F-6, F-7, F-8, F-10 and F-11 usually sit on large plots with green frontages, and CDA rules on frontage and setbacks matter. A cantilever or arch cantilever shade placed inside the boundary keeps the front clear and suits the clean look of these sectors. One of our own projects is an arch cantilever driveway canopy in F-7/2.',
+          'The F-sectors get heavy monsoon rain and occasional hail, so we keep a clear slope on the fabric and high tension so water and hailstones run off instead of collecting. The fabric is waterproof coated PVC or PVDF in a light colour.',
+        ],
+        links: [
+          { label: 'Car shade approval: DHA, LDA, CDA', href: '/blog/car-shade-approval-dha-lda-cda' },
+          { label: 'Cantilever car parking shades', href: '/cantilever-car-parking-shades' },
+        ],
+      },
+      {
+        h2: 'Car parking shades in DHA Islamabad',
+        paras: [
+          'DHA Islamabad phases have newer houses with planned driveways and society rules about what can be built in front of the house. Before starting we check the society’s current requirements with the owner, and design the shade to stay within the plot line. Two-car cantilever shades and wall mounted shades are the most common choices for DHA houses, because they keep the driveway open and look neat from the street.',
+          'For commercial areas and society markets, longer runs of cantilever or 4-post shades cover rows of cars. Our Islamabad workshop in G-12/4 handles the survey, fabrication and installation.',
+        ],
+        links: [
+          { label: 'Double car shade size guide', href: '/blog/car-parking-shade-size-guide' },
+          { label: 'Hail and storm resistance', href: '/blog/can-tensile-shades-survive-storms' },
+        ],
+      },
     ],
     faqs: [
       {

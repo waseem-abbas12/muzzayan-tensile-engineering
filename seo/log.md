@@ -1,3 +1,7 @@
 # Run log (newest first)
 
+2026-11-30 (run 2): added https://www.muzzayantensileengineering.com/blog/restaurant-rooftop-tensile-shade (+ link from /tensile-structures-lahore)
+2026-11-30 (run 2): added https://www.muzzayantensileengineering.com/blog/hospital-parking-and-walkway-shades (+ links from /swimming-pool-shades, /tensile-structures-islamabad)
+2026-11-30 (run 2): added https://www.muzzayantensileengineering.com/blog/padel-court-roof-guide (+ link from /padel-court-shades)
+2026-11-30 (run 2): added https://www.muzzayantensileengineering.com/blog/swimming-pool-shade-guide (+ links from /swimming-pool-shades, /tensile-structures-islamabad)
 2026-11-30: added /blog/wall-mounted-car-shade-guide, /blog/pole-parking-shed-guide, /blog/car-porch-shade-designs, /blog/heat-proof-shade-lahore (+ blog index links)

@@ -541,7 +541,7 @@ export const ARTICLES: TopicDef[] = [
     key: 'blog-urdu-price',
     path: '/blog/car-parking-shade-price-urdu',
     label: 'کار پارکنگ شیڈ کی قیمت',
-    title: 'کار پارکنگ شیڈ کی قیمت کیسے طے ہوتی ہے؟ لاہور اور اسلام آباد | MTE',
+    title: 'کار پارکنگ شیڈ کی قیمت کیسے طے ہوتی ہے؟ لاہور، اسلام آباد | MTE',
     description:
       'لاہور، اسلام آباد اور راولپنڈی میں کار پارکنگ شیڈ کی قیمت کن چیزوں پر منحصر ہے — کپڑا، سائز، سٹیل اور جگہ — اور مفت تحریری قیمت کیسے لیں۔',
     eyebrow: 'رہنمائی · قیمت',
@@ -599,7 +599,7 @@ export const ARTICLES: TopicDef[] = [
     key: 'blog-mosque',
     path: '/blog/mosque-shade-guide',
     label: 'Mosque Shade Guide',
-    title: 'Mosque Shade (Sahn Shed) Guide for Pakistan: Designs & Fabric | MTE',
+    title: 'Mosque Shade (Sahn Shed) Guide: Designs & Fabric | MTE',
     description:
       'How to shade a mosque courtyard in Pakistan: tensile vs steel sheet, height, ventilation, rain, Jumma and Eid crowds, and what to ask a contractor.',
     eyebrow: 'Guide · Mosques',
@@ -681,9 +681,9 @@ export const ARTICLES: TopicDef[] = [
     key: 'blog-school',
     path: '/blog/school-shade-structures-guide',
     label: 'School Shade Guide',
-    title: 'School Shade Structures in Pakistan: Assembly, Play Area & Pick-up | MTE',
+    title: 'School Shade Structures: Assembly, Play Area & Pick-up | MTE',
     description:
-      'Shade for school assembly grounds, play areas, canteens and pick-up points in Pakistan: which fabric, how high, safety points and planning around exams and holidays.',
+      'Shade for school assembly grounds, play areas, canteens and pick-up points: which fabric, how high, safety and planning around exams and holidays.',
     eyebrow: 'Guide · Schools',
     h1: 'School Shade Structures: A Practical Guide for Pakistani Schools',
     lead: 'Schools in Pakistan mostly need shade in four places: the assembly ground, play areas, the canteen and the gate where parents wait. Breathable HDPE shade cloth suits play areas, while waterproof coated PVC suits assembly grounds, walkways and pick-up points that must stay dry.',
@@ -856,7 +856,7 @@ export const ARTICLES: TopicDef[] = [
     key: 'blog-wall-mounted',
     path: '/blog/wall-mounted-car-shade-guide',
     label: 'Wall Mounted Car Shade Guide',
-    title: 'Wall Mounted Car Shade in Lahore & Islamabad: Complete Guide | MTE',
+    title: 'Wall Mounted Car Shade in Lahore & Islamabad: Guide | MTE',
     description:
       'Wall mounted car shades for narrow driveways and 5–10 marla houses in Lahore and Islamabad: when they work, wall checks, fabric, drainage and approvals.',
     eyebrow: 'Guide · Car parking shades',
@@ -1017,7 +1017,7 @@ export const ARTICLES: TopicDef[] = [
     label: 'Car Porch Shade Designs',
     title: 'Car Porch Shade Designs for Pakistani Homes (DHA, Bahria) | MTE',
     description:
-      'Car porch shade designs for Pakistani houses: wall mounted, cantilever, arch, sail and pyramid styles, matching the elevation, colours and society rules in DHA and Bahria.',
+      'Car porch shade designs for Pakistani houses: wall mounted, cantilever, arch, sail and pyramid styles, matched to the elevation, colours and DHA/Bahria rules.',
     eyebrow: 'Guide · Car porch shades',
     h1: 'Car Porch Shade Designs for Pakistani Homes',
     lead: 'A car porch shade should protect the car and also suit the front of the house. The right design depends on the driveway width, the house elevation and the society rules. These are the designs we build most often for homes in Lahore, Islamabad and Rawalpindi.',
@@ -1088,7 +1088,7 @@ export const ARTICLES: TopicDef[] = [
     key: 'blog-heat-proof',
     path: '/blog/heat-proof-shade-lahore',
     label: 'Heat Proof Shade for Lahore Summer',
-    title: 'Heat Proof Shade for Lahore Summer: What Actually Keeps It Cool | MTE',
+    title: 'Heat Proof Shade for Lahore Summer: What Keeps It Cool | MTE',
     description:
       'What makes a car or courtyard shade truly heat proof in Lahore’s summer: fabric type, colour, height, air gap and orientation, explained simply.',
     eyebrow: 'Guide · Tensile shades',

@@ -144,7 +144,7 @@ export const TOPICS: TopicDef[] = [
     label: 'DHA Lahore',
     title: 'Car Parking Shades in DHA Lahore | Cantilever & Porch | MTE',
     description:
-      'Cantilever car parking and porch shades for DHA Lahore Phase 1–9 & Raya, designed to DHA setback and height rules. Lahore workshop on Ferozepur Road. Free survey.',
+      'Cantilever car parking and porch shades for DHA Lahore Phase 1–9 & Raya, designed to DHA setback and height rules. Ferozepur Road workshop. Free survey.',
     eyebrow: 'DHA Lahore · Phase 1–9 & Raya',
     h1: 'Car Parking Shades in DHA Lahore',
     lead: `${company.name} designs and installs cantilever car parking shades, porch canopies and driveway shades for homes and commercial buildings across DHA Lahore Phase 1–9 and Raya. Our Lahore workshop is on Ferozepur Road, so site surveys in DHA are free and quick.`,
@@ -184,7 +184,7 @@ export const TOPICS: TopicDef[] = [
     label: 'Car Parking Shades',
     title: 'Car Parking Shades in Pakistan | Cantilever & Tensile | MTE',
     description:
-      'Cantilever, pole parking, wall mounted, porch and commercial car parking shades in Lahore, Islamabad, Rawalpindi and Karachi. Heat proof, waterproof fabric. Free survey.',
+      'Cantilever, pole parking, wall mounted, porch and commercial car parking shades in Lahore, Islamabad, Rawalpindi and Karachi. Heat proof, waterproof fabric.',
     eyebrow: 'Car parking shades',
     h1: 'Car Parking Shades in Pakistan',
     lead: `${company.name} designs, fabricates and installs car parking shades for homes, offices, plazas, hospitals and government buildings across Pakistan — from single-car porch shades to multi-bay cantilever canopies.`,
@@ -300,7 +300,7 @@ export const MORE_TOPICS: TopicDef[] = [
     label: 'Car Porch Shades',
     title: 'Car Porch, Garage & Wall Mounted Shades | Lahore & Islamabad',
     description:
-      'Tensile car porch shades for 1–4 cars: cantilever or post-supported, HDPE, PVC or PVDF fabric, galvanized steel. Waterproof, heat proof fabric and a free site survey.',
+      'Tensile car porch shades for 1–4 cars: cantilever or post-supported, HDPE, PVC or PVDF fabric, galvanized steel. Waterproof and heat proof.',
     eyebrow: 'Residential car porch',
     h1: 'Car Porch Shades for Homes',
     lead: `A car porch shade from ${company.name} keeps one to four cars out of the sun and rain with a tensile fabric roof on a galvanized steel frame. For most homes we recommend a cantilever design, so no front poles block the gate or car doors; HDPE shade cloth suits budget porches and German Mehler PVC or PVDF suits waterproof, long-life porches.`,
@@ -402,7 +402,7 @@ export const MORE_TOPICS: TopicDef[] = [
     label: 'PVC Fabric Shades',
     title: 'PVC Fabric Shades & PVC Tensile Sheds in Lahore & Islamabad | MTE',
     description:
-      'PVC tensile fabric shades and sheds for car parking, porches, schools, mosques and plazas in Lahore and Islamabad. Heat proof, waterproof fabric, own workshops. Free survey.',
+      'PVC tensile fabric shades and sheds for car parking, porches, schools, mosques and plazas in Lahore and Islamabad. Heat proof, waterproof, own workshops.',
     eyebrow: 'PVC tensile fabric',
     h1: 'PVC Fabric Shades and PVC Tensile Sheds',
     lead: `A PVC fabric shade is a coated polyester fabric stretched over a steel frame. It is waterproof, reflects most of the sun’s heat and stays quiet in rain, which is why it is the most popular choice for car parking sheds, porches and courtyards in Pakistan. ${company.name} fabricates PVC tensile sheds at its own workshops in Lahore (Ferozepur Road) and Islamabad (G-12/4) and installs them across Pakistan.`,

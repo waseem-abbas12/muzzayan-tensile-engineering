@@ -851,4 +851,311 @@ export const ARTICLES: TopicDef[] = [
       },
     ],
   },
+  // 15 ─────────────────────────────────────────────────────────────
+  {
+    key: 'blog-wall-mounted',
+    path: '/blog/wall-mounted-car-shade-guide',
+    label: 'Wall Mounted Car Shade Guide',
+    title: 'Wall Mounted Car Shade in Lahore & Islamabad: Complete Guide | MTE',
+    description:
+      'Wall mounted car shades for narrow driveways and 5–10 marla houses in Lahore and Islamabad: when they work, wall checks, fabric, drainage and approvals.',
+    eyebrow: 'Guide · Car parking shades',
+    h1: 'Wall Mounted Car Shade: The Complete Guide',
+    lead: 'A wall mounted car shade (also called a wall fixed porch shade or garage shade) is fixed to your boundary or house wall on one side, so it needs few or no columns in the driveway. It is the most popular option for 5, 7 and 10 marla houses in Lahore and Islamabad where every foot of driveway counts.',
+    ogImage: '/images/project_residence_porch.jpg',
+    breadcrumbParent: ['/blog', 'Blog'],
+    article: { published: '2026-11-30', updated: '2026-11-30', readMins: 6 },
+    blocks: [
+      {
+        kind: 'section',
+        h2: 'When a wall mounted shade is the right choice',
+        items: [
+          'Narrow driveways where columns would block car doors.',
+          'Houses with a strong boundary wall or house wall along the parking.',
+          'Owners who want a clean look with no posts in the middle of the porch.',
+          'One or two cars parked side by side along the wall.',
+        ],
+      },
+      {
+        kind: 'section',
+        h2: 'Check the wall first',
+        paras: [
+          'A tensile shade pulls on its fixing points, especially in wind. The wall must be solid brick or RCC with enough thickness and a proper foundation. Thin partition walls, cracked walls or walls with damp are not used as the main support. During the free site survey our engineer checks the wall and, where needed, adds a steel back-frame or a slim column so the load does not go only into the brickwork.',
+        ],
+      },
+      {
+        kind: 'section',
+        h2: 'Fabric and frame',
+        items: [
+          'International grade PVC/PVDF coated fabric: heat proof and waterproof, with UV protection.',
+          'Steel brackets and arms, painted or galvanized against rust.',
+          'Light colours (white, beige, light grey) keep the car and porch cooler in Lahore’s summer.',
+          'A slope built into the design so rain runs off and does not pond.',
+        ],
+      },
+      {
+        kind: 'section',
+        h2: 'Rain water and neighbours',
+        paras: [
+          'Plan where the water goes. The slope should drop rain into your own drain or lawn, never onto the neighbour’s wall or the street. A gutter can be added along the low edge.',
+        ],
+      },
+      {
+        kind: 'section',
+        h2: 'Approvals',
+        paras: [
+          'In DHA, Bahria Town and most societies a light porch shade inside your boundary is usually allowed, but rules differ by society. Check before work starts; see our approval guide below.',
+          `Call or WhatsApp ${phone} for a free site survey in Lahore, Islamabad or Rawalpindi.`,
+        ],
+      },
+      {
+        kind: 'links',
+        h2: 'Related',
+        links: [
+          ['/car-porch-shades', 'Car porch, garage & wall mounted shades'],
+          ['/car-parking-shades-lahore', 'Car parking shades in Lahore'],
+          ['/car-parking-shades-islamabad', 'Car parking shades in Islamabad'],
+          ['/cantilever-car-parking-shades', 'Cantilever car parking shades'],
+          ['/blog/car-shade-approval-dha-lda-cda', 'Do you need DHA, LDA or CDA approval?'],
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: 'Wall mounted car shade kis deewar par lag sakta hai?',
+        answer:
+          'Mazboot brick ya RCC deewar par jis ki foundation theek ho. Kamzor ya darar wali deewar par hum steel back-frame ya patla column laga kar load usay dete hain. Site survey mein engineer deewar check karta hai.',
+      },
+      {
+        question: 'Kya 5 marla ghar mein wall mounted shade lag sakta hai?',
+        answer:
+          'Ji haan. Choti driveway ke liye yahi sab se behtar option hai kyun ke beech mein column nahi aata aur gaari ke darwaze aaram se khulte hain.',
+      },
+      {
+        question: 'Is wall mounted shade waterproof?',
+        answer:
+          'Yes. We use international grade PVC/PVDF fabric that is waterproof and heat proof, and the shade is designed with a slope so rain runs off.',
+      },
+    ],
+  },
+  // 16 ─────────────────────────────────────────────────────────────
+  {
+    key: 'blog-pole-shed',
+    path: '/blog/pole-parking-shed-guide',
+    label: 'Pole Parking Shed Guide',
+    title: 'Pole Parking Shed: 2-Post vs 4-Post Car Shades in Pakistan | MTE',
+    description:
+      'Pole (post) parking sheds explained: 2-post vs 4-post car shades, where each fits, foundations and wind, for homes, farmhouses and parking lots in Pakistan.',
+    eyebrow: 'Guide · Car parking shades',
+    h1: 'Pole Parking Shed: 2-Post vs 4-Post Car Shades',
+    lead: 'A pole parking shed is a car shade that stands on its own steel posts instead of hanging from a wall. It can go anywhere: an open lawn, a farmhouse, an office lot or a society parking. The main choice is how many posts: 2-post (cantilever style) or 4-post.',
+    ogImage: '/images/project_cantilever_parking.jpg',
+    breadcrumbParent: ['/blog', 'Blog'],
+    article: { published: '2026-11-30', updated: '2026-11-30', readMins: 6 },
+    blocks: [
+      {
+        kind: 'section',
+        h2: '4-post shade',
+        paras: [
+          'Four posts at the corners make the most stable and simple structure. It suits open areas where posts do not get in the way: farmhouses, schools, lawns and parking lots with wide bays. It is also the easiest design to extend for more cars.',
+        ],
+      },
+      {
+        kind: 'section',
+        h2: '2-post (cantilever) shade',
+        paras: [
+          'Posts stand on one side only and the roof reaches out over the cars. Nothing blocks the front, so cars drive in and doors open freely. It needs heavier foundations and steel because the posts carry a bending load, but in busy lots and offices it is usually worth it.',
+        ],
+      },
+      {
+        kind: 'section',
+        h2: 'Which one should you choose?',
+        items: [
+          'Lots of open space and lowest steel: 4-post.',
+          'Tight bays, busy traffic, no posts in front: 2-post cantilever.',
+          'Rows of cars in a commercial lot: double-side cantilever (posts in the middle, cars on both sides).',
+          'Against a strong wall: consider a wall mounted shade instead.',
+        ],
+      },
+      {
+        kind: 'section',
+        h2: 'Foundations and wind',
+        paras: [
+          'Each post sits on a concrete footing with anchor bolts. Footing size depends on the soil, height and wind exposure. Islamabad and open farmhouse sites see stronger wind and hail, so the fabric tension and slope are designed for it.',
+          `Call or WhatsApp ${phone} for a free site survey and a design that fits your space.`,
+        ],
+      },
+      {
+        kind: 'links',
+        h2: 'Related',
+        links: [
+          ['/cantilever-car-parking-shades', 'Cantilever car parking shades'],
+          ['/car-parking-shades', 'Car parking shades in Pakistan'],
+          ['/blog/car-parking-shade-designs-pakistan', 'Car parking shade designs: 7 types'],
+          ['/blog/car-parking-shade-size-guide', 'Car parking shade size guide'],
+          ['/blog/can-tensile-shades-survive-storms', 'Can tensile shades survive storms and hail?'],
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: '2 pole aur 4 pole parking shed mein kya farq hai?',
+        answer:
+          '4 pole shade kone par chaar column par khara hota hai, simple aur mazboot. 2 pole (cantilever) mein column sirf ek taraf hote hain, aage ka hissa khula rehta hai is liye gaari aaram se andar jati hai.',
+      },
+      {
+        question: 'Can a pole parking shed be extended later?',
+        answer:
+          'Yes. 4-post and double-side cantilever designs are easy to extend by adding more bays.',
+      },
+    ],
+  },
+  // 17 ─────────────────────────────────────────────────────────────
+  {
+    key: 'blog-porch-designs',
+    path: '/blog/car-porch-shade-designs',
+    label: 'Car Porch Shade Designs',
+    title: 'Car Porch Shade Designs for Pakistani Homes (DHA, Bahria) | MTE',
+    description:
+      'Car porch shade designs for Pakistani houses: wall mounted, cantilever, arch, sail and pyramid styles, matching the elevation, colours and society rules in DHA and Bahria.',
+    eyebrow: 'Guide · Car porch shades',
+    h1: 'Car Porch Shade Designs for Pakistani Homes',
+    lead: 'A car porch shade should protect the car and also suit the front of the house. The right design depends on the driveway width, the house elevation and the society rules. These are the designs we build most often for homes in Lahore, Islamabad and Rawalpindi.',
+    ogImage: '/images/luxury_car_parking.jpg',
+    breadcrumbParent: ['/blog', 'Blog'],
+    article: { published: '2026-11-30', updated: '2026-11-30', readMins: 6 },
+    blocks: [
+      {
+        kind: 'section',
+        h2: 'Popular porch shade designs',
+        items: [
+          'Wall mounted: fixed to the house or boundary wall, no posts in the driveway.',
+          'Cantilever: posts on one side, roof reaching over the cars.',
+          'Arch (curved) shade: soft curved top that suits modern elevations.',
+          'Sail / hyper shade: angled fabric sails for a modern, architectural look.',
+          'Pyramid shade: a neat peaked roof, good for single cars and gate entries.',
+        ],
+      },
+      {
+        kind: 'section',
+        h2: 'Match the house elevation',
+        paras: [
+          'Modern box-style houses look best with clean straight lines or sails in white or grey. Spanish and classic elevations often suit an arch or pyramid shade in beige or off-white. We prepare the design with the elevation in mind before fabrication starts.',
+        ],
+      },
+      {
+        kind: 'section',
+        h2: 'Colours and heat',
+        paras: [
+          'Light colours reflect more sun and keep the porch cooler; darker colours hide dust but run warmer. Fabric is international grade, heat proof and waterproof.',
+        ],
+      },
+      {
+        kind: 'section',
+        h2: 'Society rules in DHA and Bahria Town',
+        paras: [
+          'Most societies allow a light porch shade inside your boundary, but height, projection and colour rules can apply. Check your society’s by-laws before installation.',
+          `Call or WhatsApp ${phone} for a free design visit.`,
+        ],
+      },
+      {
+        kind: 'links',
+        h2: 'Related',
+        links: [
+          ['/car-porch-shades', 'Car porch, garage & wall mounted shades'],
+          ['/car-parking-shades-dha-lahore', 'Car parking shades in DHA Lahore'],
+          ['/car-parking-shades-bahria-town', 'Car parking shades in Bahria Town'],
+          ['/blog/wall-mounted-car-shade-guide', 'Wall mounted car shade guide'],
+          ['/blog/car-shade-approval-dha-lda-cda', 'DHA, LDA or CDA approval'],
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: 'Ghar ke porch ke liye kaun sa shade design behtar hai?',
+        answer:
+          'Choti driveway ke liye wall mounted, khuli jagah ke liye cantilever ya 4 pole, aur modern ghar ke liye sail ya arch design. Engineer site dekh kar design tay karta hai.',
+      },
+      {
+        question: 'Porch shade ka kaun sa rang garmi kam karta hai?',
+        answer:
+          'Safaid, beige ya light grey jaise halke rang dhoop zyada wapas karte hain aur porch thanda rehta hai.',
+      },
+    ],
+  },
+  // 18 ─────────────────────────────────────────────────────────────
+  {
+    key: 'blog-heat-proof',
+    path: '/blog/heat-proof-shade-lahore',
+    label: 'Heat Proof Shade for Lahore Summer',
+    title: 'Heat Proof Shade for Lahore Summer: What Actually Keeps It Cool | MTE',
+    description:
+      'What makes a car or courtyard shade truly heat proof in Lahore’s summer: fabric type, colour, height, air gap and orientation, explained simply.',
+    eyebrow: 'Guide · Tensile shades',
+    h1: 'Heat Proof Shade for Lahore Summer',
+    lead: 'In Lahore’s June heat a parked car can become dangerously hot inside. A good shade cuts that heat a lot, but only if it is designed for it. "Heat proof" depends on five things: the fabric, its colour, the height, air flow and the direction the shade faces.',
+    ogImage: '/images/luxury_car_parking.jpg',
+    breadcrumbParent: ['/blog', 'Blog'],
+    article: { published: '2026-11-30', updated: '2026-11-30', readMins: 5 },
+    blocks: [
+      {
+        kind: 'section',
+        h2: '1. Fabric',
+        paras: [
+          'International grade PVC or PVDF coated fabric blocks UV and reflects heat. Cheap tarpaulin or thin sheet fades and heats up fast. Fibreglass and metal sheets get hot themselves and radiate heat down onto the car.',
+        ],
+      },
+      {
+        kind: 'section',
+        h2: '2. Colour',
+        paras: [
+          'White and light colours reflect much more sunlight than dark colours. For pure heat performance, choose white, off-white or light grey.',
+        ],
+      },
+      {
+        kind: 'section',
+        h2: '3. Height and air gap',
+        paras: [
+          'A shade set a little higher lets hot air escape from underneath. Very low shades trap heat close to the car roof.',
+        ],
+      },
+      {
+        kind: 'section',
+        h2: '4. Orientation',
+        paras: [
+          'The afternoon sun in Lahore comes from the west. The shade should extend enough on the west side so the car stays covered at 3–5 pm, the hottest time.',
+        ],
+      },
+      {
+        kind: 'section',
+        h2: '5. Heat proof and waterproof together',
+        paras: [
+          'The same coated fabric also keeps out monsoon rain, so one shade covers both seasons.',
+          `Call or WhatsApp ${phone} for a free site survey in Lahore.`,
+        ],
+      },
+      {
+        kind: 'links',
+        h2: 'Related',
+        links: [
+          ['/car-parking-shades-lahore', 'Car parking shades in Lahore'],
+          ['/pvc-fabric-shades', 'PVC fabric shades'],
+          ['/blog/tensile-vs-fiberglass-vs-polycarbonate-shades', 'Tensile vs fiberglass vs polycarbonate'],
+          ['/tensile-structures-lahore', 'Tensile structures in Lahore'],
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: 'Kya tensile shade waqai heat proof hota hai?',
+        answer:
+          'Ji haan, agar international grade PVC/PVDF fabric, halka rang aur sahi height ho. Ye UV rokta hai aur dhoop wapas karta hai, fiberglass ki tarah khud garam ho kar neeche garmi nahi phenkta.',
+      },
+      {
+        question: 'Lahore mein shade ki direction kaisi honi chahiye?',
+        answer:
+          'Dopehar ke baad dhoop maghrib (west) se aati hai, is liye shade west ki taraf itna nikla ho ke 3 se 5 baje bhi gaari dhaki rahe.',
+      },
+    ],
+  },
 ];

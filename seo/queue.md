@@ -33,10 +33,10 @@
 [ ] urdu   | کار پارکنگ شیڈ لاہور | /blog/car-parking-shade-lahore-urdu | rtl article, Urdu script
 [ ] urdu   | ٹینسائل شیڈ کیا ہے | /blog/tensile-shed-kya-hai-urdu | rtl article
 [ ] urdu   | انڈسٹریل شیڈ | /blog/industrial-shed-urdu | rtl article
-[ ] page   | car parking shades gulberg lahore | section on /car-parking-shades-lahore | add area section, not new page
-[ ] page   | car parking shades johar town | section on /car-parking-shades-lahore | add area section
-[ ] page   | car parking shades F-sectors islamabad | section on /car-parking-shades-islamabad | add area section
-[ ] page   | car parking shades DHA islamabad | section on /car-parking-shades-islamabad | add area section
+[x] 2026-11-30 page   | car parking shades gulberg lahore | section on /car-parking-shades-lahore | add area section, not new page
+[x] 2026-11-30 page   | car parking shades johar town | section on /car-parking-shades-lahore | add area section
+[x] 2026-11-30 page   | car parking shades F-sectors islamabad | section on /car-parking-shades-islamabad | add area section
+[x] 2026-11-30 page   | car parking shades DHA islamabad | section on /car-parking-shades-islamabad | add area section
 [ ] faq    | add 3 Roman Urdu FAQs | /industrial-sheds | guides.ts faqs
 [ ] faq    | add 3 Roman Urdu FAQs | /swimming-pool-shades | guides.ts
 [ ] faq    | add 3 Roman Urdu FAQs | /tensile-marquee-structures | guides.ts

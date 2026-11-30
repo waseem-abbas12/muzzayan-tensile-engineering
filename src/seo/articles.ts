@@ -1158,4 +1158,422 @@ export const ARTICLES: TopicDef[] = [
       },
     ],
   },
+  // 19 ─────────────────────────────────────────────────────────────
+  {
+    key: 'blog-restaurant-rooftop',
+    path: '/blog/restaurant-rooftop-tensile-shade',
+    label: 'Restaurant Rooftop Tensile Shade in Lahore',
+    title: 'Restaurant Rooftop Tensile Shade in Lahore: Planning Guide | MTE',
+    description:
+      'Planning a tensile shade for a rooftop restaurant or cafe in Lahore: roof checks, wind, rain drainage, shapes, lighting and kitchen smoke. Free site survey.',
+    eyebrow: 'Guide · Restaurants & cafes',
+    h1: 'Restaurant Rooftop Tensile Shade in Lahore',
+    lead: 'Rooftop seating is one of the best things a Lahore restaurant can offer, from Gulberg and MM Alam Road to Johar Town and DHA. But for half the year the roof is too hot by day, and in the monsoon a single shower empties it. A properly engineered tensile shade keeps the roof usable through both, and it becomes part of the restaurant’s look. This guide covers what to check before you build one.',
+    ogImage: '/images/commercial.jpg',
+    breadcrumbParent: ['/blog', 'Blog'],
+    article: { published: '2026-11-30', updated: '2026-11-30', readMins: 6 },
+    blocks: [
+      {
+        kind: 'section',
+        h2: 'Start with the roof itself',
+        paras: [
+          'A rooftop shade is only as safe as the slab and columns it sits on. Before any design, an engineer should look at where the building’s columns and beams are, the condition of the slab, the parapet height and whether there is waterproofing that must not be damaged.',
+          'Most rooftop shades stand on steel columns placed over existing columns or beams, bolted to base plates or tied into the parapet. Drilling at random into a thin slab is how leaks and cracks start. During our free site survey Engr. Shaukat Rauf’s team marks the safe fixing points first and then plans the shade around them, not the other way round.',
+        ],
+      },
+      {
+        kind: 'section',
+        h2: 'Wind is the main design load on a roof',
+        paras: [
+          'Wind is stronger at the top of a building than at ground level, and Lahore’s pre-monsoon storms can be sudden and violent. A rooftop membrane catches that wind like a sail, so the steel, the fixings and the fabric tension all have to be designed for uplift, not just for the fabric’s weight.',
+          'Good practice on a roof includes:',
+        ],
+        items: [
+          'Steel sized for wind uplift, with proper base plates and anchor bolts.',
+          'Fabric tensioned firmly so it does not flap; a loose membrane wears out fast and is noisy for diners.',
+          'Open sides or gaps where possible so wind can pass through instead of building pressure underneath.',
+          'No temporary tarpaulin or thin sheet extensions tied on later.',
+        ],
+      },
+      {
+        kind: 'section',
+        h2: 'Rain: where does the water go?',
+        paras: [
+          'A waterproof PVC or PVDF membrane keeps diners dry, but the rain it collects has to go somewhere. On a roof that means planning slopes so water drains to the corners and into existing roof drains or gutters, not onto the neighbour’s roof or the street below, and never pooling on the fabric.',
+          'Flat fabric holds water and sags. Shapes with a clear fall, such as a hyper (twisted) sail, a cone or a barrel vault, shed rain naturally and also look more striking.',
+        ],
+      },
+      {
+        kind: 'section',
+        h2: 'Choosing a shape that suits the restaurant',
+        items: [
+          'Hyper sails: angled, modern and good for irregular roofs; several sails can overlap at different heights.',
+          'Cone or pyramid: a strong centrepiece over a lounge or bar area, with one high point that lets hot air rise.',
+          'Barrel vault: a long curved roof that covers rows of tables evenly and drains to two sides.',
+          'Cantilever: columns on one side only, leaving the view side completely open.',
+        ],
+        after: [
+          'White or light fabric keeps the space coolest. If your brand needs a colour, it can be used on a smaller panel or edge while the main roof stays light.',
+        ],
+      },
+      {
+        kind: 'section',
+        h2: 'Kitchen smoke, BBQ and heaters',
+        paras: [
+          'Many rooftop restaurants in Lahore run a BBQ or tandoor on the same roof. Smoke and heat must not collect under the fabric. The shade should leave the grill area open to the sky or keep a safe distance from it, and exhaust ducts should discharge well clear of the membrane. The same thinking applies to gas heaters in winter: keep them away from the fabric and follow the heater maker’s clearances.',
+        ],
+      },
+      {
+        kind: 'section',
+        h2: 'Lighting and evening use',
+        paras: [
+          'Most rooftop business in Lahore happens after sunset. Light coloured fabric reflects light beautifully, so a few uplights aimed at the membrane can light the whole space softly. Light fittings and cable routes are easier to plan into the steel at design stage than to add later.',
+        ],
+      },
+      {
+        kind: 'section',
+        h2: 'How the project runs',
+        items: [
+          'Free site survey and roof check.',
+          'Shape, layout and fabric options discussed with the owner or architect.',
+          'Steel fabricated at our Lahore workshop on Ferozepur Road.',
+          'Installation planned to keep disruption to the restaurant short.',
+        ],
+        after: [
+          `Call or WhatsApp ${phone} to book a survey. We are open 24 hours, so you can reach us after service too.`,
+        ],
+      },
+      {
+        kind: 'links',
+        h2: 'Related',
+        links: [
+          ['/tensile-structures-lahore', 'Tensile structures in Lahore'],
+          ['/pvc-fabric-shades', 'PVC fabric shades'],
+          ['/blog/can-tensile-shades-survive-storms', 'Can tensile shades survive storms?'],
+          ['/blog/heat-proof-shade-lahore', 'Heat proof shade for Lahore summer'],
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: 'Kya restaurant ki chhat par tensile shade lag sakta hai?',
+        answer:
+          'Ji haan, lekin pehle engineer chhat ke columns, beams aur slab check karta hai. Steel columns sahi jagah par fix kiye jaate hain taake chhat mein leakage ya crack na aaye.',
+      },
+      {
+        question: 'Rooftop shade aandhi mein ur to nahi jayega?',
+        answer:
+          'Chhat par hawa zyada hoti hai, is liye steel, anchor bolts aur fabric tension hawa ke uplift ke hisaab se design kiye jaate hain. Theek tension wala fabric phat-phat bhi nahi karta.',
+      },
+      {
+        question: 'Barish ka paani kahan jayega?',
+        answer:
+          'Shade ki slope aisi rakhi jaati hai ke paani konon se chhat ke drain ya gutter mein jaye aur fabric par jama na ho.',
+      },
+    ],
+  },
+  // 20 ─────────────────────────────────────────────────────────────
+  {
+    key: 'blog-hospital-shades',
+    path: '/blog/hospital-parking-and-walkway-shades',
+    label: 'Hospital Parking and Walkway Shades',
+    title: 'Hospital Parking Shades & Walkway Canopies in Pakistan | MTE',
+    description:
+      'How to plan hospital parking shades, drop-off canopies and covered walkways: patient flow, ambulance clearance, wheelchairs, rain and night lighting.',
+    eyebrow: 'Guide · Hospitals & clinics',
+    h1: 'Hospital Parking Shades and Walkway Canopies',
+    lead: 'At a hospital, shade is not a luxury. Patients wait in the sun, wheelchairs are pushed across open car parks, and families carry the elderly from the car to the door in rain. A well planned set of parking shades, a covered drop-off and linked walkways makes a hospital or clinic safer and kinder to use. Here is what matters when planning them.',
+    ogImage: '/images/commercial.jpg',
+    breadcrumbParent: ['/blog', 'Blog'],
+    article: { published: '2026-11-30', updated: '2026-11-30', readMins: 6 },
+    blocks: [
+      {
+        kind: 'section',
+        h2: 'Map the patient journey first',
+        paras: [
+          'Before choosing any shade, walk the route a patient takes: from the gate, to parking, to the entrance, to emergency, OPD and the pharmacy. The places where people stop and wait matter most. These are usually the main drop-off, the emergency bay, OPD queues, the pharmacy window and the pick-up point.',
+          'Shading those points first, and connecting them with covered walkways, gives the most benefit to patients even before the whole car park is covered.',
+        ],
+      },
+      {
+        kind: 'section',
+        h2: 'Drop-off and emergency canopies',
+        items: [
+          'Clear height high enough for ambulances and larger vehicles, checked against the hospital’s own fleet.',
+          'Width for a vehicle plus space to open doors and unload a stretcher or wheelchair on both sides.',
+          'Columns kept away from the driving line and protected from bumps.',
+          'The canopy should meet the building entrance with no open gap, so patients stay dry from car door to door.',
+        ],
+        after: [
+          'Cantilever designs work well here because the columns stand on one side and the drive-through stays clear.',
+        ],
+      },
+      {
+        kind: 'section',
+        h2: 'Staff and visitor parking',
+        paras: [
+          'Staff cars often stand all day in full sun. Long runs of cantilever or two-post parking shades cover rows of cars with fewer columns, which makes parking and cleaning easier. Doctors on night duty and visitors at odd hours also benefit from lighting fixed to the shade steel.',
+          'Where the car park is used by ambulances or delivery trucks, keep those lanes either open or under higher shades, and plan the column grid with the hospital’s traffic plan.',
+        ],
+      },
+      {
+        kind: 'section',
+        h2: 'Covered walkways between blocks',
+        paras: [
+          'Many hospitals in Lahore, Islamabad and Rawalpindi have grown block by block, so patients cross open ground between OPD, labs, wards and the main building. A walkway canopy along these routes keeps patients, staff and trolleys out of the sun and rain.',
+          'Walkways should be wide enough for two wheelchairs or a trolley to pass, have no low edges at head height, and drain away from the path so the floor does not stay wet and slippery.',
+        ],
+      },
+      {
+        kind: 'section',
+        h2: 'Fabric and finish',
+        paras: [
+          'Coated PVC or PVDF fabric is waterproof and heat proof, and light colours keep the space under it cooler and brighter. The membrane is easy to wash, which suits a hospital setting. Steel is treated against rust and painted to match the building. HDPE shade cloth is cheaper and breathes, but it lets rain through, so we usually suggest it only for areas that do not need to stay dry.',
+        ],
+      },
+      {
+        kind: 'section',
+        h2: 'Building with a hospital still running',
+        paras: [
+          'A hospital cannot close for construction. Steel is fabricated at our workshop and brought to site ready to fix, so on-site work is mostly assembly and fabric installation. Work can be phased area by area, and emergency access is kept open at all times. We are open 24 hours and can plan around the hospital’s quieter times.',
+          `For a free site survey of a hospital or clinic in Lahore, Islamabad, Rawalpindi or elsewhere in Pakistan, call or WhatsApp ${phone}.`,
+        ],
+      },
+      {
+        kind: 'links',
+        h2: 'Related',
+        links: [
+          ['/blog/car-parking-shades-for-commercial-buildings', 'Parking shades for plazas, hospitals and societies'],
+          ['/cantilever-car-parking-shades', 'Cantilever car parking shades'],
+          ['/swimming-pool-shades', 'Walkway canopies'],
+          ['/car-parking-shades', 'Car parking shades'],
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: 'Hospital ke drop-off par kis tarah ka shade behtar hai?',
+        answer:
+          'Aksar cantilever canopy, kyunke columns aik taraf hote hain aur gaari ya ambulance ka rasta khula rehta hai. Height aur width hospital ki gaariyon ke hisaab se rakhi jaati hai.',
+      },
+      {
+        question: 'Kya hospital chalte hue shade lag sakta hai?',
+        answer:
+          'Ji haan. Steel workshop mein tayyar hota hai aur site par sirf assembly hoti hai. Kaam hissa hissa kiya jata hai aur emergency ka rasta hamesha khula rehta hai.',
+      },
+      {
+        question: 'Walkway canopy kitni chauri honi chahiye?',
+        answer:
+          'Itni ke do wheelchairs ya aik trolley aaram se guzar sake. Exact size survey mein rasta naap kar tay kiya jata hai.',
+      },
+    ],
+  },
+  // 21 ─────────────────────────────────────────────────────────────
+  {
+    key: 'blog-padel-roof',
+    path: '/blog/padel-court-roof-guide',
+    label: 'Padel Court Roof Guide',
+    title: 'Padel Court Roof in Pakistan: What Decides the Cost | MTE',
+    description:
+      'What decides the cost of a padel court roof in Pakistan: span, clear height, number of courts, fabric, lighting and foundations. No guesswork, free survey.',
+    eyebrow: 'Guide · Sports roofs',
+    h1: 'Padel Court Roof Guide: What Decides the Cost',
+    lead: 'Padel has grown fast in Lahore, Islamabad and other cities, and most club owners soon learn that an open court loses players in the summer afternoon and every time it rains. A roof turns the court into a year-round business. We do not publish prices, because every roof is different, but here are the factors that decide the cost so you can plan with your engineer.',
+    ogImage: '/images/project_sports_arena.jpg',
+    breadcrumbParent: ['/blog', 'Blog'],
+    article: { published: '2026-11-30', updated: '2026-11-30', readMins: 6 },
+    blocks: [
+      {
+        kind: 'section',
+        h2: '1. Span: one court or several',
+        paras: [
+          'A padel court is a long rectangle, and players need open space around the glass walls. The roof has to span across the full width with no columns inside the playing area. Covering two or more courts side by side under one roof can mean either a single wider span or intermediate columns placed between courts, outside the playing zones.',
+          'Wider clear spans need deeper steel trusses or arches, so span is usually the biggest single factor in steel weight.',
+        ],
+      },
+      {
+        kind: 'section',
+        h2: '2. Clear height',
+        paras: [
+          'Lobs are part of padel, so the ball goes high. The roof needs generous clear height over the court, and federation guidance on minimum height should be checked for the level of play you plan to host. Taller columns and higher arches use more steel and must resist more wind, which adds to the cost but makes the court much better to play on.',
+        ],
+      },
+      {
+        kind: 'section',
+        h2: '3. Roof shape',
+        items: [
+          'Arch truss with tensile membrane: clear span, natural light, good rain run-off. This is the system we used on our 1,800 m² padel and multi-sport arena in Lahore.',
+          'Barrel vault fabric roof: smooth curved look, suits one or two courts.',
+          'Steel portal frame with sheet roof: cheaper per area in some cases but hotter and louder in rain.',
+        ],
+      },
+      {
+        kind: 'section',
+        h2: '4. Fabric choice',
+        paras: [
+          'Coated PVC or PVDF membrane is waterproof and heat proof and lets soft daylight through, so day games may need little or no lighting. PVDF holds its colour and stays cleaner for longer. HDPE shade cloth only gives shade; it does not stop rain, so it suits outdoor courts where rain cover is not needed.',
+        ],
+      },
+      {
+        kind: 'section',
+        h2: '5. Open sides or closed',
+        paras: [
+          'Most padel roofs in Pakistan are left open on the sides for air flow, which keeps the court cooler. Side curtains or wind screens can be added on the windward side to stop driving rain. Fully enclosed halls need ventilation and cost more.',
+        ],
+      },
+      {
+        kind: 'section',
+        h2: '6. Lighting, fans and fixtures',
+        paras: [
+          'Evening play is where many clubs earn most. Floodlights, cable trays and fans should be planned into the steel from day one so fixing points and loads are accounted for. Adding them later can mean extra brackets and rework.',
+        ],
+      },
+      {
+        kind: 'section',
+        h2: '7. Foundations and site',
+        paras: [
+          'Arches and portal frames push outwards and upwards at their bases, so foundations are sized to resist that thrust and wind uplift. Soil, existing slabs and access for cranes all change foundation work. A rooftop padel court is a separate case and needs a full structural check of the building.',
+          'If the courts already exist, the column positions must work around the glass walls and turf. If you are still planning, design the roof and courts together.',
+        ],
+      },
+      {
+        kind: 'section',
+        h2: 'Getting an accurate quote',
+        paras: [
+          `Share your plot size, number of courts and whether the courts are already built. After a free site survey, Engr. Shaukat Rauf’s team gives a written proposal based on your actual site. Call or WhatsApp ${phone}.`,
+        ],
+      },
+      {
+        kind: 'links',
+        h2: 'Related',
+        links: [
+          ['/padel-court-shades', 'Padel court shades and sports roofs'],
+          ['/tensile-structures', 'Tensile structures in Pakistan'],
+          ['/blog/what-is-a-tensile-structure', 'What is a tensile structure?'],
+          ['/car-parking-shade-price', 'What decides shade prices'],
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: 'Padel court ki chhat ki qeemat kin cheezon se tay hoti hai?',
+        answer:
+          'Span (kitne courts), clear height, roof ki shape, fabric, lighting aur foundation. Is liye hum fixed rate nahi dete; site survey ke baad likhit proposal dete hain.',
+      },
+      {
+        question: 'Kya court ke andar column aayega?',
+        answer:
+          'Nahi. Roof clear span design kiya jata hai taake playing area mein koi column na ho. Kai courts hon to columns courts ke darmiyan, khel ke area se bahar rakhe jaate hain.',
+      },
+      {
+        question: 'Kya tensile roof ke neeche barish mein khel sakte hain?',
+        answer:
+          'Ji haan, PVC/PVDF membrane waterproof hai. Tez tirchhi barish ke liye hawa wali side par screen lagai ja sakti hai.',
+      },
+    ],
+  },
+  // 22 ─────────────────────────────────────────────────────────────
+  {
+    key: 'blog-pool-shade',
+    path: '/blog/swimming-pool-shade-guide',
+    label: 'Swimming Pool Shade Design Guide',
+    title: 'Swimming Pool Shade Design in Pakistan: A Practical Guide | MTE',
+    description:
+      'Designing a swimming pool shade in Pakistan: UV cover, chlorine-resistant fittings, privacy, fabric choice, shapes and placement for homes, clubs and hotels.',
+    eyebrow: 'Guide · Pools',
+    h1: 'Swimming Pool Shade Design in Pakistan',
+    lead: 'From May to September an open pool in Lahore or Islamabad is too hot to use for most of the day, the water warms up and chlorine burns off quickly. A tensile shade fixes much of that, and it can add privacy for families too. This guide covers the design choices for home, farmhouse, club and hotel pools.',
+    ogImage: '/images/luxury_pool.jpg',
+    breadcrumbParent: ['/blog', 'Blog'],
+    article: { published: '2026-11-30', updated: '2026-11-30', readMins: 6 },
+    blocks: [
+      {
+        kind: 'section',
+        h2: 'What a pool shade should do',
+        items: [
+          'Block harmful UV so swimmers, especially children, are protected during the day.',
+          'Keep the water and the deck cooler so the pool can be used in the afternoon.',
+          'Reduce sunlight on the water, which helps cut chlorine loss and algae growth.',
+          'Give privacy from neighbouring roofs and upper windows where needed.',
+        ],
+      },
+      {
+        kind: 'section',
+        h2: 'Chlorine and humidity: choose the right fittings',
+        paras: [
+          'The air around a pool is humid and carries chlorine. Ordinary bolts and plates rust quickly in that air, leaving stains on the deck and weakening connections. Pool shades should use stainless steel fittings and cables, and the steel frame should be treated and painted to resist corrosion. Ask about this specifically; it is the most common shortcut on cheap pool shades.',
+        ],
+      },
+      {
+        kind: 'section',
+        h2: 'Fabric: breathable or waterproof',
+        paras: [
+          'HDPE shade cloth is permeable. It blocks most UV, lets hot air and light rain pass, and keeps the area airy. It suits pools used mainly for daytime swimming.',
+          'PVC or PVDF coated membrane is waterproof. It keeps the deck dry in rain and gives a more finished, architectural look, which suits hotels, clubs and pools with seating or a lounge alongside.',
+          'Light colours stay cooler. If privacy matters, a denser fabric on the overlooked side can block views without darkening the whole pool.',
+        ],
+      },
+      {
+        kind: 'section',
+        h2: 'Shapes and placement',
+        items: [
+          'Hyper sails: overlapping angled sails, ideal for irregular pools and a modern look.',
+          'Barrel or arch canopy: covers a lap pool along its length.',
+          'Cantilever: columns on one side only, keeping the pool edge and lawn clear.',
+          'Partial shade: covering the shallow end and the seating area only, leaving part of the pool open to the sky.',
+        ],
+        after: [
+          'Columns should stand outside the pool shell and away from the coping, with foundations that do not disturb the pool structure or its pipes. That is checked during the site survey.',
+        ],
+      },
+      {
+        kind: 'section',
+        h2: 'Sun path and height',
+        paras: [
+          'In Pakistan the summer sun is high at noon and comes in low from the west in the late afternoon. A shade that only covers the pool at midday leaves it exposed when families actually swim. Extending the shade, or angling a sail, on the west side keeps the water covered later in the day. Enough height lets warm air escape and keeps the space from feeling closed in.',
+        ],
+      },
+      {
+        kind: 'section',
+        h2: 'Walkways and changing areas',
+        paras: [
+          'At clubs, hotels and schools, the walk from changing rooms to the pool is often the hottest part on bare feet. A connected walkway canopy covers that route and ties the design together. Lighting along the steel makes evening swims safer.',
+        ],
+      },
+      {
+        kind: 'section',
+        h2: 'Book a survey',
+        paras: [
+          `We build pool shades for homes, farmhouses, clubs and hotels across Lahore, Islamabad, Rawalpindi and the rest of Pakistan. Call or WhatsApp ${phone} for a free site survey.`,
+        ],
+      },
+      {
+        kind: 'links',
+        h2: 'Related',
+        links: [
+          ['/swimming-pool-shades', 'Swimming pool shades and walkways'],
+          ['/pvc-fabric-shades', 'PVC fabric shades'],
+          ['/tensile-structures-islamabad', 'Tensile structures in Islamabad'],
+          ['/blog/tensile-shade-maintenance-guide', 'Tensile shade maintenance'],
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: 'Swimming pool shade ke liye kaunsa fabric behtar hai?',
+        answer:
+          'Agar sirf dhoop se bachna hai to HDPE shade cloth, jo hawa guzarta hai. Agar barish se bhi bachna hai aur lounge area hai to waterproof PVC ya PVDF membrane.',
+      },
+      {
+        question: 'Pool ke qareeb steel ko zang kyun lagta hai?',
+        answer:
+          'Pool ki hawa mein nami aur chlorine hoti hai. Is liye stainless steel fittings aur treated, painted steel frame istemal karna zaroori hai.',
+      },
+      {
+        question: 'Kya shade se pool mein privacy mil sakti hai?',
+        answer:
+          'Ji haan. Jis taraf se padosi ki chhat ya khirki nazar aati hai, us taraf ghana fabric ya side panel lagaya ja sakta hai.',
+      },
+    ],
+  },
 ];

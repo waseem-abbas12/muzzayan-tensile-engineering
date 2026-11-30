@@ -340,6 +340,7 @@ export const GUIDES: Record<string, PageGuideDef> = {
         links: [
           { label: 'Mosque shade guide', href: '/blog/mosque-shade-guide' },
           { label: 'School shade guide', href: '/blog/school-shade-structures-guide' },
+          { label: 'Restaurant rooftop shade guide', href: '/blog/restaurant-rooftop-tensile-shade' },
           { label: 'Tensile structures in Pakistan', href: '/tensile-structures' },
         ],
       },
@@ -368,6 +369,8 @@ export const GUIDES: Record<string, PageGuideDef> = {
         links: [
           { label: 'Car parking shades in Islamabad', href: '/car-parking-shades-islamabad' },
           { label: 'Padel court shades', href: '/padel-court-shades' },
+          { label: 'Swimming pool shade guide', href: '/blog/swimming-pool-shade-guide' },
+          { label: 'Hospital parking and walkway shades', href: '/blog/hospital-parking-and-walkway-shades' },
         ],
       },
       {

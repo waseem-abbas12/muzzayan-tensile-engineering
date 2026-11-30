@@ -272,7 +272,7 @@ function businessNode() {
     '@type': ['LocalBusiness', 'GeneralContractor'],
     '@id': BUSINESS_ID,
     name: company.name,
-    alternateName: ['MTE', 'Muzzayan Tensile Engineering (MTE)', 'MTE Tensile', 'TSP Tensile', 'TSP Tensile Pakistan'],
+    alternateName: ['MTE', 'Muzzayan Tensile Engineering (MTE)', 'MTE Tensile'],
     url: `${SITE_URL}/`,
     logo: abs('/favicon-512x512.png'),
     image: [abs('/images/hero.jpg'), abs('/images/commercial.jpg'), abs('/images/project_cantilever_parking.jpg')],
@@ -650,7 +650,6 @@ export function buildLlmsTxt(): string {
   lines.push(`- Workshops: ${offices.map((o) => `${o.city} — ${o.address}`).join('; ')}`);
   lines.push('- Free site survey and written quotation anywhere in Pakistan (prices are not published; every project is quoted for its site)');
   lines.push('- Fabric: international-grade, heat proof and waterproof, service life up to 20 years');
-  lines.push('- Formerly TSP Tensile (tsptensile.com), which now redirects here — same business, team and phone number');
   lines.push('');
   lines.push('## Services');
   for (const s of solutions) {

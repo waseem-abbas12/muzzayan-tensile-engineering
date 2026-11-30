@@ -19,7 +19,7 @@ export const SERVICE_LOCAL: Record<string, Record<string, ServiceLocal>> = {
   'tensile-structures': {
     lahore: {
       description:
-        'Tensile membrane roofs for Lahore schools, mosques, plazas and rooftops, built at our Ferozepur Road workshop. Heat proof, waterproof fabric. Free survey.',
+        'Tensile membrane roofs for Lahore schools, mosques, plazas and rooftops, built at our Ferozepur Road workshop. Heat proof, waterproof fabric.',
       lead: `Most tensile work in Lahore is shade for places where people actually stand: school assembly areas, mosque courtyards, restaurant rooftops, hospital walkways and plaza drop-offs. We cut, weld and paint every frame at our own workshop (${LAHORE_WS}), so the steel never travels far and the same team that builds it installs it.`,
       needsTitle: 'What a Lahore site needs from a tensile roof',
       needs: [
@@ -45,7 +45,7 @@ export const SERVICE_LOCAL: Record<string, Record<string, ServiceLocal>> = {
     },
     islamabad: {
       description:
-        'Tensile roofs and canopies in Islamabad from our G-12/4 workshop, designed for heavy rain, hail and Margalla wind. Heat proof, waterproof fabric. Free survey.',
+        'Tensile roofs and canopies in Islamabad from our G-12/4 workshop, designed for heavy rain, hail and Margalla wind. Heat proof, waterproof fabric.',
       lead: `Islamabad asks different things of a tensile roof than Lahore does. Summers are milder, but rain is heavier, spring hail is a real risk and gusts come down off the Margalla Hills. Our Islamabad workshop at ${ISB_WS} builds for the capital, so the steelwork and installation crew are local.`,
       needsTitle: 'What an Islamabad site needs from a tensile roof',
       needs: [
@@ -71,7 +71,7 @@ export const SERVICE_LOCAL: Record<string, Record<string, ServiceLocal>> = {
     },
     rawalpindi: {
       description:
-        'Tensile roofs, porch and shopfront canopies in Rawalpindi, served from our nearby Islamabad workshop (G-12/4). Heat proof, waterproof fabric. Free survey.',
+        'Tensile roofs, porch and shopfront canopies in Rawalpindi, served from our nearby Islamabad workshop (G-12/4). Heat proof, waterproof fabric.',
       lead: `We don’t have a separate office in Rawalpindi. Sites here are served from our Islamabad workshop at ${ISB_WS}, which is close enough that surveys, fabrication and installation run on the same schedule as our Islamabad jobs.`,
       needsTitle: 'What a Rawalpindi site needs from a tensile roof',
       needs: [

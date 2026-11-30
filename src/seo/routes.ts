@@ -187,7 +187,7 @@ export const SERVICE_CITY_DEFS: ServiceCityDef[] = [
     solutionSlug: 'industrial-sheds',
     name: 'Industrial Steel Sheds',
     ogImage: '/images/project_industrial_warehouse.jpg',
-    title: (c) => `Industrial Sheds ${c} | Factory & Warehouse Steel Sheds | MTE`,
+    title: (c) => `Industrial Sheds ${c} | Factory & Warehouse Sheds | MTE`,
     description: (c) =>
       `Pre-engineered factory, warehouse and dairy steel sheds in ${c}: portal frames, PU sandwich panels, crane runway beams. Turnkey design & erection.`,
   },

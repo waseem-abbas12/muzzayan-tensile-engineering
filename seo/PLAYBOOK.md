@@ -1,7 +1,7 @@
 # MTE SEO daily playbook (read this, not the whole repo)
 
 Site: https://www.muzzayantensileengineering.com  Repo: waseem-abbas12/muzzayan-tensile-engineering (Vite+React, prerendered)
-Business facts (only these; never invent): Muzzayan Tensile Engineering (MTE), formerly TSP Tensile. Owner/engineer Engr. Shaukat Rauf.
+Business facts (only these; never invent): Muzzayan Tensile Engineering (MTE). Do not mention TSP Tensile (separate site, separate content). Owner/engineer Engr. Shaukat Rauf.
 Workshops: House 10, Street No. 1, Salman Park, Ashiana Road, Bank Stop, Ferozepur Road, Lahore; G-12/4, near Suzuki Stop, Islamabad. Works across Pakistan.
 Phone/WhatsApp 0302 4001063. Open 24 hours. International PVC/PVDF fabric, heat proof, waterproof, designed for up to 20 years. Free site survey.
 HARD RULES: no prices anywhere; no invented projects, numbers, clients or reviews; no keyword stuffing; plain, human English (Roman Urdu FAQs ok); every page links to 2-4 related pages.

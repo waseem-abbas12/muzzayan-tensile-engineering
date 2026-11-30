@@ -1,8 +1,8 @@
 # Content queue (top = next). Mark done as [x] with date + URL.
 # Format: [ ] type | target keyword(s) | path | notes
-[ ] article | wall mounted car shade lahore, wall mounted shed | /blog/wall-mounted-car-shade-guide | narrow driveways, wall check, 5-10 marla
-[ ] article | pole parking shed, 4 post car shade | /blog/pole-parking-shed-guide | 2-post vs 4-post, farmhouses, lots
-[ ] article | car porch design pakistan, porch shade design | /blog/car-porch-shade-designs | elevations, DHA/Bahria rules
+[x] 2026-11-30 article | wall mounted car shade lahore, wall mounted shed | /blog/wall-mounted-car-shade-guide | narrow driveways, wall check, 5-10 marla
+[x] 2026-11-30 article | pole parking shed, 4 post car shade | /blog/pole-parking-shed-guide | 2-post vs 4-post, farmhouses, lots
+[x] 2026-11-30 article | car porch design pakistan, porch shade design | /blog/car-porch-shade-designs | elevations, DHA/Bahria rules
 [ ] article | tensile shade for restaurant rooftop lahore | /blog/restaurant-rooftop-tensile-shade | Gulberg/MM Alam, wind, rain
 [ ] article | hospital parking shade, hospital walkway canopy | /blog/hospital-parking-and-walkway-shades | patients, drop-off
 [ ] article | padel court shade cost factors pakistan | /blog/padel-court-roof-guide | span, height, lighting (no prices)
@@ -11,7 +11,7 @@
 [ ] article | car shade in bahria town lahore rules | /blog/bahria-town-car-shade-guide | society approvals, designs
 [ ] article | car parking shade islamabad cda rules | /blog/car-shade-islamabad-cda-guide | sectors, setbacks
 [ ] article | hail proof car shade islamabad | /blog/hail-proof-car-shade-islamabad | slope, tension, fabric
-[ ] article | heat proof shade lahore summer | /blog/heat-proof-shade-lahore | reflectance, height, PVDF
+[x] 2026-11-30 article | heat proof shade lahore summer | /blog/heat-proof-shade-lahore | reflectance, height, PVDF
 [ ] article | pvc fabric colours car shade | /blog/pvc-fabric-colours-guide | white/beige/grey heat effect
 [ ] article | tensile fabric replacement | /blog/tensile-fabric-replacement-guide | when to replace, re-tension
 [ ] article | car shade foundation design | /blog/car-shade-foundation-guide | footing, anchor bolts, wall fix

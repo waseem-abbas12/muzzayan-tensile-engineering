@@ -1576,4 +1576,254 @@ export const ARTICLES: TopicDef[] = [
       },
     ],
   },
+  // ─────────────────────────────────────────────────────────────
+  {
+    key: 'blog-marquee',
+    path: '/blog/tensile-marquee-vs-steel-hall',
+    label: 'Tensile Marquee vs Steel Hall',
+    title: 'Tensile Marquee vs Steel Marquee Hall: Which to Build? | MTE',
+    description:
+      'Planning a marquee or wedding venue on GT Road or the outskirts of Lahore and Islamabad? Tensile canopy vs steel-sheet hall: heat, look, speed, rain and upkeep.',
+    eyebrow: 'Guide · Event venues',
+    h1: 'Tensile Marquee vs Steel Marquee Hall',
+    lead: 'Marquee and wedding-venue owners around Lahore, Gujranwala, Islamabad and along GT Road usually choose between two roofs: a steel frame with metal sheets, or a tensile fabric canopy. Both can host a large function. They differ in heat, looks, build time and what the guests feel on a June evening.',
+    ogImage: '/images/hero_flagship.jpg',
+    breadcrumbParent: ['/blog', 'Blog'],
+    article: { published: '2026-12-01', updated: '2026-12-01', readMins: 6 },
+    blocks: [
+      {
+        kind: 'section',
+        h2: 'Heat under the roof',
+        paras: [
+          'A metal sheet roof soaks up the sun all afternoon and radiates heat down onto the guests in the evening, which pushes up the cooling load. A light-coloured tensile fabric reflects most of the sun and lets heat escape, so the space under it starts cooler and needs less cooling.',
+        ],
+      },
+      {
+        kind: 'section',
+        h2: 'Look and lighting',
+        paras: [
+          'Tensile canopies give the high, flowing shapes people photograph, and they glow beautifully when lit from below at night. A sheet hall looks like a shed from outside unless it is clad and decorated, which adds cost and time.',
+        ],
+      },
+      {
+        kind: 'section',
+        h2: 'Rain and wind',
+        items: [
+          'Tensile: coated PVC fabric is waterproof; the shape and slope are designed so water runs to set drain points.',
+          'Steel sheet: watertight when well detailed, but noisy in heavy rain and prone to leaks at joints and bolt holes over time.',
+          'Both need foundations and fixings designed for wind — open sites on GT Road catch strong gusts.',
+        ],
+      },
+      {
+        kind: 'section',
+        h2: 'Mixed approach',
+        paras: [
+          'Many venues use a steel hall for the main covered area and a tensile canopy for the entrance, walkway, stage front or outdoor dining. This gives a striking arrival and a cooler outdoor area without rebuilding the whole venue.',
+        ],
+      },
+      {
+        kind: 'section',
+        h2: 'Planning a venue',
+        paras: [
+          'Share your plot size, guest capacity and the areas you want covered. Our engineer visits, measures and proposes a layout with a written quotation.',
+          `Call or WhatsApp ${phone} for a free site survey.`,
+        ],
+      },
+      {
+        kind: 'links',
+        h2: 'Related',
+        links: [
+          ['/tensile-structures', 'Tensile structures in Pakistan'],
+          ['/tensile-structures-lahore', 'Tensile structures in Lahore'],
+          ['/tensile-structures-islamabad', 'Tensile structures in Islamabad'],
+          ['/blog/what-is-a-tensile-structure', 'What is a tensile structure?'],
+        ],
+      },
+    ],
+    faqs: [
+      { question: 'Marquee ke liye tensile behtar hai ya steel sheet?', answer: 'Garmi aur dekhne ke lihaaz se tensile behtar hai, kyun ke fabric dhoop wapas karta hai aur raat ko roshni mein khoobsurat lagta hai. Kai venue main hall steel ka aur entrance, walkway ya outdoor dining tensile ka banate hain.' },
+      { question: 'Can a tensile canopy be added to an existing marquee?', answer: 'Yes. Entrances, walkways, stage fronts and outdoor dining areas are common add-ons, designed around the existing building.' },
+    ],
+  },
+  // ─────────────────────────────────────────────────────────────
+  {
+    key: 'blog-bahria-lahore',
+    path: '/blog/bahria-town-car-shade-guide',
+    label: 'Bahria Town Lahore Car Shade Guide',
+    title: 'Car Shade in Bahria Town Lahore: Designs & Rules | MTE',
+    description:
+      'Car parking and porch shades for Bahria Town Lahore homes: designs by plot size, colours, drainage and what to check with the society before you build.',
+    eyebrow: 'Guide · Bahria Town Lahore',
+    h1: 'Car Shade in Bahria Town Lahore',
+    lead: 'Bahria Town Lahore has everything from 5 marla homes to 2 kanal villas, plus commercial blocks and apartments. The right car shade depends on the plot, the elevation and the society’s rules. This guide covers what owners usually ask before booking a survey.',
+    ogImage: '/images/luxury_car_parking.jpg',
+    breadcrumbParent: ['/blog', 'Blog'],
+    article: { published: '2026-12-01', updated: '2026-12-01', readMins: 5 },
+    blocks: [
+      {
+        kind: 'section',
+        h2: 'Designs by plot size',
+        items: [
+          '5–8 marla: wall mounted shade so the short driveway stays clear.',
+          '10 marla: wall mounted or cantilever for two cars side by side.',
+          '1 kanal and above: cantilever, arch or sail designs that match a larger front.',
+          'Commercial and apartment blocks: double-side parking shades for rows of cars.',
+        ],
+      },
+      {
+        kind: 'section',
+        h2: 'Colours that suit Bahria elevations',
+        paras: [
+          'Off-white, beige and light grey sit well with most Bahria Town fronts and keep the porch cooler. Darker colours hide dust but run warmer in summer.',
+        ],
+      },
+      {
+        kind: 'section',
+        h2: 'Drainage',
+        paras: [
+          'The fabric slope should send rain into your own lawn or drain. Water falling onto the street or a neighbour’s wall causes complaints, so we plan the drain point in the design and add a gutter where needed.',
+        ],
+      },
+      {
+        kind: 'section',
+        h2: 'Society rules',
+        paras: [
+          'Bahria Town has rules for structures inside the plot, such as height and projection. Check with the society before installation; we can help you prepare the details.',
+          `Call or WhatsApp ${phone} for a free site survey in Bahria Town Lahore.`,
+        ],
+      },
+      {
+        kind: 'links',
+        h2: 'Related',
+        links: [
+          ['/car-parking-shades-bahria-town', 'Car parking shades in Bahria Town'],
+          ['/car-parking-shades-lahore', 'Car parking shades in Lahore'],
+          ['/blog/car-shade-approval-dha-lda-cda', 'Do you need DHA, LDA or CDA approval?'],
+          ['/blog/wall-mounted-car-shade-guide', 'Wall mounted car shade guide'],
+        ],
+      },
+    ],
+    faqs: [
+      { question: 'Bahria Town Lahore mein 5 marla ghar ke liye kaun sa shade?', answer: 'Wall mounted shade, kyun ke is mein driveway mein column nahi aata aur choti jagah poori istemal hoti hai.' },
+      { question: 'Do I need Bahria Town permission for a porch shade?', answer: 'Rules can apply to height and projection, so check with the society first. We can help you with the drawing and details.' },
+    ],
+  },
+  // ─────────────────────────────────────────────────────────────
+  {
+    key: 'blog-hail-islamabad',
+    path: '/blog/hail-proof-car-shade-islamabad',
+    label: 'Hail Proof Car Shade in Islamabad',
+    title: 'Hail Proof Car Shade in Islamabad: What Protects Your Car | MTE',
+    description:
+      'Islamabad and Rawalpindi get sudden spring hail. What makes a car shade hail-resistant: fabric, tension, slope and frame, and when a shade needs checking.',
+    eyebrow: 'Guide · Islamabad weather',
+    h1: 'Hail Proof Car Shade in Islamabad',
+    lead: 'A spring hailstorm in Islamabad or Rawalpindi can dent a car roof and crack a windscreen in minutes. A well-built tensile shade protects the car because the fabric gives slightly and sheds the hail. A poorly built one can tear or collapse under the weight of ice and water. The difference is in the details.',
+    ogImage: '/images/hero_flagship.jpg',
+    breadcrumbParent: ['/blog', 'Blog'],
+    article: { published: '2026-12-01', updated: '2026-12-01', readMins: 5 },
+    blocks: [
+      {
+        kind: 'section',
+        h2: 'Why tensile fabric handles hail',
+        paras: [
+          'Stretched fabric flexes slightly when a hailstone hits, so it absorbs the impact instead of cracking like a fibreglass or polycarbonate sheet. The hail then bounces and slides off along the slope.',
+        ],
+      },
+      {
+        kind: 'section',
+        h2: 'What makes the difference',
+        items: [
+          'Tension: tight fabric sheds hail; loose fabric sags and holds it.',
+          'Slope: enough fall so ice and water cannot collect in a pocket.',
+          'Fabric grade: thick, coated PVC fabric resists punctures far better than thin sheet or net.',
+          'Frame and foundations: sized for wind gusts, which often arrive with hail.',
+        ],
+      },
+      {
+        kind: 'section',
+        h2: 'After a storm',
+        paras: [
+          'Look for sagging, water pockets or loosened fixings. Clear any built-up ice or debris gently with a soft brush, never a sharp tool. If the fabric has gone slack, call us to re-tension it before the next storm.',
+        ],
+      },
+      {
+        kind: 'section',
+        h2: 'Get a shade built for Islamabad',
+        paras: [
+          `Our Islamabad workshop is in G-12/4. Call or WhatsApp ${phone} for a free site survey.`,
+        ],
+      },
+      {
+        kind: 'links',
+        h2: 'Related',
+        links: [
+          ['/car-parking-shades-islamabad', 'Car parking shades in Islamabad'],
+          ['/blog/can-tensile-shades-survive-storms', 'Can tensile shades survive storms?'],
+          ['/blog/tensile-shade-maintenance-guide', 'Tensile shade maintenance guide'],
+          ['/car-parking-shades-rawalpindi', 'Car parking shades in Rawalpindi'],
+        ],
+      },
+    ],
+    faqs: [
+      { question: 'Kya tensile shade ole (hail) mein phat jata hai?', answer: 'Achi tension, sahi slope aur mota coated fabric ho to nahi. Ole takra kar phisal jate hain. Dheela fabric jis mein paani ya baraf jama ho, wahi kharab hota hai.' },
+      { question: 'Should I check my shade after a hailstorm?', answer: 'Yes. Look for sagging, pockets of water or loose fixings, and call us to re-tension if needed.' },
+    ],
+  },
+  // ─────────────────────────────────────────────────────────────
+  {
+    key: 'blog-fabric-colours',
+    path: '/blog/pvc-fabric-colours-guide',
+    label: 'PVC Fabric Colours Guide',
+    title: 'PVC Fabric Colours for Car Shades: Heat, Dust & Looks | MTE',
+    description:
+      'Which PVC fabric colour should you choose for a car shade? How white, beige, grey and dark colours compare on heat, dust and matching your house front.',
+    eyebrow: 'Guide · Fabric',
+    h1: 'PVC Fabric Colours for Car Shades',
+    lead: 'Fabric colour changes how cool your car stays, how clean the shade looks after a dusty month and how well it suits the house. There is no single right answer, but there are clear trade-offs.',
+    ogImage: '/images/luxury_car_parking.jpg',
+    breadcrumbParent: ['/blog', 'Blog'],
+    article: { published: '2026-12-01', updated: '2026-12-01', readMins: 4 },
+    blocks: [
+      {
+        kind: 'section',
+        h2: 'Colour and heat',
+        items: [
+          'White and off-white: reflect the most sun, coolest underneath, bright soft light.',
+          'Beige and sand: nearly as cool, warmer tone, hide light dust better.',
+          'Light grey: cool, modern, and shows less dust than white.',
+          'Dark colours (dark grey, blue, maroon): hide dirt but absorb more heat.',
+        ],
+      },
+      {
+        kind: 'section',
+        h2: 'Dust and cleaning',
+        paras: [
+          'In dusty areas and near busy roads, white shows dirt fastest. A PVDF top coat helps any colour stay cleaner because dust washes off more easily. Rinse with plain water and a soft brush a few times a year.',
+        ],
+      },
+      {
+        kind: 'section',
+        h2: 'Matching the house',
+        paras: [
+          'Modern white or grey fronts suit white or light grey fabric. Brick, stone and Spanish-style elevations often look best with beige or sand. Bring a photo of your house front to the survey and we will help you choose.',
+          `Call or WhatsApp ${phone} for a free site survey.`,
+        ],
+      },
+      {
+        kind: 'links',
+        h2: 'Related',
+        links: [
+          ['/pvc-fabric-shades', 'PVC fabric shades'],
+          ['/blog/heat-proof-shade-lahore', 'Heat proof shade for Lahore summer'],
+          ['/blog/car-porch-shade-designs', 'Car porch shade designs'],
+          ['/blog/tensile-shade-maintenance-guide', 'Tensile shade maintenance guide'],
+        ],
+      },
+    ],
+    faqs: [
+      { question: 'Car shade ke liye sab se thanda rang kaun sa hai?', answer: 'Safaid ya off-white sab se zyada dhoop wapas karta hai. Beige aur light grey bhi kaafi thande rehte hain aur mitti kam dikhati hain.' },
+      { question: 'Does a dark shade get hotter?', answer: 'Yes. Dark fabric absorbs more sun, so the space underneath is warmer than under white, beige or light grey.' },
+    ],
+  },
 ];

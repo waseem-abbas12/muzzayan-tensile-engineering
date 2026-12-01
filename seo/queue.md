@@ -7,12 +7,12 @@
 [x] 2026-11-30 article | hospital parking shade, hospital walkway canopy | /blog/hospital-parking-and-walkway-shades | patients, drop-off
 [x] 2026-11-30 article | padel court shade cost factors pakistan | /blog/padel-court-roof-guide | span, height, lighting (no prices)
 [x] 2026-11-30 article | swimming pool shade design pakistan | /blog/swimming-pool-shade-guide | chlorine, UV, privacy
-[ ] article | tensile marquee vs steel marquee hall | /blog/tensile-marquee-vs-steel-hall | wedding venues GT Road
-[ ] article | car shade in bahria town lahore rules | /blog/bahria-town-car-shade-guide | society approvals, designs
-[ ] article | car parking shade islamabad cda rules | /blog/car-shade-islamabad-cda-guide | sectors, setbacks
-[ ] article | hail proof car shade islamabad | /blog/hail-proof-car-shade-islamabad | slope, tension, fabric
+[x] 2026-12-01 article | tensile marquee vs steel marquee hall | /blog/tensile-marquee-vs-steel-hall | wedding venues GT Road
+[x] 2026-12-01 article | car shade in bahria town lahore rules | /blog/bahria-town-car-shade-guide | society approvals, designs
+[x] 2026-12-01 (covered by /blog/car-shade-approval-dha-lda-cda) article | car parking shade islamabad cda rules | /blog/car-shade-islamabad-cda-guide | sectors, setbacks
+[x] 2026-12-01 article | hail proof car shade islamabad | /blog/hail-proof-car-shade-islamabad | slope, tension, fabric
 [x] 2026-11-30 article | heat proof shade lahore summer | /blog/heat-proof-shade-lahore | reflectance, height, PVDF
-[ ] article | pvc fabric colours car shade | /blog/pvc-fabric-colours-guide | white/beige/grey heat effect
+[x] 2026-12-01 article | pvc fabric colours car shade | /blog/pvc-fabric-colours-guide | white/beige/grey heat effect
 [ ] article | tensile fabric replacement | /blog/tensile-fabric-replacement-guide | when to replace, re-tension
 [ ] article | car shade foundation design | /blog/car-shade-foundation-guide | footing, anchor bolts, wall fix
 [ ] article | galvanized vs painted steel shade frame | /blog/galvanized-vs-painted-steel-frame | rust, coastal Karachi

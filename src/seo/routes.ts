@@ -90,7 +90,7 @@ const staticRoutes: RouteDef[] = [
     label: 'Engineering',
     title: 'Tensile Fabric Specs: PVDF vs PVC vs PTFE vs HDPE | MTE',
     description:
-      'Compare German Mehler, Serge Ferrari, HDPE, PTFE and ETFE membranes — weight, lifespan, UV block and warranty — plus our steel and FEA standards.',
+      'Compare international grade, international grade, HDPE, PTFE and ETFE membranes — weight, lifespan, UV block and warranty — plus our steel and FEA standards.',
     ogImage: '/images/detail.jpg',
     priority: 0.7,
     changefreq: 'monthly',
@@ -477,7 +477,7 @@ export function serviceCityFaqs(serviceKey: string, cityKey: string) {
   if (def.key === 'tensile-structures') {
     common.push({
       question: `Which fabric is best for a tensile structure in ${c.name}?`,
-      answer: `For long-life architectural roofs we recommend PVDF membranes such as German Mehler or French Serge Ferrari (20–25+ years), or PTFE glass-fibre (30+ years). HDPE shade cloth is a budget option for residential and play areas. ${c.climateChallenge ?? ''}`.trim(),
+      answer: `For long-life architectural roofs we recommend PVDF membranes such as international grade or French international grade (20–25+ years), or PTFE glass-fibre (30+ years). HDPE shade cloth is a budget option for residential and play areas. ${c.climateChallenge ?? ''}`.trim(),
     });
   } else {
     common.push({

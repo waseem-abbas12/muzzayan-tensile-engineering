@@ -20,7 +20,7 @@ const SHOWCASES: ShowcaseItem[] = [
     tagline: 'Obstruction-free zero front-column parking shades for residential villas, corporate plazas & EV bays.',
     badge: '3.2M – 7.5M CLEAR SPAN',
     image: '/images/hero.jpg',
-    desc: 'Flagship cantilever vehicle protection engineered with rear-tapered ASTM A53 Schedule 40 steel columns and German Mehler 900 GSM PVDF membrane. Eliminates front pillar collisions entirely while deflecting 98% of solar thermal heat.',
+    desc: 'Flagship cantilever vehicle protection engineered with rear-tapered ASTM A53 Schedule 40 steel columns and international grade 900 GSM PVDF membrane. Eliminates front pillar collisions entirely while deflecting 98% of solar thermal heat.',
     specs: [
       { label: 'Wind Load Rating', value: '144 km/h (BS 6399)' },
       { label: 'Front Clearance', value: '100% Column-Free' },
@@ -52,7 +52,7 @@ const SHOWCASES: ShowcaseItem[] = [
     specs: [
       { label: 'UV Block Rate', value: 'Up to 99.2%' },
       { label: 'Temperature Drop', value: '5°C to 8°C Cooler' },
-      { label: 'Membrane Type', value: 'PVDF / Serge Ferrari' }
+      { label: 'Membrane Type', value: 'PVDF / international grade' }
     ]
   },
   {

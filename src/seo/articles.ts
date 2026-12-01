@@ -474,7 +474,7 @@ export const ARTICLES: TopicDef[] = [
         kind: 'section',
         h2: 'Write a tender that compares like with like',
         items: [
-          'Fabric brand and grade (for example Mehler PVC 900 GSM or PVDF).',
+          'Fabric brand and grade (for example PVC coated fabric 900 GSM or PVDF).',
           'Steel section sizes, thickness and galvanizing.',
           'Design wind speed and who signs the structural design.',
           'Warranty in years, separately for fabric and steel.',

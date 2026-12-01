@@ -86,7 +86,7 @@ export interface LocationData {
 export const company = {
   "name": "Muzzayan Tensile Engineering",
   "shortName": "MTE",
-  "tagline": "Pakistan's #1 Tensile Membrane Structures, Industrial Steel Sheds & Cantilever Car Parking Shades",
+  "tagline": "Tensile Membrane Structures, Industrial Steel Sheds & Cantilever Car Parking Shades in Pakistan",
   "heroHeading": "Pakistan's Premier Tensile Architecture & Cantilever Car Parking Shades",
   "heroSub": "Custom-engineered cantilever parking shades, tensile membrane roofs, and heavy industrial steel sheds in Lahore, Islamabad, Rawalpindi & Karachi. In-house fabrication and international grade, heat proof and waterproof fabric.",
   "phone": "0302 4001063",
@@ -110,7 +110,7 @@ export const solutions: Solution[] = [
     "id": "01",
     "slug": "cantilever",
     "name": "Cantilever Car Parking Shades",
-    "tagline": "Pakistan's #1 Zero Front-Column Vehicle Protection",
+    "tagline": "Zero Front-Column Vehicle Protection",
     "desc": "Engineered specifically for luxury residences, corporate office parks, and commercial plazas in Lahore, Islamabad, and Karachi. Cantilever architecture places supporting posts entirely at the rear, eliminating door-ding hazards and giving drivers 100% unobstructed turning and parking clearance.",
     "features": [
       "100% obstruction-free front entrance (rear cantilevered posts)",
@@ -786,7 +786,7 @@ export const locations: Record<string, LocationData> = {
         "description": "High-clearance tensile canopy for freight loading bays with heavy wind-load structural steel framework."
       }
     ],
-    "climateChallenge": "Rawalpindi faces harsh monsoon showers, sudden summer dust squalls, and severe sun intensity that damages vehicle paint and upholstery. Our heavy-gauge steel structures are powder-coated or hot-dip galvanized with zero rust risk, guaranteed for decades of reliable shade.",
+    "climateChallenge": "Rawalpindi faces harsh monsoon showers, sudden summer dust squalls, and severe sun intensity that damages vehicle paint and upholstery. Our heavy-gauge steel structures are powder-coated or hot-dip galvanized to resist rust and give many years of reliable shade.",
     "whyChoosePoints": [
       {
         "title": "Workshop Next Door in Islamabad",
@@ -919,7 +919,7 @@ export const locations: Record<string, LocationData> = {
     "faqs": [
       {
         "question": "Why do regular parking sheds rust so quickly in Karachi?",
-        "answer": "Standard mild steel and electro-plated bolts react aggressively with Karachi's airborne sea salts. MTE solves this with certified hot-dip galvanizing (minimum 85 microns zinc coating) and 316 marine-grade stainless steel rigging that guarantees zero rust for decades."
+        "answer": "Standard mild steel and electro-plated bolts react aggressively with Karachi's airborne sea salts. MTE solves this with certified hot-dip galvanizing (minimum 85 microns zinc coating) and 316 marine-grade stainless steel rigging to keep rust away for many years."
       },
       {
         "question": "Do you install tensile shades in Bahria Town Karachi and DHA Phase 8?",

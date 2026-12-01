@@ -49,7 +49,7 @@ export const EngineeringPage: React.FC<EngineeringPageProps> = ({ openSurveyModa
           </div>
           <h3 className="text-lg font-bold text-slate-900 dark:text-white">Aerodynamic Wind Design (140+ km/h)</h3>
           <p className="text-xs text-slate-600 dark:text-slate-300 leading-relaxed">
-            Pakistani weather alternates between scorching heat and violent dust storms. Our 3D non-linear FEA models simulate turbulent wind gusts up to 40 m/s (144 km/h) to guarantee zero post-failure.
+            Pakistani weather alternates between scorching heat and violent dust storms. Our 3D non-linear FEA models simulate turbulent wind gusts up to 40 m/s (144 km/h) so the frame and foundations are sized for the site.
           </p>
           <ul className="text-xs text-slate-600 dark:text-slate-400 space-y-1 pt-2 border-t border-slate-200 dark:border-slate-800">
             <li>• Compliant with Pakistan Building Code (PBC)</li>

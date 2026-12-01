@@ -90,7 +90,7 @@ export const Home: React.FC<HomeProps> = ({ setActivePage, openSurveyModal }) =>
                     WIND LOAD: 144 KM/H (BS 6399)
                   </span>
                   <span className="px-2.5 py-1 rounded bg-slate-200/80 dark:bg-navy-900/90 text-slate-700 dark:text-slate-300 border border-slate-300 dark:border-slate-800">
-                    MEMBRANE: GERMAN MEHLER 900 GSM
+                    MEMBRANE: INTERNATIONAL GRADE 900 GSM
                   </span>
                   <span className="px-2.5 py-1 rounded bg-gold-500/15 text-gold-700 dark:text-gold-400 font-bold border border-gold-500/30">
                     15-YEAR STRUCTURAL WARRANTY

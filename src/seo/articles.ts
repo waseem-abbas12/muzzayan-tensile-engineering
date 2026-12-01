@@ -1826,4 +1826,394 @@ export const ARTICLES: TopicDef[] = [
       { question: 'Does a dark shade get hotter?', answer: 'Yes. Dark fabric absorbs more sun, so the space underneath is warmer than under white, beige or light grey.' },
     ],
   },
+  // ─────────────────────────────────────────────────────────────
+  {
+    key: 'blog-fabric-replacement',
+    path: '/blog/tensile-fabric-replacement-guide',
+    label: 'Tensile Fabric Replacement Guide',
+    title: 'Tensile Fabric Replacement: When to Re-Tension or Replace | MTE',
+    description:
+      'Is your car shade fabric sagging, torn or faded? How to tell whether it needs re-tensioning, a repair or new fabric, and how replacement on an old frame works.',
+    eyebrow: 'Guide · Repairs',
+    h1: 'Tensile Fabric Replacement: Re-Tension, Repair or Replace?',
+    lead: 'Most tired car shades do not need a new frame. A sagging shade often only needs re-tensioning, a small tear can sometimes be patched, and a faded or brittle fabric can be replaced on the existing steel. The trick is knowing which one you are looking at, because the wrong fix costs money and still leaves you with a shade that holds water.',
+    ogImage: '/images/detail.jpg',
+    breadcrumbParent: ['/blog', 'Blog'],
+    article: { published: '2026-12-01', updated: '2026-12-01', readMins: 6 },
+    blocks: [
+      {
+        kind: 'section',
+        h2: 'Signs your shade needs attention',
+        items: [
+          'Water collects in a pocket after rain instead of running off.',
+          'The fabric flaps or drums loudly in the wind.',
+          'Wrinkles have appeared that were not there when it was new.',
+          'Small holes, worn corners or tears near the edges and fixing points.',
+          'The fabric feels stiff or chalky, or light now comes through it.',
+          'Rust stains running from the frame onto the fabric.',
+        ],
+      },
+      {
+        kind: 'section',
+        h2: 'Re-tensioning: when the fabric is fine but loose',
+        paras: [
+          'Tensile fabric is installed stretched tight, and over the first year or two it can relax slightly, especially after a very hot summer. Fixings and cables can also loosen after storms. If the fabric itself is still strong, clean and waterproof, the fix is to pull it tight again at the corners and edges.',
+          'Do not leave a slack shade until the monsoon. A loose membrane lets rainwater pond, and a pond of water is heavy enough to stretch the fabric further or bend a light frame. Re-tensioning before the rains is the cheapest maintenance you can do.',
+        ],
+      },
+      {
+        kind: 'section',
+        h2: 'Repair: small, local damage',
+        paras: [
+          'A small cut from a falling branch or a sharp object can often be repaired with a welded or bonded patch of matching fabric, as long as the area around it is still sound. Repairs are not a good idea when the fabric is torn along a seam under high tension, when there are many holes, or when the material has become brittle with age. In those cases a patch only moves the failure a few inches.',
+        ],
+      },
+      {
+        kind: 'section',
+        h2: 'Replace: when the fabric has reached the end of its life',
+        paras: [
+          'Fabric ages fastest in strong sun, dust and polluted air. Cheap HDPE net and thin uncoated sheet wear out much sooner than coated PVC or PVDF membranes. When the fabric is brittle, discoloured right through, leaking in several places or tearing easily, it is time for new fabric.',
+          'Replacing the fabric is also a chance to upgrade. Many older shades in Lahore and Rawalpindi were built with HDPE net, which lets rain through. Changing to a coated PVC or PVDF membrane makes the same shade fully waterproof. Our international-grade fabric is heat proof and waterproof and is designed for up to 20 years of service.',
+        ],
+      },
+      {
+        kind: 'section',
+        h2: 'Can new fabric go on my old frame?',
+        paras: [
+          'Usually yes, but the frame must be checked first. We look at:',
+        ],
+        items: [
+          'Rust at the base of columns, welds and fixing plates.',
+          'Bent arms or pipes from wind or a vehicle impact.',
+          'Foundations: cracks, movement or loose anchor bolts.',
+          'Whether the frame is strong enough for a waterproof membrane, which catches more wind and rain load than open net.',
+        ],
+        after: [
+          'If the frame is sound, it is cleaned, any rust is treated and repainted, and new fabric is cut and welded to fit it. If parts are weak, we replace or strengthen those parts rather than the whole structure where we can.',
+        ],
+      },
+      {
+        kind: 'section',
+        h2: 'How replacement works',
+        items: [
+          'Site visit: we measure the existing frame and check its condition.',
+          'Fabric pattern: the new membrane is cut and heat-welded in the workshop to the frame size.',
+          'Removal: the old fabric is taken down and the frame is cleaned and touched up.',
+          'Installation: the new fabric is fitted and tensioned evenly at every corner and edge.',
+          'Handover: we show you what to check during the year, especially before the monsoon.',
+        ],
+      },
+      {
+        kind: 'section',
+        h2: 'Shades built by other companies',
+        paras: [
+          `We also look at shades installed by other contractors and assess each one on its own condition. Repairs, re-tensioning and fabric replacement are all services we offer from our Lahore and Islamabad workshops. Call or WhatsApp ${phone} for a free site survey.`,
+        ],
+      },
+      {
+        kind: 'links',
+        h2: 'Related',
+        links: [
+          ['/blog/tensile-shade-maintenance-guide', 'Tensile shade maintenance guide'],
+          ['/blog/pvc-vs-pvdf-vs-hdpe-tensile-fabric', 'PVC vs PVDF vs HDPE fabric'],
+          ['/blog/how-long-does-a-tensile-shade-last', 'How long does a tensile shade last?'],
+          ['/pvc-fabric-shades', 'PVC fabric shades'],
+        ],
+      },
+    ],
+    faqs: [
+      { question: 'Purane frame par naya fabric lag sakta hai?', answer: 'Aksar haan. Pehle frame, welding aur foundation check hoti hai. Agar frame mazboot hai to zang saaf karke naya fabric lagaya jata hai.' },
+      { question: 'Shade dheela ho gaya hai, kya fabric badalna parega?', answer: 'Zaroori nahi. Agar fabric theek hai to sirf re-tensioning kaafi hoti hai. Barish se pehle karwa lein taa ke paani jama na ho.' },
+      { question: 'Can you replace HDPE net with waterproof fabric?', answer: 'Yes, if the frame is strong enough for the extra wind and rain load. We check the frame first and strengthen parts if needed.' },
+    ],
+  },
+  // ─────────────────────────────────────────────────────────────
+  {
+    key: 'blog-foundation',
+    path: '/blog/car-shade-foundation-guide',
+    label: 'Car Shade Foundation Guide',
+    title: 'Car Shade Foundation Design: Footings, Anchor Bolts & Wall Fixing | MTE',
+    description:
+      'Why the foundation decides whether a car parking shade stays straight. Footings for cantilever and pole sheds, anchor bolts, fixing to walls and existing floors.',
+    eyebrow: 'Guide · Engineering',
+    h1: 'Car Shade Foundation Design: What Holds the Shade Up',
+    lead: 'People choose a car shade by its fabric and shape, but the part that decides whether it stays straight for years is underground. A tensile shade is light, yet wind pulls hard on it, both sideways and upwards. The foundation and its anchor bolts have to resist that pull, which is why a shade on a weak footing leans, rocks or fails in the first strong storm.',
+    ogImage: '/images/project_cantilever_parking.jpg',
+    breadcrumbParent: ['/blog', 'Blog'],
+    article: { published: '2026-12-01', updated: '2026-12-01', readMins: 6 },
+    blocks: [
+      {
+        kind: 'section',
+        h2: 'Why a light shade needs a strong base',
+        paras: [
+          'A fabric roof weighs little, so it is tempting to think a small block of concrete will do. The real load is wind. A stretched membrane acts like a sail: a gust can push it sideways and lift it upwards at the same time. On a cantilever shade, the arm reaching over the car also tries to tip the column forward. The footing must be heavy and deep enough to stop the column from rotating or pulling out of the ground.',
+        ],
+      },
+      {
+        kind: 'section',
+        h2: 'Cantilever shades: the most demanding',
+        paras: [
+          'A cantilever shade has columns only at the back, so all the load comes down through one line of footings. Those footings work hard, because they hold both the weight and the overturning effect of the long arm. They are designed for the span of the arm, the height, the fabric area and the wind exposure of the site. A rooftop or an open plot on the edge of the city sees stronger gusts than a sheltered driveway between houses.',
+          'This is also why a cantilever shade should never be copied from another house with different soil or a longer span. The footing is part of the design, not an afterthought.',
+        ],
+      },
+      {
+        kind: 'section',
+        h2: 'Pole and 4-post sheds',
+        paras: [
+          'A 4-post or 2-post shed spreads the load over more columns, so each footing carries less. The footings are usually smaller than for a cantilever of the same size, but they still need to resist uplift. Long rows of commercial parking also need bracing so the whole line does not sway.',
+        ],
+      },
+      {
+        kind: 'section',
+        h2: 'Anchor bolts and base plates',
+        items: [
+          'Anchor bolts are set in the concrete and the column base plate is bolted to them.',
+          'Their position must be accurate. If the bolts are out, the column will not sit plumb.',
+          'Bolts are tightened, levelled and protected from rust once the frame is up.',
+          'On an existing concrete floor, chemical or mechanical anchors can be drilled in, but only after checking the slab is thick and strong enough.',
+        ],
+      },
+      {
+        kind: 'section',
+        h2: 'Fixing to a wall instead of the ground',
+        paras: [
+          'A wall mounted shade moves the load into a wall, so the wall becomes the foundation. A solid brick or concrete wall in good condition can carry brackets well. A thin boundary wall, a wall with cracks or a wall shared with a neighbour may not, and in that case we suggest a slim column at the back instead. We check the wall during the survey before recommending a wall fixing.',
+        ],
+      },
+      {
+        kind: 'section',
+        h2: 'Site conditions we check',
+        items: [
+          'Soil: filled ground, soft soil and old plots behave differently from firm natural ground.',
+          'Underground lines: water, gas, sewer and electricity must be traced before digging.',
+          'Drainage: footings should not sit where rainwater collects.',
+          'Existing floors: tiles, pavers or a thin slab may need cutting and a proper footing beneath.',
+          'Exposure: rooftops and open plots get stronger wind than sheltered driveways.',
+        ],
+      },
+      {
+        kind: 'section',
+        h2: 'Mistakes that make shades lean',
+        items: [
+          'Footings sized by guesswork or copied from another site.',
+          'Columns bolted into floor tiles or a thin topping instead of real concrete.',
+          'Concrete loaded before it has had time to gain strength.',
+          'No allowance for uplift, so the shade rocks in strong gusts.',
+        ],
+        after: [
+          `Our engineering team designs the footing for each site after a free survey, in Lahore, Islamabad, Rawalpindi and across Pakistan. Call or WhatsApp ${phone}.`,
+        ],
+      },
+      {
+        kind: 'links',
+        h2: 'Related',
+        links: [
+          ['/cantilever-car-parking-shades', 'Cantilever car parking shades'],
+          ['/blog/wall-mounted-car-shade-guide', 'Wall mounted car shade guide'],
+          ['/blog/can-tensile-shades-survive-storms', 'Can tensile shades survive storms?'],
+          ['/blog/pole-parking-shed-guide', 'Pole parking shed: 2-post vs 4-post'],
+        ],
+      },
+    ],
+    faqs: [
+      { question: 'Cantilever shade ki foundation itni bari kyun hoti hai?', answer: 'Kyun ke saare columns peeche hote hain aur lamba arm column ko aage ki taraf girane ki koshish karta hai. Hawa bhi shade ko upar khenchti hai, is liye footing gehri aur bhaari banani parti hai.' },
+      { question: 'Kya shade ko purane farsh par bolt kiya ja sakta hai?', answer: 'Sirf tab jab slab mota aur mazboot ho. Tiles ya patli tah par column lagana theek nahi, wahan sahi footing banani chahiye.' },
+      { question: 'Can a shade be fixed to my boundary wall?', answer: 'If the wall is solid and in good condition, yes. A thin, cracked or shared wall may need a slim column instead. We check during the survey.' },
+    ],
+  },
+  // ─────────────────────────────────────────────────────────────
+  {
+    key: 'blog-steel-finish',
+    path: '/blog/galvanized-vs-painted-steel-frame',
+    label: 'Galvanized vs Painted Steel Frame',
+    title: 'Galvanized vs Painted Steel Shade Frame: Rust, Karachi & Lifespan | MTE',
+    description:
+      'Hot-dip galvanized or painted steel for a car shade or shed frame? How each protects against rust, why coastal Karachi is different, and what to ask your supplier.',
+    eyebrow: 'Guide · Materials',
+    h1: 'Galvanized vs Painted Steel Frames for Shades and Sheds',
+    lead: 'The fabric usually gets the attention, but rust in the steel frame is what ends many shades early. The finish on the steel decides how quickly that happens. Paint, hot-dip galvanizing, and galvanizing with paint on top each protect steel in a different way, and the right choice depends on where you are. A sheltered porch in Islamabad and a seafront plot in Karachi are very different jobs.',
+    ogImage: '/images/project_industrial_warehouse.jpg',
+    breadcrumbParent: ['/blog', 'Blog'],
+    article: { published: '2026-12-01', updated: '2026-12-01', readMins: 6 },
+    blocks: [
+      {
+        kind: 'section',
+        h2: 'How steel rusts on a shade',
+        paras: [
+          'Steel rusts when water and oxygen reach bare metal. On a shade frame the trouble spots are always the same: the base of the columns where water and dust sit, welds, bolt holes, the inside of pipes and anywhere the coating has been scratched during installation. Salt in the air, as in Karachi, and industrial pollution speed the process up.',
+        ],
+      },
+      {
+        kind: 'section',
+        h2: 'Painted steel',
+        paras: [
+          'Painted frames are cleaned, primed and given a top coat, often a PU or epoxy system. A good paint system on properly prepared steel looks smart and comes in any colour. Its weakness is that paint is only a barrier: once it is scratched or chipped, rust can start at that spot and creep underneath. Painted frames need touch-ups over the years, especially at the column bases.',
+        ],
+      },
+      {
+        kind: 'section',
+        h2: 'Hot-dip galvanized steel',
+        paras: [
+          'In hot-dip galvanizing, the finished steel parts are dipped in molten zinc. The zinc bonds to the steel inside and out, including the inside of pipes, which paint cannot reach. Zinc also protects the steel sacrificially: if the surface is scratched, the zinc around it corrodes first and protects the exposed steel. The finish is a dull silver-grey rather than a chosen colour.',
+        ],
+      },
+      {
+        kind: 'section',
+        h2: 'Galvanized plus paint (duplex)',
+        paras: [
+          'For the best of both, galvanized steel can also be painted. The zinc protects the steel, and the paint protects the zinc and gives the colour you want. This combination is worth considering for coastal sites, rooftops and any project where the frame must look good for a long time.',
+        ],
+      },
+      {
+        kind: 'compare',
+        h2: 'Quick comparison',
+        headers: ['', 'Painted', 'Hot-dip galvanized', 'Galvanized + paint'],
+        rows: [
+          ['Protection inside pipes', 'Limited', 'Yes', 'Yes'],
+          ['If scratched', 'Rust can start', 'Zinc protects', 'Zinc protects'],
+          ['Colour choice', 'Any', 'Silver-grey', 'Any'],
+          ['Upkeep', 'Regular touch-ups', 'Low', 'Low'],
+          ['Best for', 'Sheltered inland sites', 'Most outdoor frames', 'Coastal and high-exposure sites'],
+        ],
+      },
+      {
+        kind: 'section',
+        h2: 'Why coastal Karachi is different',
+        paras: [
+          'Near the sea, humid air carries salt that settles on the frame and keeps the surface damp. Paint alone struggles here, and plain bolts and cables can rust quickly. For Karachi, especially Clifton, DHA and sites near the coast, the frame finish, the bolts and the cable fittings all matter. Stainless or galvanized fittings, sealed joints and drainage at the column bases help a great deal.',
+        ],
+      },
+      {
+        kind: 'section',
+        h2: 'Lahore, Islamabad and Rawalpindi',
+        paras: [
+          'Inland, the threats are monsoon rain, dust that holds moisture against the steel, and pollution near busy roads and industrial areas. A good paint system works on many sheltered residential shades. For industrial sheds, open parking lots and rooftops, galvanizing gives more peace of mind.',
+        ],
+      },
+      {
+        kind: 'section',
+        h2: 'What to ask any supplier',
+        items: [
+          'Is the frame hot-dip galvanized, painted, or both? Get it written in the quotation.',
+          'How is the steel cleaned and primed before painting?',
+          'What are the bolts and cable fittings made of?',
+          'How are welds and cut ends protected after site work?',
+          'What does the warranty cover for the frame?',
+        ],
+        after: [
+          `We state the steel finish in every written quotation, and our structural warranty is up to 15 years. Call or WhatsApp ${phone} for a free site survey anywhere in Pakistan.`,
+        ],
+      },
+      {
+        kind: 'links',
+        h2: 'Related',
+        links: [
+          ['/car-parking-shades-karachi', 'Car parking shades in Karachi'],
+          ['/industrial-sheds', 'Industrial sheds'],
+          ['/blog/how-to-choose-a-tensile-shade-company', 'How to choose a tensile shade company'],
+          ['/blog/tensile-shade-maintenance-guide', 'Tensile shade maintenance guide'],
+        ],
+      },
+    ],
+    faqs: [
+      { question: 'Galvanized aur painted frame mein kya farq hai?', answer: 'Paint sirf upar ki tah hai, khurachne par zang lag sakta hai. Galvanizing mein zinc steel ke andar bahar chipak jata hai aur khurach par bhi steel ko bachata hai.' },
+      { question: 'Karachi mein shade ka frame kaisa hona chahiye?', answer: 'Samandar ke qareeb galvanized frame, behtar ho to upar paint bhi, aur stainless ya galvanized bolts aur fittings. Namak wali hawa sirf paint wale steel ko jaldi kharab karti hai.' },
+      { question: 'Is a painted frame good enough for a house in Lahore?', answer: 'For a sheltered residential shade, a properly applied paint system can work well with touch-ups over the years. Open, rooftop and industrial sites benefit more from galvanizing.' },
+    ],
+  },
+  // ─────────────────────────────────────────────────────────────
+  {
+    key: 'blog-shapes',
+    path: '/blog/tensile-shapes-explained',
+    label: 'Tensile Shapes Explained',
+    title: 'Dome Shed, Hyper Shed, Pyramid Shade: Tensile Shapes Explained | MTE',
+    description:
+      'Dome shed, hyper (hypar) shed, pyramid, conical, barrel vault and sail shades: what each tensile shape looks like, how it handles rain and wind, and where it fits best.',
+    eyebrow: 'Guide · Designs',
+    h1: 'Dome Shed, Hyper Shed, Pyramid Shade: Tensile Shapes Explained',
+    lead: 'Search for a shade in Pakistan and you will see names like dome shed, hyper shed, pyramid shade and sail shade. They are not just styles. Fabric only works when it is curved and stretched, so every tensile shape is a different way of giving the membrane that curve. Each one sheds rain, handles wind and fills space in its own way.',
+    ogImage: '/images/hero_flagship.jpg',
+    breadcrumbParent: ['/blog', 'Blog'],
+    article: { published: '2026-12-01', updated: '2026-12-01', readMins: 6 },
+    blocks: [
+      {
+        kind: 'section',
+        h2: 'Why shape matters in fabric structures',
+        paras: [
+          'A flat sheet of fabric sags, flaps and collects water. When the same fabric is pulled into a double curve, it becomes stiff and stable, and rain runs off it. That is why tensile shades are never flat. The shape you choose decides the look, the height at the edges, where rainwater goes and how many columns you need.',
+        ],
+      },
+      {
+        kind: 'section',
+        h2: 'Hyper shed (hypar)',
+        paras: [
+          'A hyper or hypar shed is a four-cornered sail with two high corners and two low corners, which twists the fabric into a saddle shape. It looks modern and light, works over porches, cafe seating, gardens and gates, and can be combined in groups at different heights for a striking roof. Rain runs to the low corners, so think about where that water will land.',
+        ],
+      },
+      {
+        kind: 'section',
+        h2: 'Dome shed and barrel vault',
+        paras: [
+          'In a dome shed or barrel vault, the fabric is pulled over curved steel arches. The result is a rounded roof that sheds rain well and gives good height in the middle. Barrel vaults suit long spaces: walkways, school assembly areas, rows of parking and covered markets. A dome covers a more square area, such as a courtyard or a seating zone.',
+        ],
+      },
+      {
+        kind: 'section',
+        h2: 'Pyramid and conical shades',
+        paras: [
+          'Here the fabric rises from the edges to a central peak, held up by a mast or a ring. Pyramid shades have straight edges; conical shades are rounder. They work well over a single car bay, a play area, a pool deck or a group of tables, and look good repeated in a row. Water runs outward to all edges, so the ground around them should drain well.',
+        ],
+      },
+      {
+        kind: 'section',
+        h2: 'Cantilever',
+        paras: [
+          'A cantilever shade has its columns only on one side and the fabric reaches forward over the space. It is the favourite for house driveways and plazas in Lahore, Islamabad and Rawalpindi, because there are no poles at the front of the car. It needs strong foundations at the back.',
+        ],
+      },
+      {
+        kind: 'section',
+        h2: 'Sail shades',
+        paras: [
+          'Sail shades are triangles or squares of fabric stretched between posts or walls, often overlapping at different angles. They are a low-key, garden-friendly option for lawns, pools and terraces. Open sails made from shade net give shade and airflow; coated fabric sails also keep off rain if the slope is right.',
+        ],
+      },
+      {
+        kind: 'compare',
+        h2: 'Which shape fits where',
+        headers: ['Shape', 'Good for', 'Rain', 'Look'],
+        rows: [
+          ['Hyper (hypar)', 'Porches, cafes, gardens, gates', 'Runs to low corners', 'Modern, sculptural'],
+          ['Dome / barrel vault', 'Walkways, schools, parking rows, markets', 'Sheds evenly to the sides', 'Rounded, spacious'],
+          ['Pyramid / conical', 'Single bays, play areas, pool decks, seating', 'Runs to all edges', 'Classic, repeatable'],
+          ['Cantilever', 'Driveways, plazas, showrooms', 'Runs to the back or front edge', 'Clean, no front poles'],
+          ['Sail', 'Lawns, terraces, pools', 'Depends on slope and fabric', 'Light, informal'],
+        ],
+      },
+      {
+        kind: 'section',
+        h2: 'Choosing for your site',
+        paras: [
+          'Start with what happens under the shade: cars, people walking, seating or play. Then look at the space: how much width, where columns can go and where rainwater can drain. Finally think about the building next to it, because the shade should suit the elevation. During a free site survey we sketch the options that fit and explain the trade-offs.',
+          `Call or WhatsApp ${phone}. Workshops in Lahore (Ferozepur Road) and Islamabad (G-12/4).`,
+        ],
+      },
+      {
+        kind: 'links',
+        h2: 'Related',
+        links: [
+          ['/tensile-structures', 'Tensile structures'],
+          ['/blog/what-is-a-tensile-structure', 'What is a tensile structure?'],
+          ['/blog/car-parking-shade-designs-pakistan', 'Car parking shade designs: 7 types'],
+          ['/tensile-structures-lahore', 'Tensile structures in Lahore'],
+        ],
+      },
+    ],
+    faqs: [
+      { question: 'Hyper shed aur dome shed mein kya farq hai?', answer: 'Hyper shed char konon wala mura hua sail hai, do kone oonche aur do neeche. Dome shed mein fabric gol arches par khincha hota hai, jo lambi jagah ke liye behtar hai.' },
+      { question: 'Ghar ke porch ke liye kaun si shape behtar hai?', answer: 'Driveway ke liye aam tor par cantilever, kyun ke aage pole nahi aata. Garden ya gate par hyper shed khoobsurat lagta hai.' },
+      { question: 'Do all tensile shapes keep out rain?', answer: 'With coated PVC or PVDF fabric and a proper slope, yes. Open shade net gives shade but lets rain through.' },
+    ],
+  },
 ];

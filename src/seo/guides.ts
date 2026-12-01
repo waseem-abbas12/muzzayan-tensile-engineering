@@ -242,6 +242,7 @@ export const GUIDES: Record<string, PageGuideDef> = {
           { label: 'Car parking shades in Bahria Town', href: '/car-parking-shades-bahria-town' },
           { label: 'Tensile structures in Rawalpindi', href: '/tensile-structures-rawalpindi' },
           { label: 'Industrial sheds in Rawalpindi', href: '/industrial-sheds-rawalpindi' },
+          { label: 'Old shade? Fabric replacement guide', href: '/blog/tensile-fabric-replacement-guide' },
         ],
       },
     ],
@@ -456,6 +457,7 @@ export const GUIDES: Record<string, PageGuideDef> = {
           { label: 'Car parking shades Islamabad', href: '/car-parking-shades-islamabad' },
           { label: 'Car parking shades Rawalpindi', href: '/car-parking-shades-rawalpindi' },
           { label: 'Car parking shades Karachi', href: '/car-parking-shades-karachi' },
+          { label: 'Galvanized vs painted steel frames', href: '/blog/galvanized-vs-painted-steel-frame' },
         ],
       },
       {
@@ -484,6 +486,7 @@ export const GUIDES: Record<string, PageGuideDef> = {
         ],
         links: [
           { label: '7 car parking shade designs with photos', href: '/blog/car-parking-shade-designs-pakistan' },
+          { label: 'Dome, hyper and pyramid shapes explained', href: '/blog/tensile-shapes-explained' },
           { label: 'Car porch and wall mounted shades', href: '/car-porch-shades' },
         ],
       },
@@ -556,6 +559,7 @@ export const GUIDES: Record<string, PageGuideDef> = {
         links: [
           { label: 'Cantilever shades in Lahore', href: '/car-parking-shades-lahore' },
           { label: 'Cantilever shades in Islamabad', href: '/car-parking-shades-islamabad' },
+          { label: 'Car shade foundation design', href: '/blog/car-shade-foundation-guide' },
         ],
       },
     ],
@@ -578,6 +582,7 @@ export const GUIDES: Record<string, PageGuideDef> = {
         links: [
           { label: 'Car porch shades in Lahore', href: '/car-parking-shades-lahore' },
           { label: 'Car porch shades in Islamabad', href: '/car-parking-shades-islamabad' },
+          { label: 'Wall fixing and foundations', href: '/blog/car-shade-foundation-guide' },
         ],
       },
       {
@@ -653,6 +658,7 @@ export const GUIDES: Record<string, PageGuideDef> = {
           { label: 'Industrial sheds Lahore', href: '/industrial-sheds-lahore' },
           { label: 'Industrial sheds Islamabad', href: '/industrial-sheds-islamabad' },
           { label: 'Industrial sheds Rawalpindi', href: '/industrial-sheds-rawalpindi' },
+          { label: 'Galvanized vs painted steel frames', href: '/blog/galvanized-vs-painted-steel-frame' },
         ],
       },
       {
@@ -703,7 +709,11 @@ export const GUIDES: Record<string, PageGuideDef> = {
           'Cantilever: fabric hanging from one side, with no front columns.',
           'Sail shades: overlapping triangles or squares, used over gardens and pools.',
         ],
-        links: [{ label: 'What is a tensile structure?', href: '/blog/what-is-a-tensile-structure' }],
+        links: [
+          { label: 'What is a tensile structure?', href: '/blog/what-is-a-tensile-structure' },
+          { label: 'Tensile shapes explained', href: '/blog/tensile-shapes-explained' },
+          { label: 'Fabric replacement and re-tensioning', href: '/blog/tensile-fabric-replacement-guide' },
+        ],
       },
     ],
     faqs: [],

@@ -1,5 +1,9 @@
 # Run log (newest first)
 
+2026-12-01 (run 2): added https://www.muzzayantensileengineering.com/blog/tensile-fabric-replacement-guide (+ links from /tensile-structures, /car-parking-shades-rawalpindi)
+2026-12-01 (run 2): added https://www.muzzayantensileengineering.com/blog/car-shade-foundation-guide (+ links from /cantilever-car-parking-shades, /car-porch-shades)
+2026-12-01 (run 2): added https://www.muzzayantensileengineering.com/blog/galvanized-vs-painted-steel-frame (+ links from /car-parking-shades, /industrial-sheds)
+2026-12-01 (run 2): added https://www.muzzayantensileengineering.com/blog/tensile-shapes-explained (+ links from /tensile-structures, /car-parking-shades)
 2026-11-30 (run 3): added area sections Gulberg + Johar Town on https://www.muzzayantensileengineering.com/car-parking-shades-lahore and F-sectors + DHA on https://www.muzzayantensileengineering.com/car-parking-shades-islamabad (competitor gap vs sztensile.com)
 2026-11-30 (run 2): added https://www.muzzayantensileengineering.com/blog/restaurant-rooftop-tensile-shade (+ link from /tensile-structures-lahore)
 2026-11-30 (run 2): added https://www.muzzayantensileengineering.com/blog/hospital-parking-and-walkway-shades (+ links from /swimming-pool-shades, /tensile-structures-islamabad)

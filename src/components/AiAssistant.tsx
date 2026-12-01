@@ -20,7 +20,7 @@ export const AiAssistant: React.FC<{ openSurveyModal?: () => void }> = ({ openSu
       text: 'Assalam-o-Alaikum! I am your MTE Tensile Architectural AI Consultant. How can I assist with your shading or steel structure project today?',
       options: [
         'How to Get a Quote',
-        'German Mehler vs Ferrari PVDF',
+        'PVC vs PVDF fabric',
         'Book Free Laser Site Survey',
         'Industrial Factory Sheds'
       ],
@@ -56,10 +56,10 @@ export const AiAssistant: React.FC<{ openSurveyModal?: () => void }> = ({ openSu
       let opts: string[] | undefined = undefined;
 
       if (lower.includes('rate') || lower.includes('cost') || lower.includes('price') || lower.includes('sq ft') || lower.includes('parking')) {
-        reply = 'Every shade is designed and quoted for its own site, so we do not publish fixed rates. Price depends on the fabric (HDPE, German Mehler PVC or PVDF), the size and span, the number of car bays and the steel. Book a free site survey or WhatsApp 0302 4001063 and our engineer will send a written quotation.';
+        reply = 'Every shade is designed and quoted for its own site, so we do not publish fixed rates. Price depends on the fabric (HDPE, German PVC coated fabric or PVDF), the size and span, the number of car bays and the steel. Book a free site survey or WhatsApp 0302 4001063 and our engineer will send a written quotation.';
         opts = ['Book Free Laser Site Survey', 'WhatsApp Chief Engineer', 'Calculate Dimensions'];
       } else if (lower.includes('mehler') || lower.includes('ferrari') || lower.includes('fabric') || lower.includes('pvdf')) {
-        reply = 'We exclusively import authentic European architectural membranes:\n\n1. German Mehler Valmex (900 GSM): Featuring a dual-sided PVDF lacquer that prevents dirt adhesion and repels 98% of solar UV radiation.\n2. French Serge Ferrari (1050 GSM): Built with patented Précontraint tension technology, offering zero dimensional stretch under 140+ km/h squall winds.\n\nBoth fabrics carry official 10 to 15-year factory warranties against UV degradation, discoloration, and water leakage.';
+        reply = 'We exclusively import authentic European architectural membranes:\n\n1. international grade Valmex (900 GSM): Featuring a dual-sided PVDF lacquer that prevents dirt adhesion and repels 98% of solar UV radiation.\n2. French international grade (1050 GSM): Built with patented Précontraint tension technology, offering zero dimensional stretch under 140+ km/h squall winds.\n\nBoth fabrics carry official 10 to 15-year factory warranties against UV degradation, discoloration, and water leakage.';
         opts = ['How to Get a Quote', 'Book Free Laser Site Survey'];
       } else if (lower.includes('survey') || lower.includes('book') || lower.includes('visit') || lower.includes('free')) {
         reply = `We provide 100% FREE on-site laser surveys and custom 3D design elevations across Lahore (DHA, Bahria, Gulberg), Islamabad (All Sectors), Rawalpindi, and Karachi. Our senior structural engineer visits your location with fabric samples and laser meters.`;

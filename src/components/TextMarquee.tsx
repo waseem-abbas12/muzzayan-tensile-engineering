@@ -3,13 +3,13 @@ import React from 'react';
 export const TextMarquee: React.FC = () => {
   const items = [
     { text: "CANTILEVER CAR PARKING SHADES", highlight: true },
-    { text: "GERMAN MEHLER 900 GSM PVDF", highlight: false },
+    { text: "INTERNATIONAL GRADE 900 GSM FABRIC", highlight: false },
     { text: "PRE-ENGINEERED PEB STEEL SHEDS", highlight: true },
     { text: "15-YEAR ENGINEERED WARRANTY", highlight: false },
     { text: "ARCHITECTURAL TENSILE MEMBRANE", highlight: true },
     { text: "FREE LASER ON-SITE SURVEY", highlight: false },
     { text: "DHA & BAHRIA TOWN APPROVED", highlight: true },
-    { text: "FRENCH SERGE FERRARI PVDF", highlight: false },
+    { text: "HEAT PROOF & WATERPROOF PVDF", highlight: false },
     { text: "140+ KM/H WIND LOAD RESISTANCE", highlight: true },
     { text: "ZERO FRONT-COLUMN CLEARANCE", highlight: false },
   ];

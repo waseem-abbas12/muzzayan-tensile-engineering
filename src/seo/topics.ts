@@ -70,7 +70,7 @@ export const TOPICS: TopicDef[] = [
         kind: 'bullets',
         h2: 'What changes the price',
         items: [
-          'Fabric grade: HDPE shade cloth, German Mehler PVC, Serge Ferrari PVDF or PTFE glass-fibre membrane.',
+          'Fabric grade: HDPE shade cloth, German PVC coated fabric, PVDF-coated fabric or PTFE glass-fibre membrane.',
           'Covered area and cantilever span — longer spans need heavier steel sections.',
           'Number of car bays and the layout (single row, double row, wall-mounted).',
           'Steel specification and finish: hot-dip galvanizing, primer and PU paint.',
@@ -303,7 +303,7 @@ export const MORE_TOPICS: TopicDef[] = [
       'Tensile car porch shades for 1–4 cars: cantilever or post-supported, HDPE, PVC or PVDF fabric, galvanized steel. Waterproof and heat proof.',
     eyebrow: 'Residential car porch',
     h1: 'Car Porch Shades for Homes',
-    lead: `A car porch shade from ${company.name} keeps one to four cars out of the sun and rain with a tensile fabric roof on a galvanized steel frame. For most homes we recommend a cantilever design, so no front poles block the gate or car doors; HDPE shade cloth suits budget porches and German Mehler PVC or PVDF suits waterproof, long-life porches.`,
+    lead: `A car porch shade from ${company.name} keeps one to four cars out of the sun and rain with a tensile fabric roof on a galvanized steel frame. For most homes we recommend a cantilever design, so no front poles block the gate or car doors; HDPE shade cloth suits budget porches and German PVC coated fabric or PVDF suits waterproof, long-life porches.`,
     ogImage: '/images/hero.jpg',
     solutionSlug: 'cantilever',
     breadcrumbParent: ['/car-parking-shades', 'Car Parking Shades'],
@@ -577,7 +577,7 @@ export const MORE_TOPICS: TopicDef[] = [
         h2: 'Which fabric for which job',
         items: [
           'Budget car porch, garden or play area where some rain can pass through: HDPE shade cloth.',
-          'Home or office parking that must stay dry: German Mehler PVC.',
+          'Home or office parking that must stay dry: German PVC coated fabric.',
           'Commercial plazas, premium villas and anything you want to look new for 20+ years: PVDF.',
           'Stadiums, airports and landmark roofs: PTFE glass-fibre membrane.',
         ],
@@ -632,7 +632,7 @@ export const MORE_TOPICS: TopicDef[] = [
         kind: 'bullets',
         h2: 'The 10 checks',
         items: [
-          '1. Fabric brand and grade written on the quotation (for example Mehler PVC 900 GSM or Serge Ferrari PVDF), not just "imported fabric".',
+          '1. Fabric brand and grade written on the quotation (for example PVC coated fabric 900 GSM or PVDF-coated fabric), not just "imported fabric".',
           '2. Steel specification: pipe size, schedule or thickness, and whether it is hot-dip galvanized.',
           '3. A free site visit with measurements before the final price.',
           '4. A drawing or 3D design showing column positions, height and clearance.',

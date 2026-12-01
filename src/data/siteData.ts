@@ -88,7 +88,7 @@ export const company = {
   "shortName": "MTE",
   "tagline": "Pakistan's #1 Tensile Membrane Structures, Industrial Steel Sheds & Cantilever Car Parking Shades",
   "heroHeading": "Pakistan's Premier Tensile Architecture & Cantilever Car Parking Shades",
-  "heroSub": "Custom-engineered cantilever parking shades, tensile membrane roofs, and heavy industrial steel sheds in Lahore, Islamabad, Rawalpindi & Karachi. In-house fabrication, German Mehler PVDF fabric, and 15-year warranty.",
+  "heroSub": "Custom-engineered cantilever parking shades, tensile membrane roofs, and heavy industrial steel sheds in Lahore, Islamabad, Rawalpindi & Karachi. In-house fabrication and international grade, heat proof and waterproof fabric.",
   "phone": "0302 4001063",
   "phoneFormatted": "+92 302 4001063",
   "email": "info@muzzayantensile.com",
@@ -103,7 +103,7 @@ export const ceo = {
   "name": "Engr. Shaukat Rauf",
   "title": "Founder & Chief Executive Officer",
   "intro": "Engr. Shaukat Rauf is a Mechanical & Architectural Engineering professional with 18+ years of structural steel and tensile membrane experience spanning Saudi Arabia and Pakistan. After a distinguished career with industry giants including Haif Trading & Contracting (Riyadh), SAJCO, Sarwar & Company, FWO, and Descon Engineering, he founded Muzzayan Tensile Engineering to deliver uncompromising engineering precision.",
-  "message": "Tensile membrane architecture is not simply about stretching fabric over pipes — it is a precise science of dynamic form-finding, non-linear stress distribution, and rigorous metallurgical protection. At MTE, every structure is calculated to endure Pakistan's most severe 140+ km/h storms and 50°C summer heatwaves with zero compromise on elegance."
+  "message": "Tensile membrane architecture is not simply about stretching fabric over pipes — it is a precise science of dynamic form-finding, non-linear stress distribution, and rigorous metallurgical protection. At MTE, every structure is designed for the site's wind, rain and Pakistan's summer heat, without compromising on how it looks."
 };
 export const solutions: Solution[] = [
   {
@@ -114,7 +114,7 @@ export const solutions: Solution[] = [
     "desc": "Engineered specifically for luxury residences, corporate office parks, and commercial plazas in Lahore, Islamabad, and Karachi. Cantilever architecture places supporting posts entirely at the rear, eliminating door-ding hazards and giving drivers 100% unobstructed turning and parking clearance.",
     "features": [
       "100% obstruction-free front entrance (rear cantilevered posts)",
-      "German Mehler / Serge Ferrari 900 GSM PVDF fabric",
+      "International grade 900 GSM PVDF fabric",
       "Withstands up to 130 km/h wind gusts & heavy monsoon rains",
       "Full UV block (up to 98%), reducing car cabin temperatures by up to 15°C",
       "Hot-dip galvanized heavy-duty steel pipe with PU coating finish",
@@ -148,7 +148,7 @@ export const solutions: Solution[] = [
     "specs": {
       "span": "Up to 50 meters column-free span",
       "lightTransmission": "12% to 22% natural daylight diffusion",
-      "fabricWeight": "1,050–1,300 g/m² Mehler / Serge Ferrari",
+      "fabricWeight": "1,050–1,300 g/m² international grade",
       "cableSystem": "Grade 316 marine-grade stainless steel tension cables"
     }
   },
@@ -215,7 +215,7 @@ export const solutions: Solution[] = [
     "idealFor": "Gymkhana clubs, private residential villas, hotel infinity pools, campus connecting corridors.",
     "image": "/images/luxury_pool.jpg",
     "specs": {
-      "fabricType": "Commercial 95 HDPE Mesh (340 g/m²) or Mehler Valmex PVDF",
+      "fabricType": "Commercial 95 HDPE Mesh (340 g/m²) or international grade PVDF",
       "uvProtection": "Up to 98% UVR Block",
       "corrosionProtection": "Grade 316 Stainless Steel rigging & marine primers",
       "warranty": "10 to 15 years fabric & structural warranty"
@@ -356,39 +356,15 @@ export const projects: Project[] = [
     "description": "Custom-designed shading and architectural tensile structures installed at Governor House, Lahore — fabricated and installed to exacting government specifications with premium-grade materials."
   }
 ];
-export const testimonials = [
-  {
-    "quote": "We'd used other shade contractors before. The difference with Muzzayan Tensile Engineering was immediate — they came to site, asked questions nobody else had asked, and came back with something that genuinely fitted the space.",
-    "author": "Tariq Mahmood",
-    "designation": "Director, Gulberg Commercial Properties",
-    "project": "Corporate Canopy · Lahore 2024"
-  },
-  {
-    "quote": "The pool canopy has changed how we use the house. We're outside from morning to evening now. The fact that it looks considered — not like an afterthought — is what I'm most pleased about.",
-    "author": "Sana Mirza",
-    "designation": "Homeowner",
-    "project": "Residential Pool Shade · Islamabad 2023"
-  },
-  {
-    "quote": "From the first site visit to handover, I knew exactly what was happening and why. The team stayed on site until the tensioning was right. That level of care is rare in Pakistan.",
-    "author": "Usman Farooqi",
-    "designation": "Managing Director, The Jasmine Hotel",
-    "project": "Terrace Walkway · Rawalpindi 2024"
-  },
-  {
-    "quote": "They solved a drainage problem three other contractors had ignored for two years. The membrane channels water exactly where we needed it. No complaints since day one.",
-    "author": "Rabia Chaudhry",
-    "designation": "Estate Manager, DHA Villa Complex",
-    "project": "Entry Canopy · Lahore 2023"
-  }
-];
+// No invented testimonials: real reviews live on Google.
+export const testimonials: { quote: string; author: string; designation: string; project: string }[] = [];
 export const faqCategories = [
   {
     "name": "Quotes & Costs",
     "faqs": [
       {
         "question": "How much does a car parking shade cost in Pakistan?",
-        "answer": "Every shade is quoted for its own site, because the price depends on the fabric grade (HDPE, Mehler PVC, PVDF or PTFE), the covered area and cantilever span, the number of car bays, the steel specification and the foundation. We do not publish fixed rates; after a free site survey anywhere in Pakistan we send a detailed written quotation. Call or WhatsApp 0302 4001063."
+        "answer": "Every shade is quoted for its own site, because the price depends on the fabric grade (HDPE, PVC coated fabric, PVDF or PTFE), the covered area and cantilever span, the number of car bays, the steel specification and the foundation. We do not publish fixed rates; after a free site survey anywhere in Pakistan we send a detailed written quotation. Call or WhatsApp 0302 4001063."
       },
       {
         "question": "What affects the price of a tensile shade structure?",
@@ -400,7 +376,7 @@ export const faqCategories = [
       },
       {
         "question": "Which is better for a parking shade: HDPE, PVC or PVDF?",
-        "answer": "HDPE is the most affordable and breathable but not waterproof, lasting about 7–10 years. Mehler PVC is fully waterproof and lasts 15–20 years. Serge Ferrari PVDF has a self-cleaning top coat and lasts 25+ years, making it the best long-term value for commercial and premium residential projects."
+        "answer": "HDPE is the most affordable and breathable but not waterproof, lasting about 7–10 years. PVC coated fabric is fully waterproof and lasts 15–20 years. PVDF-coated fabric has a self-cleaning top coat and lasts 25+ years, making it the best long-term value for commercial and premium residential projects."
       }
     ]
   },
@@ -528,19 +504,19 @@ export const locations: Record<string, LocationData> = {
     },
     "pricingGuide": [
       {
-        "material": "Australian HDPE Commercial Shade Cloth",
+        "material": "Commercial HDPE Shade Cloth",
         "durability": "7–10 Years",
         "warranty": "5 Years",
         "bestFor": "Residential car porch, swimming pool side, garden sunshade"
       },
       {
-        "material": "German Mehler PVC Fabric (900 GSM)",
+        "material": "International grade PVC Fabric (900 GSM)",
         "durability": "15–20 Years",
         "warranty": "10 Years",
         "bestFor": "Cantilever parking bays, DHA residences, commercial drop-offs"
       },
       {
-        "material": "French Serge Ferrari PVDF Membrane",
+        "material": "PVDF-coated Membrane (self-cleaning top coat)",
         "durability": "25+ Years",
         "warranty": "15 Years",
         "bestFor": "Executive plazas, sports arenas, architectural conic canopies"
@@ -600,7 +576,7 @@ export const locations: Record<string, LocationData> = {
     "faqs": [
       {
         "question": "How much does a car parking shade cost in Lahore?",
-        "answer": "The cost of a car parking shade in Lahore depends on the fabric (HDPE shade cloth, German Mehler PVC or PVDF), the structure (cantilever or post-supported), the number of cars and the site. Our engineers visit free of charge anywhere in Lahore, measure the site and send a written quotation with the design."
+        "answer": "The cost of a car parking shade in Lahore depends on the fabric (HDPE shade cloth, German PVC coated fabric or PVDF), the structure (cantilever or post-supported), the number of cars and the site. Our engineers visit free of charge anywhere in Lahore, measure the site and send a written quotation with the design."
       },
       {
         "question": "Does DHA Lahore allow cantilever car parking shades outside the house?",
@@ -649,19 +625,19 @@ export const locations: Record<string, LocationData> = {
     },
     "pricingGuide": [
       {
-        "material": "Australian HDPE Commercial Shade Cloth",
+        "material": "Commercial HDPE Shade Cloth",
         "durability": "7–10 Years",
         "warranty": "5 Years",
         "bestFor": "Residential driveway shade, garden canopy, school play zones"
       },
       {
-        "material": "German Mehler PVC Fabric (900 GSM)",
+        "material": "International grade PVC Fabric (900 GSM)",
         "durability": "15–20 Years",
         "warranty": "10 Years",
         "bestFor": "Cantilever parking bays, embassy villas, corporate plazas"
       },
       {
-        "material": "French Serge Ferrari PVDF Membrane",
+        "material": "PVDF-coated Membrane (self-cleaning top coat)",
         "durability": "25+ Years",
         "warranty": "15 Years",
         "bestFor": "Luxury villas in F-sectors & Chak Shahzad, institutional buildings"
@@ -711,7 +687,7 @@ export const locations: Record<string, LocationData> = {
       },
       {
         "title": "Premium European Fabrics",
-        "desc": "Only authentic German Mehler and French Serge Ferrari PVDF membranes used for superior color retention and fire-retardancy."
+        "desc": "Only authentic international grade and French PVDF-coated fabric membranes used for superior color retention and fire-retardancy."
       },
       {
         "title": "Capital VIP & Institutional Experience",
@@ -877,13 +853,13 @@ export const locations: Record<string, LocationData> = {
     },
     "pricingGuide": [
       {
-        "material": "German Mehler Marine PVDF (Anti-Fungal)",
+        "material": "international grade Marine PVDF (Anti-Fungal)",
         "durability": "15–20 Years",
         "warranty": "10 Years",
         "bestFor": "DHA & Clifton coastal villas, commercial parking, hotel drops"
       },
       {
-        "material": "French Serge Ferrari Marine Grade Fabric",
+        "material": "French international grade Marine Grade Fabric",
         "durability": "25+ Years",
         "warranty": "15 Years",
         "bestFor": "Luxury beachfront residences, yacht clubs, corporate towers"
@@ -959,7 +935,7 @@ export const locations: Record<string, LocationData> = {
 };
 export const engineeringFabrics = [
   {
-    "name": "German Mehler / French Ferrari PVDF",
+    "name": "International grade PVDF-coated fabric",
     "tensile": "2,800 N/5cm",
     "tear": "350 N",
     "lifespan": "20–25 Years",
@@ -970,7 +946,7 @@ export const engineeringFabrics = [
     "features": "Titanium dioxide top-lacquer, 100% waterproof, self-cleaning rainfall effect."
   },
   {
-    "name": "Australian HDPE Commercial Shade Cloth",
+    "name": "Commercial HDPE Shade Cloth",
     "tensile": "480 N/5cm",
     "tear": "110 N",
     "lifespan": "7–10 Years",

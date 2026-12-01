@@ -17,7 +17,7 @@ export const FabricInspector: React.FC = () => {
             Architectural Fabric & Material Specifications
           </h3>
           <p className="text-sm text-slate-600 dark:text-slate-400 mt-1">
-            Compare German PVDF, French Serge Ferrari, Australian HDPE, and PTFE glass fibre membranes.
+            Compare German PVDF, French international grade, Australian HDPE, and PTFE glass fibre membranes.
           </p>
         </div>
         <div className="text-xs text-gold-700 dark:text-gold-400 bg-gold-500/10 px-3.5 py-1.5 rounded-lg border border-gold-500/20 flex items-center gap-1.5 self-start md:self-auto font-medium">

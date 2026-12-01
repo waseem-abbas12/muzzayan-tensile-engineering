@@ -15,7 +15,7 @@ export const VideoGallerySection: React.FC<VideoGallerySectionProps> = ({ openSu
       title: 'Cantilever Vehicle Bay Wind & Deflection Resistance',
       category: 'Residential · DHA Lahore',
       poster: '/images/hero.jpg',
-      desc: 'Live footage demonstrating zero vibration under 120 km/h Potohar/Punjab squall winds, high-tension Mehler PVDF membrane stability, and clean integrated gutter rainwater runoff.',
+      desc: 'Live footage demonstrating zero vibration under 120 km/h Potohar/Punjab squall winds, high-tension international grade PVDF membrane stability, and clean integrated gutter rainwater runoff.',
       features: ['Rear Post Zero-Collision', '900 GSM German PVDF', '120 km/h Wind Rated']
     },
     {

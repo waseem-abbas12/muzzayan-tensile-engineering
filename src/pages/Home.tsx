@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { company, solutions, processSteps, testimonials, Project } from '../data/siteData';
+import { company, solutions, processSteps, Project } from '../data/siteData';
 import { TensileCanvas } from '../components/TensileCanvas';
 import { TextMarquee } from '../components/TextMarquee';
 import { ClientLogosMarquee } from '../components/ClientLogosMarquee';
@@ -200,7 +200,7 @@ export const Home: React.FC<HomeProps> = ({ setActivePage, openSurveyModal }) =>
                   </div>
                   <div className="p-2.5 rounded-xl bg-slate-100/90 dark:bg-navy-950/80 border border-slate-200 dark:border-slate-800/80">
                     <span className="text-[10px] text-slate-500 dark:text-slate-400 block uppercase">Membrane Grade</span>
-                    <strong className="text-gold-600 dark:text-gold-400 text-xs">Mehler PVDF 900g</strong>
+                    <strong className="text-gold-600 dark:text-gold-400 text-xs">international grade PVDF 900g</strong>
                   </div>
                   <div className="p-2.5 rounded-xl bg-slate-100/90 dark:bg-navy-950/80 border border-slate-200 dark:border-slate-800/80">
                     <span className="text-[10px] text-slate-500 dark:text-slate-400 block uppercase">Structural Steel</span>
@@ -432,43 +432,6 @@ export const Home: React.FC<HomeProps> = ({ setActivePage, openSurveyModal }) =>
       {/* 14. NATIONWIDE LOCATIONS SECTION */}
       <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <LocationsSection />
-      </section>
-
-      {/* 15. TESTIMONIALS */}
-      <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="text-center max-w-2xl mx-auto mb-10">
-          <span className="text-xs uppercase font-bold tracking-widest text-gold-600 dark:text-gold-400">
-            Client Verification
-          </span>
-          <h2 className="text-3xl font-heading font-bold text-slate-900 dark:text-white mt-1">
-            Endorsed by Pakistan's Property Developers & Homeowners
-          </h2>
-        </div>
-
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-          {testimonials.map((t, idx) => (
-            <div
-              key={idx}
-              className="glass-panel rounded-2xl p-6 border border-slate-200 dark:border-slate-800 flex flex-col justify-between"
-            >
-              <div>
-                <Quote className="w-8 h-8 text-gold-500/30 mb-3" />
-                <p className="text-xs sm:text-sm text-slate-600 dark:text-slate-300 leading-relaxed italic">
-                  "{t.quote}"
-                </p>
-              </div>
-              <div className="mt-6 pt-4 border-t border-slate-200 dark:border-slate-800 flex items-center justify-between">
-                <div>
-                  <h4 className="text-sm font-bold text-slate-900 dark:text-white">{t.author}</h4>
-                  <div className="text-[11px] text-slate-500 dark:text-slate-400">{t.designation}</div>
-                </div>
-                <span className="text-[10px] px-2.5 py-1 rounded bg-slate-100 dark:bg-slate-800 text-gold-600 dark:text-gold-400 font-medium border border-slate-200 dark:border-slate-700">
-                  {t.project}
-                </span>
-              </div>
-            </div>
-          ))}
-        </div>
       </section>
 
       {/* 16. FAQS SECTION */}

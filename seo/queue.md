@@ -17,10 +17,10 @@
 [x] 2026-12-01 article | car shade foundation design | /blog/car-shade-foundation-guide | footing, anchor bolts, wall fix
 [x] 2026-12-01 article | galvanized vs painted steel shade frame | /blog/galvanized-vs-painted-steel-frame | rust, coastal Karachi
 [x] 2026-12-01 article | dome shed, hyper shed, pyramid shade | /blog/tensile-shapes-explained | shapes, where each fits
-[ ] article | school canopy islamabad rawalpindi | /blog/school-shades-islamabad-rawalpindi | local angle of school guide
-[ ] article | mosque shed lahore | /blog/mosque-shed-lahore | local angle of mosque guide
-[ ] article | factory shed design lahore | /blog/factory-shed-design-lahore | span, cranes, ventilation
-[ ] article | cold storage shed pakistan | /blog/cold-storage-shed-guide | PU panels, insulation
+[x] 2026-12-02 article | school canopy islamabad rawalpindi | /blog/school-shades-islamabad-rawalpindi | local angle of school guide
+[x] 2026-12-02 article | mosque shed lahore | /blog/mosque-shed-lahore | local angle of mosque guide
+[x] 2026-12-02 article | factory shed design lahore | /blog/factory-shed-design-lahore | span, cranes, ventilation
+[x] 2026-12-02 article | cold storage shed pakistan | /blog/cold-storage-shed-guide | PU panels, insulation
 [ ] article | poultry shed design pakistan | /blog/poultry-shed-design-guide | confirm service with owner first
 [ ] article | sandwich panel roof vs ppgi sheet | /blog/sandwich-panel-vs-ppgi-roof | heat, cost factors
 [ ] article | shed extension existing factory | /blog/extend-existing-factory-shed | survey, connections

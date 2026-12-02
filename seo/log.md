@@ -1,5 +1,9 @@
 # Run log (newest first)
 
+2026-12-02: added https://www.muzzayantensileengineering.com/blog/school-shades-islamabad-rawalpindi (+ links from /tensile-structures-islamabad, /blog/school-shade-structures-guide)
+2026-12-02: added https://www.muzzayantensileengineering.com/blog/mosque-shed-lahore (+ links from /tensile-structures-lahore, /blog/mosque-shade-guide)
+2026-12-02: added https://www.muzzayantensileengineering.com/blog/factory-shed-design-lahore (+ links from /industrial-sheds-lahore, /industrial-sheds)
+2026-12-02: added https://www.muzzayantensileengineering.com/blog/cold-storage-shed-guide (+ links from /industrial-sheds, /industrial-sheds-lahore, /industrial-sheds-islamabad)
 2026-12-01 (run 2): added https://www.muzzayantensileengineering.com/blog/tensile-fabric-replacement-guide (+ links from /tensile-structures, /car-parking-shades-rawalpindi)
 2026-12-01 (run 2): added https://www.muzzayantensileengineering.com/blog/car-shade-foundation-guide (+ links from /cantilever-car-parking-shades, /car-porch-shades)
 2026-12-01 (run 2): added https://www.muzzayantensileengineering.com/blog/galvanized-vs-painted-steel-frame (+ links from /car-parking-shades, /industrial-sheds)

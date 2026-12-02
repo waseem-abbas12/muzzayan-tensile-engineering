@@ -95,6 +95,7 @@ export const GUIDES: Record<string, PageGuideDef> = {
         ],
         links: [
           { label: 'Wall mounted car shade guide', href: '/blog/wall-mounted-car-shade-guide' },
+          { label: 'Mosque shed in Lahore: planning guide', href: '/blog/mosque-shed-lahore' },
           { label: 'Restaurant rooftop shade guide', href: '/blog/restaurant-rooftop-tensile-shade' },
         ],
       },
@@ -270,6 +271,8 @@ export const GUIDES: Record<string, PageGuideDef> = {
           { label: 'PEB vs conventional steel vs RCC', href: '/blog/peb-vs-conventional-steel-vs-rcc-sheds' },
           { label: 'Dairy farm shed design guide', href: '/blog/dairy-farm-shed-design-guide' },
           { label: 'Warehouse shed construction guide', href: '/blog/warehouse-shed-construction-guide' },
+          { label: 'Factory shed design in Lahore', href: '/blog/factory-shed-design-lahore' },
+          { label: 'Cold storage shed guide', href: '/blog/cold-storage-shed-guide' },
           { label: 'All industrial sheds', href: '/industrial-sheds' },
         ],
       },
@@ -323,6 +326,7 @@ export const GUIDES: Record<string, PageGuideDef> = {
         links: [
           { label: 'Industrial sheds in Rawalpindi', href: '/industrial-sheds-rawalpindi' },
           { label: 'Dairy farm shed design guide', href: '/blog/dairy-farm-shed-design-guide' },
+          { label: 'Cold storage shed guide', href: '/blog/cold-storage-shed-guide' },
         ],
       },
       {
@@ -422,6 +426,10 @@ export const GUIDES: Record<string, PageGuideDef> = {
         h2: 'Mosque, school and cafe shades in the capital',
         paras: [
           'Islamabad mosques and schools often need shade that also keeps out rain, so we usually recommend coated PVC with good slope. For cafes and restaurant terraces in F-6, F-7 and the Blue Area, hyper and pyramid shapes give a modern look that suits the city’s architecture.',
+        ],
+        links: [
+          { label: 'School canopies in Islamabad & Rawalpindi', href: '/blog/school-shades-islamabad-rawalpindi' },
+          { label: 'Hail proof shades in Islamabad', href: '/blog/hail-proof-car-shade-islamabad' },
         ],
       },
     ],
@@ -659,6 +667,8 @@ export const GUIDES: Record<string, PageGuideDef> = {
           { label: 'Industrial sheds Islamabad', href: '/industrial-sheds-islamabad' },
           { label: 'Industrial sheds Rawalpindi', href: '/industrial-sheds-rawalpindi' },
           { label: 'Galvanized vs painted steel frames', href: '/blog/galvanized-vs-painted-steel-frame' },
+          { label: 'Factory shed design in Lahore', href: '/blog/factory-shed-design-lahore' },
+          { label: 'Cold storage shed guide', href: '/blog/cold-storage-shed-guide' },
         ],
       },
       {

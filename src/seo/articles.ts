@@ -660,6 +660,7 @@ export const ARTICLES: TopicDef[] = [
           ['/tensile-structures-islamabad', 'Tensile structures in Islamabad'],
           ['/blog/pvc-vs-pvdf-vs-hdpe-tensile-fabric', 'PVC vs PVDF vs HDPE fabric'],
           ['/blog/can-tensile-shades-survive-storms', 'Can tensile shades survive storms?'],
+          ['/blog/mosque-shed-lahore', 'Mosque shed in Lahore'],
         ],
       },
     ],
@@ -738,6 +739,7 @@ export const ARTICLES: TopicDef[] = [
           ['/padel-court-shades', 'Sports and padel court shades'],
           ['/blog/pvc-vs-pvdf-vs-hdpe-tensile-fabric', 'PVC vs PVDF vs HDPE fabric'],
           ['/blog/tensile-shade-maintenance-guide', 'Maintenance guide'],
+          ['/blog/school-shades-islamabad-rawalpindi', 'School canopies in Islamabad & Rawalpindi'],
         ],
       },
     ],
@@ -2214,6 +2216,349 @@ export const ARTICLES: TopicDef[] = [
       { question: 'Hyper shed aur dome shed mein kya farq hai?', answer: 'Hyper shed char konon wala mura hua sail hai, do kone oonche aur do neeche. Dome shed mein fabric gol arches par khincha hota hai, jo lambi jagah ke liye behtar hai.' },
       { question: 'Ghar ke porch ke liye kaun si shape behtar hai?', answer: 'Driveway ke liye aam tor par cantilever, kyun ke aage pole nahi aata. Garden ya gate par hyper shed khoobsurat lagta hai.' },
       { question: 'Do all tensile shapes keep out rain?', answer: 'With coated PVC or PVDF fabric and a proper slope, yes. Open shade net gives shade but lets rain through.' },
+    ],
+  },
+  // ─────────────────────────────────────────────────────────────
+  {
+    key: 'blog-school-isb-rwp',
+    path: '/blog/school-shades-islamabad-rawalpindi',
+    label: 'School Shades in Islamabad & Rawalpindi',
+    title: 'School Canopy & Shades in Islamabad and Rawalpindi | MTE',
+    description:
+      'School canopies for Islamabad and Rawalpindi: rain, hail and winter sun, tight sector campuses, pick-up gates, safety and building during the holidays.',
+    eyebrow: 'Guide · Schools',
+    h1: 'School Canopies and Shades in Islamabad and Rawalpindi',
+    lead: 'Schools in Islamabad and Rawalpindi need more from a canopy than schools in the hot plains. The sun is strong from April to September, but the twin cities also get heavy monsoon downpours, spring hail and cold, wet winter mornings. So most school shades here should be waterproof coated fabric with a good slope, not open shade net alone.',
+    ogImage: '/images/luxury_walkway.jpg',
+    breadcrumbParent: ['/blog', 'Blog'],
+    article: { published: '2026-12-02', updated: '2026-12-02', readMins: 6 },
+    blocks: [
+      {
+        kind: 'section',
+        h2: 'Why the twin cities are different',
+        paras: [
+          'Our general school shade guide covers assembly grounds, play areas, canteens and gates anywhere in Pakistan. This page is about what changes in Islamabad and Rawalpindi. Rain falls in more months of the year than in Lahore, hailstorms are common in spring, and the Margalla winds can be gusty. A canopy that only blocks sun will leave children standing in the rain at assembly or pick-up for a good part of the year.',
+          'In winter many schools actually want sun in the ground during the morning. That affects the shape and height of the shade: a high, sloped roof over the assembly area lets low winter sun reach under the edges, while still covering children during summer and rain.',
+        ],
+      },
+      {
+        kind: 'section',
+        h2: 'Campuses in the sectors: working with tight space',
+        paras: [
+          'Many schools in the Islamabad sectors and in Rawalpindi neighbourhoods such as Satellite Town, Westridge and Saddar run on compact plots, sometimes in converted houses. There is rarely room for a row of columns in the middle of a small ground. Cantilever frames fixed along one side, or wall-supported canopies where the wall is strong enough, keep the floor clear for assembly lines and games.',
+          'Larger campuses on the outskirts, along the Expressway, GT Road, Adyala Road or in Bahria Town and DHA, have more room. There, barrel vault canopies over long walkways and large tensile roofs over sports areas are practical.',
+        ],
+      },
+      {
+        kind: 'section',
+        h2: 'Where to put shade first',
+        items: [
+          'The gate and pick-up point: parents and drivers wait here in rain and sun, and children should not cross open ground to reach cars.',
+          'Covered walkways between blocks, so classes can move in the monsoon without getting soaked.',
+          'The assembly ground: waterproof PVC with enough slope to clear heavy rain quickly.',
+          'Play areas and sandpits: breathable shade cloth is fine where rain cover is not needed.',
+          'Canteen seating and the bus bay.',
+        ],
+      },
+      {
+        kind: 'section',
+        h2: 'Design points for rain and hail',
+        paras: [
+          'Hail and heavy rain are handled by slope and tension, not by thicker fabric alone. A properly tensioned, steeply curved membrane sheds hail and water instead of letting it collect. Flat or loose fabric holds water, sags and can tear. Gutters and downpipes should take the water away from walkways and classroom doors, not drop it where children queue.',
+          'Steel should be galvanized or properly painted, because the twin cities stay damp for long periods in the monsoon and winter. Foundations are designed for wind uplift as well as weight.',
+        ],
+      },
+      {
+        kind: 'section',
+        h2: 'Safety checklist for school canopies',
+        items: [
+          'No sharp edges, protruding bolts or cables at child height; columns padded in play areas if needed.',
+          'Clear headroom so that no one can reach or hang from the fabric.',
+          'Ask for flame-retardant fabric and keep the shade away from cooking areas.',
+          'All anchors and fixings designed by an engineer, especially on roofs and walls of older buildings.',
+          'A simple maintenance plan: check tension and drains before the monsoon each year.',
+        ],
+      },
+      {
+        kind: 'section',
+        h2: 'Building it without disturbing classes',
+        paras: [
+          'Steelwork is fabricated at our Islamabad workshop in G-12/4, so time on site is mainly foundations, erection and fixing the fabric. Winter and summer vacations are the best window. If work must happen in term time, we can plan heavy work for weekends and fence off the site area.',
+          `Book a free survey of your campus in Islamabad, Rawalpindi or nearby. Call or WhatsApp ${phone}.`,
+        ],
+      },
+      {
+        kind: 'links',
+        h2: 'Related',
+        links: [
+          ['/blog/school-shade-structures-guide', 'School shade structures guide'],
+          ['/tensile-structures-islamabad', 'Tensile structures in Islamabad'],
+          ['/tensile-structures-rawalpindi', 'Tensile structures in Rawalpindi'],
+          ['/blog/hail-proof-car-shade-islamabad', 'Hail proof shades in Islamabad'],
+        ],
+      },
+    ],
+    faqs: [
+      { question: 'Islamabad ke school ke liye shade net theek hai ya PVC?', answer: 'Play area ke liye shade net chal jata hai, lekin assembly, gate aur walkways ke liye waterproof PVC behtar hai kyun ke yahan barish aur ole aksar parte hain.' },
+      { question: 'Chhote school ground mein beech mein pole lagaye baghair shade ho sakta hai?', answer: 'Ji haan. Cantilever frame ek taraf lag kar aage tak shade deta hai, ya mazboot deewar ho to wall-supported canopy ban sakti hai.' },
+      { question: 'When is the best time to install a school canopy?', answer: 'Winter or summer vacations. Steel is made at our G-12/4 workshop first, so site work is short and can also be planned on weekends.' },
+    ],
+  },
+  // ─────────────────────────────────────────────────────────────
+  {
+    key: 'blog-mosque-lahore',
+    path: '/blog/mosque-shed-lahore',
+    label: 'Mosque Shed in Lahore',
+    title: 'Mosque Shed in Lahore: Sahn Roof for Jumma, Eid & Heat | MTE',
+    description:
+      'Planning a mosque shed in Lahore: covering the sahn for June heat and monsoon, overflow for Jumma and Eid, narrow streets, phased building and fans.',
+    eyebrow: 'Guide · Mosques',
+    h1: 'Mosque Shed in Lahore: Planning a Sahn Roof That Works',
+    lead: 'In Lahore, a mosque shed has two jobs: keep the sahn bearable in June and July heat, and keep namazis dry in monsoon downpours. A high, sloped tensile roof does both while letting hot air out. The bigger practical questions in Lahore are usually access through narrow streets, where columns can go, and how to build in phases as donations come in.',
+    ogImage: '/images/walkway.jpg',
+    breadcrumbParent: ['/blog', 'Blog'],
+    article: { published: '2026-12-02', updated: '2026-12-02', readMins: 6 },
+    blocks: [
+      {
+        kind: 'section',
+        h2: 'Lahore’s climate and the sahn',
+        paras: [
+          'Lahore summers bring long stretches of intense heat, and the sahn fills up exactly when it is hottest, at Zuhr and on Jumma afternoons. A low metal-sheet roof traps that heat right above people’s heads. A tensile fabric roof set higher, with open sides or a gap at the ridge, lets hot air rise and escape, and light-coloured fabric reflects much of the sun.',
+          'The monsoon brings the opposite problem: short, very heavy rain. The roof must be sloped so water runs off quickly, with gutters that lead it to drains rather than onto the wudu area or the main gate.',
+        ],
+      },
+      {
+        kind: 'section',
+        h2: 'Jumma, Ramadan and Eid overflow',
+        paras: [
+          'Many Lahore mosques overflow into the courtyard, the roof and sometimes the street on Jumma, during Taraweeh and on Eid. It is worth planning the shade for those days, not only daily prayers. Options include covering the roof terrace as well as the sahn, or a side canopy over a lane or open plot that the mosque committee controls.',
+          'Rows of namazis need a clear floor, so we try to place columns along the edges and at the qibla wall line, never in the middle of the saffs. Cantilever arms or long-span arches make this possible on most plots.',
+        ],
+      },
+      {
+        kind: 'section',
+        h2: 'Narrow streets and old mohallas',
+        paras: [
+          'Mosques in older parts of Lahore, the Walled City, Ichhra, Mozang, Shahdara and many mohallas, are often reached only through narrow streets where a crane cannot go. Because steel is cut, welded and painted at our Ferozepur Road workshop, it can be made in pieces sized to be carried in and bolted together on site. The fabric arrives ready to fit.',
+          'For mosques in newer societies such as DHA, Bahria Town, Johar Town or Valencia, access is easier, but the society may want to see drawings before work starts.',
+        ],
+      },
+      {
+        kind: 'section',
+        h2: 'Building in phases as funds come in',
+        paras: [
+          'Most mosque projects are funded by the community, and money often comes in stages. A good design allows the sahn to be covered in phases: for example, the part nearest the prayer hall first, then the rest. The engineer designs the complete roof at the start so that later phases connect to the first one cleanly and match in height and shape.',
+        ],
+      },
+      {
+        kind: 'section',
+        h2: 'Fans, lights and loudspeakers',
+        paras: [
+          'Fabric cannot carry ceiling fans. Fans, lights and speakers are mounted on the steel columns and frames, so their positions should be decided at the design stage. Wiring is run along the steel, neatly and away from water. Bracket fans on columns facing the saffs work well under a tensile roof.',
+        ],
+      },
+      {
+        kind: 'section',
+        h2: 'Questions a mosque committee should ask',
+        items: [
+          'Who did the structural design, and will we get drawings?',
+          'What fabric grade is used, and how long is it designed to last?',
+          'What structural warranty is given, and is it written down?',
+          'Where will columns stand and where will rainwater go?',
+          'Can the roof be built in phases?',
+        ],
+        after: [
+          `We give a free site survey anywhere in Lahore. Call or WhatsApp ${phone}.`,
+        ],
+      },
+      {
+        kind: 'links',
+        h2: 'Related',
+        links: [
+          ['/blog/mosque-shade-guide', 'Mosque shade (sahn shed) guide'],
+          ['/tensile-structures-lahore', 'Tensile structures in Lahore'],
+          ['/blog/heat-proof-shade-lahore', 'Heat proof shade for Lahore summers'],
+          ['/blog/tensile-shapes-explained', 'Tensile shapes explained'],
+        ],
+      },
+    ],
+    faqs: [
+      { question: 'Masjid ke sahn par shed lagwana ho to kya pehle poora paisa chahiye?', answer: 'Zaroori nahi. Poore sahn ka design pehle banta hai, phir kaam hisson mein ho sakta hai, taake baad wala hissa pehle se theek jud jaye.' },
+      { question: 'Tang gali wali masjid mein shed kaise lagta hai?', answer: 'Steel workshop mein chhote hisson mein tayyar hota hai jo gali se andar le ja kar site par bolt kiye jate hain. Crane ki zaroorat aksar nahi parti.' },
+      { question: 'Can ceiling fans be hung from a tensile mosque roof?', answer: 'No. Fans, lights and speakers are fixed to the steel columns and frames, so their positions are planned with the design.' },
+    ],
+  },
+  // ─────────────────────────────────────────────────────────────
+  {
+    key: 'blog-factory-lahore',
+    path: '/blog/factory-shed-design-lahore',
+    label: 'Factory Shed Design in Lahore',
+    title: 'Factory Shed Design in Lahore: Span, Cranes, Ventilation | MTE',
+    description:
+      'Designing a factory shed in Lahore: clear span and bay spacing, eave height, overhead crane runways, ventilation for summer heat, daylight and expansion.',
+    eyebrow: 'Guide · Industrial sheds',
+    h1: 'Factory Shed Design in Lahore: What to Decide Before Steel Is Cut',
+    lead: 'A good factory shed in Lahore is designed around the production line, not the other way round. Five decisions shape everything: the clear span, the bay spacing, the eave height, any overhead crane, and how the building will breathe in a Lahore summer. Get these right and the shed works for decades; get them wrong and you live with columns in the wrong place and a hot, dark floor.',
+    ogImage: '/images/project_factory_canopy.jpg',
+    breadcrumbParent: ['/blog', 'Blog'],
+    article: { published: '2026-12-02', updated: '2026-12-02', readMins: 7 },
+    blocks: [
+      {
+        kind: 'section',
+        h2: 'Start with the process layout',
+        paras: [
+          'Before any drawing, sketch how material moves: where raw material arrives, the order of machines, where finished goods are packed and loaded. Textile, garments, food, plastics, furniture and engineering units around Lahore all have very different flows. The shed’s columns, doors and crane must fit that flow. Our warehouse construction guide explains the building stages; this page is about the design choices for a working factory.',
+        ],
+      },
+      {
+        kind: 'section',
+        h2: 'Clear span and bay spacing',
+        paras: [
+          'The clear span is the width between columns. A single wide span gives total freedom on the floor, but needs heavier rafters. A multi-span shed with internal columns uses less steel, and often works well if the columns line up with aisles between machine rows.',
+          'Bay spacing is the distance between frames along the length. It affects purlin size, door positions and where machines and racks sit. The engineer balances span and bay spacing to keep steel weight sensible while leaving the floor usable.',
+        ],
+      },
+      {
+        kind: 'section',
+        h2: 'Eave height and overhead cranes',
+        paras: [
+          'Height is cheap to add at design stage and almost impossible later. Think about the tallest machine, stacking height, forklift masts and any future crane. If an overhead (EOT) crane is planned, even years ahead, the columns need corbels or brackets for the runway beams and must be designed for the crane loads now. Adding a crane to a shed not designed for it usually means new columns.',
+        ],
+      },
+      {
+        kind: 'section',
+        h2: 'Ventilation and heat in a Lahore summer',
+        items: [
+          'Ridge ventilators along the roof let hot air escape at the highest point.',
+          'Wall louvers or openings low down bring in cooler air to replace it.',
+          'Insulated PU sandwich panels on the roof cut the heat coming through it, a big difference for people working under it.',
+          'Light-coloured roof sheets reflect more sun than dark ones.',
+          'Space for exhaust fans or evaporative cooling, if the process produces heat or fumes.',
+        ],
+      },
+      {
+        kind: 'section',
+        h2: 'Daylight, drainage and floors',
+        paras: [
+          'Skylight sheets placed in the roof reduce the need for lights during the day. They should be spread evenly and kept away from the ridge ventilators. Gutters and downpipes must be sized for monsoon cloudbursts, which in Lahore can overwhelm small gutters in minutes. The floor slab is designed separately for machine and forklift loads, with foundations for heavy machines kept independent where vibration matters.',
+        ],
+      },
+      {
+        kind: 'section',
+        h2: 'Location: industrial estates and approvals',
+        paras: [
+          'Factories on Ferozepur Road, at Kot Lakhpat (Quaid-e-Azam Industrial Estate), Sundar Industrial Estate, Raiwind Road, Multan Road and Sheikhupura Road each sit under different authorities. Inside an estate, the estate management usually approves drawings; outside, it is the development authority or local council. We prepare structural drawings for submission.',
+          'Our Lahore workshop is on Ferozepur Road, close to much of the southern industrial belt, which keeps transport of long members simple.',
+        ],
+      },
+      {
+        kind: 'section',
+        h2: 'Plan for expansion',
+        paras: [
+          'Most factories grow. Design one end wall as a removable or extendable gable, leave space on the plot, and keep the frame spacing so new bays can be bolted on. The crane runway can also be extended if it is planned from day one.',
+          `For a free site survey and design discussion, call or WhatsApp ${phone}. MTE is led by Engr. Shaukat Rauf, an engineer with 18+ years on steel and construction projects.`,
+        ],
+      },
+      {
+        kind: 'links',
+        h2: 'Related',
+        links: [
+          ['/industrial-sheds-lahore', 'Industrial sheds in Lahore'],
+          ['/blog/warehouse-shed-construction-guide', 'Warehouse shed construction guide'],
+          ['/blog/peb-vs-conventional-steel-vs-rcc-sheds', 'PEB vs conventional steel vs RCC'],
+          ['/blog/galvanized-vs-painted-steel-frame', 'Galvanized vs painted steel frames'],
+        ],
+      },
+    ],
+    faqs: [
+      { question: 'Factory shed mein crane baad mein lag sakta hai?', answer: 'Sirf tab jab columns pehle se crane ke load ke liye design hon. Warna aksar naye columns lagane parte hain, is liye crane ka plan shuru mein batayein.' },
+      { question: 'Lahore ki garmi mein factory shed thanda kaise rakhein?', answer: 'Roof par insulated PU sandwich panels, ridge ventilators, neeche louvers aur halka rang. Ye mil kar andar ki garmi kaafi kam karte hain.' },
+      { question: 'Should a factory shed be single span or multi-span?', answer: 'It depends on the layout. Single span leaves the floor free; multi-span uses less steel and works well when columns can sit in aisles.' },
+    ],
+  },
+  // ─────────────────────────────────────────────────────────────
+  {
+    key: 'blog-cold-storage',
+    path: '/blog/cold-storage-shed-guide',
+    label: 'Cold Storage Shed Guide',
+    title: 'Cold Storage Shed in Pakistan: PU Panels & Insulation | MTE',
+    description:
+      'How a cold storage shed is built in Pakistan: steel frame, PU sandwich panels, chilled vs frozen rooms, insulated floors, doors and avoiding condensation.',
+    eyebrow: 'Guide · Industrial sheds',
+    h1: 'Cold Storage Shed in Pakistan: PU Panels, Insulation and Design',
+    lead: 'A cold storage shed is a steel building wrapped in insulated PU sandwich panels, with sealed joints, an insulated floor and cold room doors, so the refrigeration system only has to remove heat from the stock, not from the sun. In Pakistan’s summer the building envelope matters as much as the refrigeration plant. A leaky or poorly insulated shed runs compressors hard all day.',
+    ogImage: '/images/project_industrial_warehouse.jpg',
+    breadcrumbParent: ['/blog', 'Blog'],
+    article: { published: '2026-12-02', updated: '2026-12-02', readMins: 6 },
+    blocks: [
+      {
+        kind: 'section',
+        h2: 'What is stored decides the design',
+        paras: [
+          'Potatoes, onions, kinnow and other fruit, dairy, meat, frozen food and medicines all need different temperatures and humidity. Broadly, a chilled store sits above freezing, and a frozen store well below it. The colder the room, the thicker the insulation, the more careful the floor and the more important the door seals. Tell the designer the product, the quantity, and how often stock moves in and out.',
+        ],
+      },
+      {
+        kind: 'section',
+        h2: 'Steel frame plus insulated panels',
+        paras: [
+          'The structure is a normal steel portal frame, often pre-engineered, sized for the span, the roof panels and any racking or ceiling loads. The insulated envelope is built from PU (polyurethane) sandwich panels: a rigid foam core between two coated steel sheets. Panels go on the walls and roof, or form a separate insulated box inside a larger shed.',
+          'Panel thickness is chosen for the room temperature: chilled rooms need less, freezer rooms need more. Both faces should be coated steel suited to food areas where needed.',
+        ],
+      },
+      {
+        kind: 'section',
+        h2: 'Joints, vapour and condensation',
+        paras: [
+          'Most cold store problems start at the joints. Warm, humid air, especially in the monsoon, pushes towards the cold side. If it gets into joints or behind panels, it condenses and can freeze, which damages insulation and causes ice build-up. Panels must lock tightly, joints must be sealed on the warm side, and every pipe or cable entry must be sealed after it is made.',
+        ],
+      },
+      {
+        kind: 'section',
+        h2: 'The floor in freezer rooms',
+        paras: [
+          'A freezer room can slowly freeze the soil beneath it, and frozen ground can lift and crack the slab. Freezer floors therefore have insulation under the slab and often a ventilated or heated layer beneath that. Chilled rooms are less demanding, but insulation at the floor edge still stops heat creeping in. Floors also need to take forklift and racking loads.',
+        ],
+      },
+      {
+        kind: 'section',
+        h2: 'Doors, loading and an ante-room',
+        items: [
+          'Insulated cold room doors with heated frames on freezer rooms so seals do not freeze.',
+          'Strip curtains or air curtains to limit warm air entering when doors open.',
+          'A covered loading bay so trucks are not loaded in direct sun.',
+          'For frequent movement, an ante-room or chilled corridor between outside and the frozen store.',
+        ],
+      },
+      {
+        kind: 'section',
+        h2: 'Planning with the refrigeration system',
+        paras: [
+          'The building and the refrigeration have to be planned together: positions of evaporators, condenser units on the roof or on a frame outside, drain lines, power and access for maintenance. Shading the condenser units and the roof itself reduces the load in summer. Leave space for a second refrigeration unit or an extra chamber if the business is likely to grow.',
+        ],
+      },
+      {
+        kind: 'section',
+        h2: 'Where we build',
+        paras: [
+          `We design and build cold storage and insulated sheds from our workshops in Lahore (Ferozepur Road) and Islamabad (G-12/4), for sites across Pakistan. The quotation follows a free site survey. Call or WhatsApp ${phone}.`,
+        ],
+      },
+      {
+        kind: 'links',
+        h2: 'Related',
+        links: [
+          ['/industrial-sheds', 'Industrial sheds in Pakistan'],
+          ['/industrial-sheds-lahore', 'Industrial sheds in Lahore'],
+          ['/industrial-sheds-islamabad', 'Industrial sheds in Islamabad'],
+          ['/blog/warehouse-shed-construction-guide', 'Warehouse shed construction guide'],
+        ],
+      },
+    ],
+    faqs: [
+      { question: 'Cold storage shed mein PU panel kitna mota hona chahiye?', answer: 'Ye kamre ke temperature par depend karta hai. Chilled store ke liye kam aur freezer ke liye zyada mota panel lagta hai. Survey mein product aur temperature dekh kar tay hota hai.' },
+      { question: 'Freezer room ke farsh mein insulation kyun zaroori hai?', answer: 'Warna neeche ki mitti dheere dheere jam jati hai aur slab utha kar crack kar sakti hai. Is liye slab ke neeche insulation aur aksar ventilated layer di jati hai.' },
+      { question: 'Can an existing warehouse be converted into a cold store?', answer: 'Often yes, by building an insulated panel box inside it, if the frame, floor and power supply suit the new loads. A site survey confirms it.' },
     ],
   },
 ];

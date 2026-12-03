@@ -16,3 +16,9 @@
 2026-11-30: added /blog/wall-mounted-car-shade-guide, /blog/pole-parking-shed-guide, /blog/car-porch-shade-designs, /blog/heat-proof-shade-lahore (+ blog index links)
 
 2026-12-01: added /blog/tensile-marquee-vs-steel-hall, /blog/bahria-town-car-shade-guide, /blog/hail-proof-car-shade-islamabad, /blog/pvc-fabric-colours-guide (+ blog index links)
+2026-12-03: added https://www.muzzayantensileengineering.com/blog/sandwich-panel-vs-ppgi-roof
+2026-12-03: added https://www.muzzayantensileengineering.com/blog/extend-existing-factory-shed
+2026-12-03: added https://www.muzzayantensileengineering.com/blog/commercial-parking-shades-islamabad
+2026-12-03: added https://www.muzzayantensileengineering.com/blog/car-shade-karachi-coastal-guide
+2026-12-03: added https://www.muzzayantensileengineering.com/blog/tensile-vs-concrete-porch
+2026-12-03: added https://www.muzzayantensileengineering.com/blog/double-car-shade-size-guide

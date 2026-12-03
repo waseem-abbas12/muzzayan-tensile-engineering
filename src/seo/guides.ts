@@ -200,6 +200,8 @@ export const GUIDES: Record<string, PageGuideDef> = {
         links: [
           { label: 'Double car shade size guide', href: '/blog/car-parking-shade-size-guide' },
           { label: 'Hail and storm resistance', href: '/blog/can-tensile-shades-survive-storms' },
+          { label: 'Parking shades for offices and plazas', href: '/blog/commercial-parking-shades-islamabad' },
+          { label: 'Double car shade size for SUVs', href: '/blog/double-car-shade-size-guide' },
         ],
       },
     ],
@@ -273,6 +275,8 @@ export const GUIDES: Record<string, PageGuideDef> = {
           { label: 'Warehouse shed construction guide', href: '/blog/warehouse-shed-construction-guide' },
           { label: 'Factory shed design in Lahore', href: '/blog/factory-shed-design-lahore' },
           { label: 'Cold storage shed guide', href: '/blog/cold-storage-shed-guide' },
+          { label: 'Sandwich panel vs PPGI roof', href: '/blog/sandwich-panel-vs-ppgi-roof' },
+          { label: 'Extending an existing factory shed', href: '/blog/extend-existing-factory-shed' },
           { label: 'All industrial sheds', href: '/industrial-sheds' },
         ],
       },
@@ -327,6 +331,7 @@ export const GUIDES: Record<string, PageGuideDef> = {
           { label: 'Industrial sheds in Rawalpindi', href: '/industrial-sheds-rawalpindi' },
           { label: 'Dairy farm shed design guide', href: '/blog/dairy-farm-shed-design-guide' },
           { label: 'Cold storage shed guide', href: '/blog/cold-storage-shed-guide' },
+          { label: 'Extending an existing factory shed', href: '/blog/extend-existing-factory-shed' },
         ],
       },
       {
@@ -465,6 +470,7 @@ export const GUIDES: Record<string, PageGuideDef> = {
           { label: 'Car parking shades Islamabad', href: '/car-parking-shades-islamabad' },
           { label: 'Car parking shades Rawalpindi', href: '/car-parking-shades-rawalpindi' },
           { label: 'Car parking shades Karachi', href: '/car-parking-shades-karachi' },
+          { label: 'Coastal Karachi car shade guide', href: '/blog/car-shade-karachi-coastal-guide' },
           { label: 'Galvanized vs painted steel frames', href: '/blog/galvanized-vs-painted-steel-frame' },
         ],
       },
@@ -591,6 +597,8 @@ export const GUIDES: Record<string, PageGuideDef> = {
           { label: 'Car porch shades in Lahore', href: '/car-parking-shades-lahore' },
           { label: 'Car porch shades in Islamabad', href: '/car-parking-shades-islamabad' },
           { label: 'Wall fixing and foundations', href: '/blog/car-shade-foundation-guide' },
+          { label: 'Tensile shade vs concrete porch', href: '/blog/tensile-vs-concrete-porch' },
+          { label: 'Double car shade size guide', href: '/blog/double-car-shade-size-guide' },
         ],
       },
       {
@@ -669,6 +677,7 @@ export const GUIDES: Record<string, PageGuideDef> = {
           { label: 'Galvanized vs painted steel frames', href: '/blog/galvanized-vs-painted-steel-frame' },
           { label: 'Factory shed design in Lahore', href: '/blog/factory-shed-design-lahore' },
           { label: 'Cold storage shed guide', href: '/blog/cold-storage-shed-guide' },
+          { label: 'Sandwich panel vs PPGI roof', href: '/blog/sandwich-panel-vs-ppgi-roof' },
         ],
       },
       {

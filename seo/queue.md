@@ -22,12 +22,12 @@
 [x] 2026-12-02 article | factory shed design lahore | /blog/factory-shed-design-lahore | span, cranes, ventilation
 [x] 2026-12-02 article | cold storage shed pakistan | /blog/cold-storage-shed-guide | PU panels, insulation
 [ ] article | poultry shed design pakistan | /blog/poultry-shed-design-guide | confirm service with owner first
-[ ] article | sandwich panel roof vs ppgi sheet | /blog/sandwich-panel-vs-ppgi-roof | heat, cost factors
-[ ] article | shed extension existing factory | /blog/extend-existing-factory-shed | survey, connections
-[ ] article | car parking shade for offices plazas islamabad | /blog/commercial-parking-shades-islamabad | Blue Area, I-9
-[ ] article | car parking shade karachi coastal | /blog/car-shade-karachi-coastal-guide | corrosion, wind
-[ ] article | tensile shade vs concrete porch | /blog/tensile-vs-concrete-porch | cost factors, approvals
-[ ] article | car shade for SUV, double car shade size | /blog/double-car-shade-size-guide | widths, door space
+[x] 2026-12-03 article | sandwich panel roof vs ppgi sheet | /blog/sandwich-panel-vs-ppgi-roof | heat, cost factors
+[x] 2026-12-03 article | shed extension existing factory | /blog/extend-existing-factory-shed | survey, connections
+[x] 2026-12-03 article | car parking shade for offices plazas islamabad | /blog/commercial-parking-shades-islamabad | Blue Area, I-9
+[x] 2026-12-03 article | car parking shade karachi coastal | /blog/car-shade-karachi-coastal-guide | corrosion, wind
+[x] 2026-12-03 article | tensile shade vs concrete porch | /blog/tensile-vs-concrete-porch | cost factors, approvals
+[x] 2026-12-03 article | car shade for SUV, double car shade size | /blog/double-car-shade-size-guide | widths, door space
 [ ] article | car shade monsoon maintenance | /blog/monsoon-shade-checklist | pre-monsoon checks
 [ ] article | tensile structure lifespan pvc vs pvdf | /blog/pvc-vs-pvdf-lifespan | grades, warranty in writing
 [ ] urdu   | کار پارکنگ شیڈ لاہور | /blog/car-parking-shade-lahore-urdu | rtl article, Urdu script
@@ -42,3 +42,15 @@
 [ ] faq    | add 3 Roman Urdu FAQs | /tensile-marquee-structures | guides.ts
 [ ] faq    | add 3 Roman Urdu FAQs | /padel-court-shades | guides.ts
 [ ] refresh| update dates + add 1 section | oldest blog article | keep content fresh
+[ ] article | car parking shade gulberg lahore | /blog/car-shade-gulberg-lahore | commercial + houses, MM Alam frontage
+[ ] article | car shade johar town lahore, wapda town | /blog/car-shade-johar-town-lahore | 5-10 marla driveways, wall mount
+[ ] article | car parking shade dha islamabad, gulberg greens | /blog/car-shade-dha-islamabad | farmhouses, society rules
+[ ] article | car shade bahria town rawalpindi phase 7 8 | /blog/car-shade-bahria-rawalpindi | society approval, hail
+[ ] article | car shade f-11 e-11 islamabad | /blog/car-shade-f-sectors-islamabad | CDA sectors, setbacks, porch
+[ ] article | pvc tensile shade (OLX term) | /blog/pvc-tensile-shade-explained | what sellers mean, fabric vs sheet
+[ ] article | imported pvc fabric shade vs local fabric | /blog/imported-vs-local-pvc-fabric | coating, UV, warranty in writing; no brand names
+[ ] article | iron shed, lohay ka shed (OLX term) | /blog/iron-shed-vs-steel-structure | pipe shed vs engineered frame
+[ ] article | industrial shed sundar industrial estate lahore | /blog/industrial-shed-sundar-estate | estate approval, spans
+[ ] article | godown shed rawalpindi islamabad | /blog/godown-shed-rawalpindi | I-9/I-10, Rawat, small warehouses
+[ ] article | sail shade garden lawn lahore | /blog/sail-shade-garden-lahore | hypar sails, lawns, rooftops
+[ ] article | motorcycle parking shed factory office | /blog/motorcycle-parking-shed-guide | staff bikes, long rows, lighting

@@ -6,6 +6,7 @@ import { Footer } from './components/Footer';
 import { WhatsAppFloat } from './components/WhatsAppFloat';
 import { SiteSurveyModal } from './components/SiteSurveyModal';
 import { MobileBottomBar } from './components/MobileBottomBar';
+import { CallCtaBand } from './components/CallCtaBand';
 import { Home } from './pages/Home';
 import { SolutionsPage } from './pages/SolutionsPage';
 import { ProjectsPage } from './pages/ProjectsPage';
@@ -160,6 +161,11 @@ function AppContent({ initialPath }: { initialPath: string }) {
       <main className="flex-1">
         {renderContent()}
       </main>
+
+      {/* Hard call-to-action on every page (except the contact page, which is itself the CTA) */}
+      {route.page !== 'contact' && (
+        <CallCtaBand topic={route.label} openSurveyModal={() => setSurveyModalOpen(true)} />
+      )}
 
       {/* Footer */}
       <Footer

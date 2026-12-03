@@ -1,6 +1,7 @@
 import React from 'react';
-import { Home, Layers, Image as ImageIcon, Smartphone, Phone } from 'lucide-react';
+import { Home, Layers, Phone, MessageCircle, Calendar } from 'lucide-react';
 import { company } from '../data/siteData';
+import { trackLead } from '../analytics';
 
 interface MobileBottomBarProps {
   activePage: string;
@@ -13,7 +14,6 @@ export const MobileBottomBar: React.FC<MobileBottomBarProps> = ({
   activePage,
   setActivePage,
   openSurveyModal,
-  openDownloadModal,
 }) => {
   return (
     <nav
@@ -54,38 +54,32 @@ export const MobileBottomBar: React.FC<MobileBottomBarProps> = ({
 
       <button
         type="button"
-        onClick={() => {
-          setActivePage('projects');
-          window.scrollTo({ top: 0, behavior: 'smooth' });
-        }}
-        className={`flex flex-col items-center gap-1 py-1 px-2 rounded-xl transition-all ${
-          activePage === 'projects'
-            ? 'text-gold-600 dark:text-gold-400 font-bold'
-            : 'text-slate-500 dark:text-slate-400 hover:text-slate-900 dark:hover:text-white'
-        }`}
-      >
-        <ImageIcon className="w-4 h-4" />
-        <span className="text-[10px]">100+ Sites</span>
-      </button>
-
-      <button
-        type="button"
-        onClick={openDownloadModal}
-        className="flex flex-col items-center gap-1 py-1 px-2 rounded-xl text-amber-600 dark:text-gold-400 font-bold hover:scale-105 transition-all"
-        title="Download MTE Mobile App"
-      >
-        <Smartphone className="w-4 h-4" />
-        <span className="text-[10px]">App</span>
-      </button>
-
-      <button
-        type="button"
         onClick={openSurveyModal}
-        className="flex flex-col items-center gap-1 py-1 px-3 rounded-xl bg-gold-500 text-slate-950 font-bold shadow-md shadow-gold-500/20 active:scale-95 transition-all"
+        className="flex flex-col items-center gap-1 py-1 px-2 rounded-xl text-slate-500 dark:text-slate-400 hover:text-slate-900 dark:hover:text-white transition-all"
       >
-        <Phone className="w-4 h-4" />
+        <Calendar className="w-4 h-4" />
         <span className="text-[10px]">Survey</span>
       </button>
+
+      <a
+        href={`https://wa.me/${company.whatsapp}?text=${encodeURIComponent('Assalam-o-Alaikum MTE! I need a free site survey and quotation.')}`}
+        target="_blank"
+        rel="noopener noreferrer"
+        onClick={() => trackLead('whatsapp', 'mobile-bar')}
+        className="flex flex-col items-center gap-1 py-1 px-3 rounded-xl bg-emerald-600 text-white font-bold active:scale-95 transition-all"
+      >
+        <MessageCircle className="w-4 h-4" />
+        <span className="text-[10px]">WhatsApp</span>
+      </a>
+
+      <a
+        href={`tel:+${company.whatsapp}`}
+        onClick={() => trackLead('call', 'mobile-bar')}
+        className="flex flex-col items-center gap-1 py-1 px-4 rounded-xl bg-gold-500 text-slate-950 font-extrabold shadow-md shadow-gold-500/30 active:scale-95 transition-all"
+      >
+        <Phone className="w-4 h-4" />
+        <span className="text-[10px]">Call now</span>
+      </a>
     </nav>
   );
 };

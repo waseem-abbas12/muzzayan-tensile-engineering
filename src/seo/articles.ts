@@ -2561,4 +2561,460 @@ export const ARTICLES: TopicDef[] = [
       { question: 'Can an existing warehouse be converted into a cold store?', answer: 'Often yes, by building an insulated panel box inside it, if the frame, floor and power supply suit the new loads. A site survey confirms it.' },
     ],
   },
+  // ─────────────────────────────────────────────────────────────
+  {
+    key: 'blog-sandwich-vs-ppgi',
+    path: '/blog/sandwich-panel-vs-ppgi-roof',
+    label: 'Sandwich Panel vs PPGI Sheet Roof',
+    title: 'Sandwich Panel vs PPGI Sheet Roof: Which Suits Your Shed? | MTE',
+    description:
+      'PU sandwich panel or plain PPGI sheet for a shed roof in Pakistan? Heat, noise, condensation, weight and the cost factors that decide the right choice.',
+    eyebrow: 'Guide · Industrial sheds',
+    h1: 'Sandwich Panel vs PPGI Sheet Roof: Which One Does Your Shed Need?',
+    lead: 'Plain PPGI sheet and insulated PU sandwich panels both make a good steel shed roof, but they do different jobs. A single PPGI sheet keeps rain out and costs less to buy and fix. A sandwich panel adds a foam core between two steel skins, so it also blocks heat, cuts rain noise and stops dripping condensation. The right choice depends on who or what sits under the roof in a Pakistani summer.',
+    ogImage: '/images/project_industrial_warehouse.jpg',
+    breadcrumbParent: ['/blog', 'Blog'],
+    article: { published: '2026-12-03', updated: '2026-12-03', readMins: 6 },
+    blocks: [
+      {
+        kind: 'section',
+        h2: 'What each roof actually is',
+        paras: [
+          'PPGI (pre-painted galvanized iron) sheet is a single profiled steel sheet with a zinc coat and a factory paint finish. It is light, quick to fix to the purlins and easy to replace one sheet at a time.',
+          'A PU sandwich panel is two thin steel skins bonded to a rigid polyurethane foam core. It arrives as a stiff, ready panel that is fixed in one layer, so the outer weather skin, insulation and inner ceiling go on together.',
+        ],
+      },
+      {
+        kind: 'compare',
+        h2: 'Side-by-side comparison',
+        headers: ['Point', 'Plain PPGI sheet', 'PU sandwich panel'],
+        rows: [
+          ['Heat under the roof', 'Gets very hot in June', 'Much cooler inside'],
+          ['Rain noise', 'Loud in monsoon', 'Quiet'],
+          ['Condensation drip', 'Possible in winter mornings', 'Very little'],
+          ['Weight on purlins', 'Light', 'Heavier, purlins sized for it'],
+          ['Ceiling finish', 'Needs a false ceiling if wanted', 'Inner skin is the ceiling'],
+          ['Relative material cost', 'Lower', 'Higher'],
+        ],
+      },
+      {
+        kind: 'section',
+        h2: 'Heat: the deciding factor in Punjab and Sindh',
+        paras: [
+          'A bare steel sheet in direct sun passes most of its heat straight down. In a Lahore, Multan or Karachi summer that turns the space below into an oven, which hurts workers, livestock and heat-sensitive stock such as food, medicines, paint or electronics.',
+          'The foam core of a sandwich panel slows that heat down a great deal. Factories with people working all day, cold rooms, offices inside sheds and dairy or poultry buildings usually earn back the extra cost in comfort, output and lower cooling load.',
+        ],
+      },
+      {
+        kind: 'section',
+        h2: 'Where plain PPGI sheet is the sensible choice',
+        items: [
+          'Open vehicle and machinery sheds where air moves freely.',
+          'Storage of bricks, steel, timber or other goods that do not mind heat.',
+          'Temporary or short-life buildings where budget matters most.',
+          'Loading-bay canopies and walkways that are open on the sides.',
+        ],
+        paras: [
+          'A good middle path for some sheds is PPGI with ridge ventilators, light-coloured sheet and wall louvers, so hot air escapes instead of building up under the roof.',
+        ],
+      },
+      {
+        kind: 'section',
+        h2: 'Cost factors to compare, not just the sheet rate',
+        paras: [
+          'Compare the whole roof, not the price of one sheet or panel. Panel thickness, skin thickness, foam density, the paint system, flashings, ridge and gutter details and the fixing screws all change what you get. Sandwich panels are heavier, so purlin sizes and spacing may also change, and that belongs in the steel design from the start.',
+          `We explain these options in writing with every quotation after a free site survey. Call or WhatsApp ${phone} to discuss your shed with Engr. Shaukat Rauf's team.`,
+        ],
+      },
+      {
+        kind: 'links',
+        h2: 'Related',
+        links: [
+          ['/industrial-sheds', 'Industrial sheds in Pakistan'],
+          ['/blog/warehouse-shed-construction-guide', 'Warehouse shed construction guide'],
+          ['/blog/cold-storage-shed-guide', 'Cold storage shed guide'],
+          ['/blog/factory-shed-design-lahore', 'Factory shed design in Lahore'],
+        ],
+      },
+    ],
+    faqs: [
+      { question: 'Sandwich panel aur PPGI sheet mein garmi ka kitna farq hai?', answer: 'Kaafi farq hai. Sadi PPGI sheet dhoop ki garmi seedha neeche bhejti hai, jab ke sandwich panel ka foam core garmi ko rok leta hai, is liye andar ka mahaul kaafi thanda rehta hai.' },
+      { question: 'Can I add insulation under an existing PPGI roof later?', answer: 'Often yes, with an insulated false ceiling or a second panel layer, if the purlins can carry the extra weight. A site survey confirms what the frame can take.' },
+      { question: 'Does a sandwich panel roof need different purlins?', answer: 'It can. Panels are heavier and stiffer than single sheet, so the engineer checks purlin size and spacing for the chosen panel.' },
+    ],
+  },
+  // ─────────────────────────────────────────────────────────────
+  {
+    key: 'blog-extend-factory',
+    path: '/blog/extend-existing-factory-shed',
+    label: 'Extending an Existing Factory Shed',
+    title: 'Extending an Existing Factory Shed: Survey to Handover | MTE',
+    description:
+      'How to extend an existing factory or warehouse shed in Pakistan: site survey, matching the old frame, connections, foundations and keeping production running.',
+    eyebrow: 'Guide · Industrial sheds',
+    h1: 'How to Extend an Existing Factory Shed Without Stopping Work',
+    lead: 'Most factories outgrow their shed long before the shed wears out. Extending it is often quicker than building new, but only if the new bays are designed to work with the old frame. That means measuring what is really there, checking the old steel and foundations, deciding where the new frame joins, and planning the work so production carries on. This guide walks through each step.',
+    ogImage: '/images/project_factory_canopy.jpg',
+    breadcrumbParent: ['/blog', 'Blog'],
+    article: { published: '2026-12-03', updated: '2026-12-03', readMins: 6 },
+    blocks: [
+      {
+        kind: 'section',
+        h2: '1. Start with a proper site survey',
+        paras: [
+          'Old drawings are rarely accurate after years of changes. The survey records the actual span, bay spacing, eave and ridge height, roof slope, column sizes, purlin and sheet profile, gutter positions and the condition of the steel and paint.',
+          'It also looks at the ground: where the new footings will go, drains and cables in the way, and access for a crane and delivery trucks.',
+        ],
+      },
+      {
+        kind: 'section',
+        h2: '2. Choose the type of extension',
+        items: [
+          'Lengthwise: add bays at the gable end, keeping the same span and roof line. Usually the simplest.',
+          'Side extension: a new span beside the old one, sharing a column line or standing free with a valley gutter between.',
+          'Lean-to: a lower single-slope roof against the existing wall for stores, offices or loading.',
+          'Mezzanine inside: more floor area without new roof, if the columns and floor can take it.',
+        ],
+      },
+      {
+        kind: 'section',
+        h2: '3. The connection is where problems happen',
+        paras: [
+          'Joining new steel to old steel is the critical detail. If the new frame leans on the old columns, those columns must be checked for the extra load, including wind on the larger building. Many old sheds were designed tightly, so a free-standing new frame next to the old one is often safer.',
+          'Roof sheets, ridge and gutters must also line up. A badly detailed valley gutter between old and new roofs is the most common source of leaks after an extension, especially in monsoon rain.',
+        ],
+      },
+      {
+        kind: 'section',
+        h2: '4. Foundations and floor',
+        paras: [
+          'New footings are dug close to old ones, so care is needed not to undermine them. Anchor bolts are set to match the new column positions exactly. The new floor slab should meet the old one with a proper joint so forklifts run smoothly from one to the other.',
+        ],
+      },
+      {
+        kind: 'section',
+        h2: '5. Keep production running',
+        paras: [
+          'Steel is fabricated in our Lahore and Islamabad workshops while the site is prepared, so time on site is short. The gable wall is usually opened only after the new bays are closed in, and noisy or overhead work can be scheduled around shifts.',
+          `For a free site survey of your factory or warehouse, call or WhatsApp ${phone}. MTE works across Pakistan and gives a structural warranty of up to 15 years.`,
+        ],
+      },
+      {
+        kind: 'links',
+        h2: 'Related',
+        links: [
+          ['/industrial-sheds-lahore', 'Industrial sheds in Lahore'],
+          ['/industrial-sheds-islamabad', 'Industrial sheds in Islamabad'],
+          ['/blog/factory-shed-design-lahore', 'Factory shed design in Lahore'],
+          ['/blog/sandwich-panel-vs-ppgi-roof', 'Sandwich panel vs PPGI roof'],
+        ],
+      },
+    ],
+    faqs: [
+      { question: 'Purane shed ke saath naya shed jor sakte hain?', answer: 'Ji haan, magar pehle survey zaroori hai. Purane columns aur foundation check kiye jate hain; aksar naya frame alag khara kiya jata hai taake purane shed par extra load na aaye.' },
+      { question: 'Will the factory have to stop during the extension?', answer: 'Usually not. Most work happens outside the old building, and the wall between old and new is opened at the end, at a time you choose.' },
+    ],
+  },
+  // ─────────────────────────────────────────────────────────────
+  {
+    key: 'blog-commercial-isb',
+    path: '/blog/commercial-parking-shades-islamabad',
+    label: 'Commercial Parking Shades in Islamabad',
+    title: 'Parking Shades for Offices & Plazas in Islamabad | MTE',
+    description:
+      'Car parking shades for offices, plazas and hospitals in Islamabad: Blue Area and I-9 layouts, double cantilever bays, hail and wind design, approvals.',
+    eyebrow: 'Guide · Car parking shades',
+    h1: 'Car Parking Shades for Offices and Plazas in Islamabad',
+    lead: 'Office blocks in Blue Area, plazas along Jinnah Avenue and industrial units in I-9 and I-10 share one problem: rows of staff and visitor cars standing in strong sun and sudden hail. A well-planned commercial parking shade covers those rows without blocking traffic, light or signage. This guide covers layout, design choice, Islamabad weather, approvals and how to compare bids fairly.',
+    ogImage: '/images/project_cantilever_parking.jpg',
+    breadcrumbParent: ['/blog', 'Blog'],
+    article: { published: '2026-12-03', updated: '2026-12-03', readMins: 6 },
+    blocks: [
+      {
+        kind: 'section',
+        h2: 'Start from the parking layout',
+        paras: [
+          'Count the bays, mark the driving aisles and note what must stay clear: fire access, ramps, gates, generators and shop signs. In Blue Area many plots have a single row of parking along the building front; in I-9 and I-10 industrial plots there is usually more open yard with two facing rows.',
+          'The shade should follow the parking lines, so columns sit between bays and never in the way of doors or bumpers.',
+        ],
+      },
+      {
+        kind: 'section',
+        h2: 'Which design suits commercial sites',
+        items: [
+          'Single cantilever: columns at the back only, ideal for one row along a building front or boundary wall.',
+          'Double cantilever (T-shape): one central column line covering two rows of cars, efficient for yards and open lots.',
+          'Butterfly: a V-shaped roof that collects rain to the centre and looks smart on a frontage.',
+          'Long-span tensile bays: fewer columns where trucks or vans also manoeuvre.',
+        ],
+      },
+      {
+        kind: 'section',
+        h2: 'Designing for Islamabad weather',
+        paras: [
+          'The Margalla foothills bring short, violent storms and hail, especially in spring and the monsoon. Fabric must be properly tensioned with enough slope that hail and rain run off instead of ponding. Steel and footings are sized for wind on a large roof area, not copied from a small house shade.',
+          'Waterproof PVC or PVDF fabric gives full rain cover, which matters in car parks used every day. Lighting under the shade and gutters that carry water away from walkways should be planned at design stage.',
+        ],
+      },
+      {
+        kind: 'section',
+        h2: 'Approvals and building management',
+        paras: [
+          'In CDA sectors, plaza and office owners usually need the building management or owners association on board, and some sites need drawings for the authority. Ask for structural drawings early so this does not hold up the job. Our separate approvals guide explains the process in more detail.',
+        ],
+      },
+      {
+        kind: 'section',
+        h2: 'Comparing bids on equal terms',
+        paras: [
+          'Ask every bidder to state the fabric type and grade, steel sections and finish, footing size, warranty in writing and installation time. Only then are the quotes truly comparable.',
+          `MTE has a workshop at G-12/4 near Suzuki Stop, Islamabad. For a free survey of your office, plaza or hospital car park, call or WhatsApp ${phone}.`,
+        ],
+      },
+      {
+        kind: 'links',
+        h2: 'Related',
+        links: [
+          ['/car-parking-shades-islamabad', 'Car parking shades in Islamabad'],
+          ['/blog/car-parking-shades-for-commercial-buildings', 'Commercial car parking shades checklist'],
+          ['/blog/hail-proof-car-shade-islamabad', 'Hail proof car shade in Islamabad'],
+          ['/blog/car-shade-approval-dha-lda-cda', 'DHA, LDA and CDA approval guide'],
+        ],
+      },
+    ],
+    faqs: [
+      { question: 'Blue Area ke plaza ki parking ke liye kaun sa design behtar hai?', answer: 'Agar gaariyan building ke saamne ek line mein khari hoti hain to single cantilever behtar hai, kyun ke columns peeche hote hain aur saamne ka rasta khula rehta hai.' },
+      { question: 'Can the shade be installed while the car park stays in use?', answer: 'Yes. Steel is made in our workshop and the site work is done in sections, so most of the car park stays open; weekends can be used for busy sites.' },
+      { question: 'Do commercial shades in Islamabad need to handle hail?', answer: 'Yes. Correct slope, tension and fabric grade let hail roll off, and the frame is designed for wind on the full roof area.' },
+    ],
+  },
+  // ─────────────────────────────────────────────────────────────
+  {
+    key: 'blog-karachi-coastal',
+    path: '/blog/car-shade-karachi-coastal-guide',
+    label: 'Car Shade in Coastal Karachi',
+    title: 'Car Parking Shade in Karachi: Salt Air & Sea Wind Guide | MTE',
+    description:
+      'Planning a car parking shade in coastal Karachi? How salt air, humidity and sea wind affect the frame, fittings and fabric, and what to specify.',
+    eyebrow: 'Guide · Car parking shades',
+    h1: 'Car Parking Shades in Karachi: Built for Salt Air and Sea Wind',
+    lead: 'A car shade in Karachi faces conditions that a shade in Lahore never sees. Salt carried on humid sea air settles on steel and keeps it damp, sea breezes blow almost every afternoon, and the sun is strong for most of the year. In Clifton, DHA and other areas near the coast, the shade must be specified for corrosion and wind from the first drawing, not treated as a standard design.',
+    ogImage: '/images/project_villa_driveway.jpg',
+    breadcrumbParent: ['/blog', 'Blog'],
+    article: { published: '2026-12-03', updated: '2026-12-03', readMins: 6 },
+    blocks: [
+      {
+        kind: 'section',
+        h2: 'Why corrosion comes first',
+        paras: [
+          'On the coast, rust usually starts at the same places: column bases where water and sand collect, welds, bolt holes, cable ends and scratches made during installation. Once rust gets under paint it spreads quietly until the steel is weakened.',
+          'That is why the frame finish matters more in Karachi than anywhere else in Pakistan. Hot-dip galvanizing, ideally with a paint system on top, protects much better than paint alone near the sea.',
+        ],
+      },
+      {
+        kind: 'section',
+        h2: 'Fittings, bolts and cables',
+        items: [
+          'Galvanized or stainless bolts, nuts and washers, never plain black steel.',
+          'Stainless or galvanized cable fittings and turnbuckles where the fabric is tensioned.',
+          'Sealed or capped pipe ends so salty moisture cannot sit inside the columns.',
+          'Concrete or grout at the column base shaped to drain water away.',
+        ],
+      },
+      {
+        kind: 'section',
+        h2: 'Designing for sea wind',
+        paras: [
+          'Steady afternoon sea breezes and occasional storms put a large, repeated load on a fabric roof. The frame, anchor bolts and footings are sized for that wind, and the fabric is tensioned so it does not flap, because constant flapping wears both fabric and fixings.',
+          'For exposed plots, a lower roof height, a double cantilever instead of a long single arm, or a wall-supported design can all reduce the wind load.',
+        ],
+      },
+      {
+        kind: 'section',
+        h2: 'Fabric for Karachi sun and humidity',
+        paras: [
+          'Waterproof PVC or PVDF coated fabric handles the strong sun and humid air well. PVDF top coats stay cleaner, which helps where salt and dust settle. Lighter colours keep cars cooler under the shade.',
+        ],
+      },
+      {
+        kind: 'section',
+        h2: 'Simple maintenance near the sea',
+        paras: [
+          'Rinse the frame and fabric with fresh water every few months to wash off salt, check bolts and cable ends once a year, and touch up any scratch in the paint quickly. Small care like this adds years to a coastal shade.',
+          `MTE works across Pakistan. Send photos and plot details on WhatsApp to ${phone} to discuss a shade for your Karachi home or office.`,
+        ],
+      },
+      {
+        kind: 'links',
+        h2: 'Related',
+        links: [
+          ['/car-parking-shades-karachi', 'Car parking shades in Karachi'],
+          ['/blog/galvanized-vs-painted-steel-frame', 'Galvanized vs painted steel frames'],
+          ['/blog/can-tensile-shades-survive-storms', 'Can tensile shades survive storms?'],
+          ['/blog/tensile-shade-maintenance-guide', 'Tensile shade maintenance guide'],
+        ],
+      },
+    ],
+    faqs: [
+      { question: 'Karachi mein samandar ke qareeb car shade ko zang se kaise bachayein?', answer: 'Frame galvanized ho aur upar paint, bolts aur cable fittings stainless ya galvanized hon, aur har kuch mahine baad saaf paani se dho dein taake namak jama na ho.' },
+      { question: 'Is a cantilever shade safe in Karachi sea wind?', answer: 'Yes, when the arm length, steel and footing are designed for the site wind. On very exposed plots a shorter or double cantilever may be a better choice.' },
+    ],
+  },
+  // ─────────────────────────────────────────────────────────────
+  {
+    key: 'blog-tensile-vs-concrete-porch',
+    path: '/blog/tensile-vs-concrete-porch',
+    label: 'Tensile Shade vs Concrete Porch',
+    title: 'Tensile Shade vs Concrete Porch: Cost Factors & Approvals | MTE',
+    description:
+      'Tensile car shade or RCC concrete porch for your house? Compare cost factors, build time, look, heat, approvals and how each affects future changes.',
+    eyebrow: 'Guide · Car porch shades',
+    h1: 'Tensile Shade vs Concrete Porch: Which Is Right for Your House?',
+    lead: 'Many homeowners in Lahore and Islamabad weigh a tensile car shade against a traditional RCC concrete porch. Both keep the car out of sun and rain, but they differ in how they are built, how long they take, how they look, how they handle heat and what approvals they need. This guide compares the two honestly so you can decide what suits your house, plot and plans.',
+    ogImage: '/images/project_residence_porch.jpg',
+    breadcrumbParent: ['/blog', 'Blog'],
+    article: { published: '2026-12-03', updated: '2026-12-03', readMins: 6 },
+    blocks: [
+      {
+        kind: 'compare',
+        h2: 'Quick comparison',
+        headers: ['Point', 'Tensile shade', 'RCC concrete porch'],
+        rows: [
+          ['Build time on site', 'Short; frame made in workshop', 'Longer; shuttering and curing'],
+          ['Columns at the front', 'None with cantilever design', 'Usually needed'],
+          ['Heat under the roof', 'Fabric reflects much of the sun', 'Slab stores heat into the evening'],
+          ['Look', 'Light, modern curves', 'Solid, matches the building'],
+          ['Change or remove later', 'Possible', 'Difficult'],
+          ['Approvals', 'Often simpler', 'Treated as building work'],
+        ],
+      },
+      {
+        kind: 'section',
+        h2: 'Cost factors for each option',
+        paras: [
+          'A concrete porch cost depends on the slab area, columns and foundations, steel bars, shuttering, labour, finishing and any waterproofing on top. Hidden costs such as plaster, paint and repairing the driveway often add up.',
+          'A tensile shade cost depends on the covered area, the design (cantilever, 4-post or wall-mounted), steel sections, footing size and fabric grade. We quote each part in writing after a free survey, so you can see where the money goes.',
+        ],
+      },
+      {
+        kind: 'section',
+        h2: 'Heat and comfort',
+        paras: [
+          'A concrete slab soaks up heat all day and releases it in the evening, so the porch and nearby rooms can stay warm long after sunset. Light-coloured tensile fabric reflects much of the sun and lets heat escape, which keeps the car and the front of the house cooler.',
+        ],
+      },
+      {
+        kind: 'section',
+        h2: 'Approvals in housing societies',
+        paras: [
+          'A new RCC porch is usually treated as an addition to the building and can affect covered-area limits in DHA, Bahria Town, LDA and CDA areas. A tensile shade is a lighter structure and is often handled more simply, but society rules differ, so check before work starts. Our approval guide covers the main points.',
+        ],
+      },
+      {
+        kind: 'section',
+        h2: 'Which to choose',
+        items: [
+          'Choose a tensile shade if you want a quick job, no front columns, a cooler porch or the freedom to change it later.',
+          'Choose a concrete porch if you want a room or terrace on top, or a look that matches a solid elevation exactly.',
+          'For rented houses, a tensile shade can often be moved to your next home.',
+        ],
+        paras: [
+          `For honest advice on your plot, call or WhatsApp ${phone} for a free site survey in Lahore, Islamabad or Rawalpindi.`,
+        ],
+      },
+      {
+        kind: 'links',
+        h2: 'Related',
+        links: [
+          ['/car-porch-shades', 'Car porch and wall mounted shades'],
+          ['/blog/car-porch-shade-designs', 'Car porch shade designs'],
+          ['/blog/car-shade-approval-dha-lda-cda', 'DHA, LDA and CDA approval guide'],
+          ['/blog/heat-proof-shade-lahore', 'Heat proof shade for Lahore summer'],
+        ],
+      },
+    ],
+    faqs: [
+      { question: 'Concrete porch behtar hai ya tensile shade?', answer: 'Agar upar kamra ya terrace chahiye to concrete porch. Agar jaldi kaam, saamne columns ke baghair aur kam garmi chahiye to tensile shade behtar rehta hai.' },
+      { question: 'Can a tensile shade be removed if I move house?', answer: 'Yes. The frame is bolted to its footings, so it can be taken down and, if the new site suits it, refitted there.' },
+    ],
+  },
+  // ─────────────────────────────────────────────────────────────
+  {
+    key: 'blog-double-car',
+    path: '/blog/double-car-shade-size-guide',
+    label: 'Double Car Shade Size Guide',
+    title: 'Double Car Shade Size: Space for SUVs & Door Opening | MTE',
+    description:
+      'How wide and deep a double car shade should be for SUVs, pickups and sedans: door space, front clearance, column position and common mistakes.',
+    eyebrow: 'Guide · Car parking shades',
+    h1: 'Double Car Shade Size: Getting Width, Depth and Height Right',
+    lead: 'A double car shade that looks fine on paper can feel cramped once two SUVs park under it and the doors will not open. The right size depends on the vehicles you own now and may buy later, how they park, where columns can stand and how much clearance the tallest vehicle needs. This guide explains each measurement so the shade fits the way your family actually uses the driveway.',
+    ogImage: '/images/project_dha_street_villas.jpg',
+    breadcrumbParent: ['/blog', 'Blog'],
+    article: { published: '2026-12-03', updated: '2026-12-03', readMins: 5 },
+    blocks: [
+      {
+        kind: 'section',
+        h2: 'Width: plan for open doors, not just cars',
+        paras: [
+          'A typical car is about 1.8 m wide, and a large SUV or double-cabin pickup is wider still with its mirrors. Doors need roughly another metre to open comfortably. As a working rule we plan about 3 m of width per car, so a double shade is usually around 6 m wide.',
+          'If one side is a wall, add a little more there so the driver can get out without scraping the door.',
+        ],
+      },
+      {
+        kind: 'section',
+        h2: 'Depth: cover the whole vehicle',
+        paras: [
+          'Sedans are about 4.5 to 4.8 m long, while SUVs and pickups come close to 5 m. A depth of around 5.5 m covers most family vehicles fully, including the bonnet and boot that heat up fastest in the sun. Our standard cantilever arm is 5.5 m deep for this reason.',
+        ],
+      },
+      {
+        kind: 'section',
+        h2: 'Height and front clearance',
+        paras: [
+          'Front clearance must suit the tallest vehicle, plus roof carriers or a pickup canopy. Our standard 2.4 m front clearance comfortably covers SUVs and 4x4s. Too high, and rain and low sun reach under the roof; too low, and a tall vehicle will scrape the fabric.',
+        ],
+      },
+      {
+        kind: 'section',
+        h2: 'Where the columns go',
+        items: [
+          'Cantilever: columns at the back only, so both cars drive in freely and doors open without obstacles.',
+          '4-post: four corner columns, simple and strong, but they narrow the usable width.',
+          'Wall-mounted: brackets on the house wall where the driveway is narrow and the wall is strong enough.',
+        ],
+        paras: [
+          'For two SUVs, a cantilever usually gives the most usable space for the same roof size.',
+        ],
+      },
+      {
+        kind: 'section',
+        h2: 'Common sizing mistakes',
+        items: [
+          'Measuring for today’s small car and later buying an SUV.',
+          'Forgetting the gate swing or a step that cuts into the parking space.',
+          'Ignoring a motorcycle that also parks beside the cars.',
+          'Placing a column exactly where a door opens.',
+        ],
+        paras: [
+          `Send your driveway measurements and a few photos on WhatsApp to ${phone}, and we will suggest a size and design after a free survey.`,
+        ],
+      },
+      {
+        kind: 'links',
+        h2: 'Related',
+        links: [
+          ['/blog/car-parking-shade-size-guide', 'Car parking shade size guide (1 to 10 cars)'],
+          ['/cantilever-car-parking-shades', 'Cantilever car parking shades'],
+          ['/blog/pole-parking-shed-guide', 'Pole parking shed guide'],
+          ['/car-porch-shades', 'Car porch and wall mounted shades'],
+        ],
+      },
+    ],
+    faqs: [
+      { question: 'Do gaariyon ke shade ki chaurai kitni honi chahiye?', answer: 'Aam tor par har gaari ke liye taqreeban 3 meter, yani double shade lagbhag 6 meter chaura, taake darwaze aaram se khul sakein.' },
+      { question: 'Is a cantilever or 4-post shade better for two SUVs?', answer: 'A cantilever usually works better, because there are no front columns to block the doors or the driving line.' },
+      { question: 'How deep should a double car shade be?', answer: 'Around 5.5 m covers most sedans, SUVs and pickups fully.' },
+    ],
+  },
 ];

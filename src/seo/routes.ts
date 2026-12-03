@@ -228,7 +228,33 @@ const topicRoutes: RouteDef[] = TOPICS.map((t) => ({
   changefreq: 'monthly' as const,
 }));
 
-export const routes: RouteDef[] = [...staticRoutes, ...cityRoutes, ...serviceCityRoutes, ...topicRoutes];
+
+// ---------------------------------------------------------------------------
+// Phone number in the Google result itself (title / meta description), so a
+// searcher can call before opening the site. Keeps guard limits: title <= 65,
+// description 70-160.
+// ---------------------------------------------------------------------------
+const SERP_PHONE = '0302 4001063';
+export function withSerpPhone<T extends { title: string; description: string }>(r: T): T {
+  let title = r.title;
+  if (!title.includes(SERP_PHONE) && (title + ' | ' + SERP_PHONE).length <= 65) title = `${title} | ${SERP_PHONE}`;
+  let description = r.description;
+  if (description.indexOf(SERP_PHONE) < 0 || description.indexOf(SERP_PHONE) > 60) {
+    // drop a trailing sentence that only carries the phone, then lead with it
+    const base = description.includes(SERP_PHONE)
+      ? description.replace(/[^.]*\d{4} \d{7}\.?\s*$/, '').trim()
+      : description;
+    let d = `Call ${SERP_PHONE} (24/7). ${base}`;
+    if (d.length > 160) {
+      const cut = d.slice(0, 157);
+      d = cut.slice(0, cut.lastIndexOf(' ')).replace(/[,;:\-–—\s]+$/, '') + '…';
+    }
+    description = d;
+  }
+  return { ...r, title, description };
+}
+
+export const routes: RouteDef[] = [...staticRoutes, ...cityRoutes, ...serviceCityRoutes, ...topicRoutes].map(withSerpPhone);
 
 /** Old hash links (#solutions) and legacy paths → canonical route */
 export const legacyHashMap: Record<string, string> = {

@@ -12,6 +12,8 @@ const GTAG_IDS: string[] = String(env.VITE_GTAG_IDS ?? '').split(',').map((s: st
 const CALL_SEND_TO: string = env.VITE_GADS_CALL_SEND_TO ?? '';
 const FORM_SEND_TO: string = env.VITE_GADS_FORM_SEND_TO ?? '';
 const PIXEL_ID: string = env.VITE_META_PIXEL_ID ?? '';
+// Microsoft Clarity (free heatmaps + session recordings), e.g. "abcd1234ef"
+const CLARITY_ID: string = env.VITE_CLARITY_ID ?? '';
 
 const w = (typeof window !== 'undefined' ? window : undefined) as any;
 
@@ -65,11 +67,20 @@ export function trackLead(kind: 'call' | 'whatsapp' | 'form', label = '') {
   if (w.fbq) w.fbq('track', kind === 'form' ? 'Lead' : 'Contact', { method: kind });
 }
 
+function initClarity() {
+  if (!CLARITY_ID || w.clarity) return;
+  w.clarity = function (...args: unknown[]) {
+    (w.clarity.q = w.clarity.q || []).push(args);
+  };
+  loadScript(`https://www.clarity.ms/tag/${encodeURIComponent(CLARITY_ID)}`);
+}
+
 export function initAnalytics() {
-  if (!w || (!GTAG_IDS.length && !PIXEL_ID)) return;
+  if (!w || (!GTAG_IDS.length && !PIXEL_ID && !CLARITY_ID)) return;
   const start = () => {
     initGtag();
     initPixel();
+    initClarity();
   };
   if (document.readyState === 'complete') setTimeout(start, 1500);
   else w.addEventListener('load', () => setTimeout(start, 1500), { once: true });

@@ -22,3 +22,9 @@
 2026-12-03: added https://www.muzzayantensileengineering.com/blog/car-shade-karachi-coastal-guide
 2026-12-03: added https://www.muzzayantensileengineering.com/blog/tensile-vs-concrete-porch
 2026-12-03: added https://www.muzzayantensileengineering.com/blog/double-car-shade-size-guide
+2026-12-04: added https://www.muzzayantensileengineering.com/blog/monsoon-shade-checklist
+2026-12-04: added https://www.muzzayantensileengineering.com/blog/pvc-vs-pvdf-lifespan
+2026-12-04: added https://www.muzzayantensileengineering.com/blog/car-parking-shade-lahore-urdu
+2026-12-04: added https://www.muzzayantensileengineering.com/blog/tensile-shed-kya-hai-urdu
+2026-12-04: added https://www.muzzayantensileengineering.com/blog/industrial-shed-urdu
+2026-12-04: added 3 Roman Urdu FAQs https://www.muzzayantensileengineering.com/industrial-sheds

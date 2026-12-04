@@ -58,6 +58,8 @@ export const GUIDES: Record<string, PageGuideDef> = {
         links: [
           { label: 'Tensile vs fiberglass vs polycarbonate', href: '/blog/tensile-vs-fiberglass-vs-polycarbonate-shades' },
           { label: 'How long a tensile shade lasts', href: '/blog/how-long-does-a-tensile-shade-last' },
+          { label: 'Pre-monsoon car shade checklist', href: '/blog/monsoon-shade-checklist' },
+          { label: 'کار پارکنگ شیڈ لاہور (اردو)', href: '/blog/car-parking-shade-lahore-urdu' },
         ],
       },
       {
@@ -512,6 +514,8 @@ export const GUIDES: Record<string, PageGuideDef> = {
         links: [
           { label: 'PVC fabric shades', href: '/pvc-fabric-shades' },
           { label: 'PVC vs PVDF vs HDPE fabric', href: '/blog/pvc-vs-pvdf-vs-hdpe-tensile-fabric' },
+          { label: 'PVC vs PVDF fabric lifespan', href: '/blog/pvc-vs-pvdf-lifespan' },
+          { label: 'Pre-monsoon car shade checklist', href: '/blog/monsoon-shade-checklist' },
         ],
       },
     ],
@@ -678,6 +682,7 @@ export const GUIDES: Record<string, PageGuideDef> = {
           { label: 'Factory shed design in Lahore', href: '/blog/factory-shed-design-lahore' },
           { label: 'Cold storage shed guide', href: '/blog/cold-storage-shed-guide' },
           { label: 'Sandwich panel vs PPGI roof', href: '/blog/sandwich-panel-vs-ppgi-roof' },
+          { label: 'انڈسٹریل شیڈ رہنمائی (اردو)', href: '/blog/industrial-shed-urdu' },
         ],
       },
       {
@@ -697,6 +702,21 @@ export const GUIDES: Record<string, PageGuideDef> = {
         question: 'Industrial shed kitne arse mein ban jata hai?',
         answer:
           'Ye size par depend karta hai. Survey aur design ke baad steel workshop mein tayyar hota hai aur phir site par khara kiya jata hai. Likhit timeline quotation ke saath milti hai.',
+      },
+      {
+        question: 'Sandwich panel aur PPGI sheet mein se kaun si chhat behtar hai?',
+        answer:
+          'Agar andar log kaam karte hain ya maal garmi se kharab hota hai to sandwich panel behtar hai, kyun ke us mein insulation hoti hai. Aam godown ke liye PPGI sheet kaafi hai aur halki bhi hai.',
+      },
+      {
+        question: 'Kya aap Lahore aur Islamabad se bahar bhi industrial shed banate hain?',
+        answer:
+          'Ji haan. Hamari workshops Lahore (Ferozepur Road) aur Islamabad (G-12/4) mein hain, aur hum poore Pakistan mein kaam karte hain. Site survey muft hai.',
+      },
+      {
+        question: 'Shed ki height aur span kaise tay hoti hai?',
+        answer:
+          'Aap ke kaam se: forklift, racking ya crane ke liye kitni unchai chahiye aur farsh kitna chaura bina column ke chahiye. Engineer survey ke baad ye design mein likh kar deta hai.',
       },
     ],
   },
@@ -732,6 +752,8 @@ export const GUIDES: Record<string, PageGuideDef> = {
           { label: 'What is a tensile structure?', href: '/blog/what-is-a-tensile-structure' },
           { label: 'Tensile shapes explained', href: '/blog/tensile-shapes-explained' },
           { label: 'Fabric replacement and re-tensioning', href: '/blog/tensile-fabric-replacement-guide' },
+          { label: 'PVC vs PVDF fabric lifespan', href: '/blog/pvc-vs-pvdf-lifespan' },
+          { label: 'ٹینسائل شیڈ کیا ہے؟ (اردو)', href: '/blog/tensile-shed-kya-hai-urdu' },
         ],
       },
     ],

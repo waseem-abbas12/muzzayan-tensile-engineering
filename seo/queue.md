@@ -28,16 +28,16 @@
 [x] 2026-12-03 article | car parking shade karachi coastal | /blog/car-shade-karachi-coastal-guide | corrosion, wind
 [x] 2026-12-03 article | tensile shade vs concrete porch | /blog/tensile-vs-concrete-porch | cost factors, approvals
 [x] 2026-12-03 article | car shade for SUV, double car shade size | /blog/double-car-shade-size-guide | widths, door space
-[ ] article | car shade monsoon maintenance | /blog/monsoon-shade-checklist | pre-monsoon checks
-[ ] article | tensile structure lifespan pvc vs pvdf | /blog/pvc-vs-pvdf-lifespan | grades, warranty in writing
-[ ] urdu   | کار پارکنگ شیڈ لاہور | /blog/car-parking-shade-lahore-urdu | rtl article, Urdu script
-[ ] urdu   | ٹینسائل شیڈ کیا ہے | /blog/tensile-shed-kya-hai-urdu | rtl article
-[ ] urdu   | انڈسٹریل شیڈ | /blog/industrial-shed-urdu | rtl article
+[x] 2026-12-04 article | car shade monsoon maintenance | /blog/monsoon-shade-checklist | pre-monsoon checks
+[x] 2026-12-04 article | tensile structure lifespan pvc vs pvdf | /blog/pvc-vs-pvdf-lifespan | grades, warranty in writing
+[x] 2026-12-04 urdu   | کار پارکنگ شیڈ لاہور | /blog/car-parking-shade-lahore-urdu | rtl article, Urdu script
+[x] 2026-12-04 urdu   | ٹینسائل شیڈ کیا ہے | /blog/tensile-shed-kya-hai-urdu | rtl article
+[x] 2026-12-04 urdu   | انڈسٹریل شیڈ | /blog/industrial-shed-urdu | rtl article
 [x] 2026-11-30 page   | car parking shades gulberg lahore | section on /car-parking-shades-lahore | add area section, not new page
 [x] 2026-11-30 page   | car parking shades johar town | section on /car-parking-shades-lahore | add area section
 [x] 2026-11-30 page   | car parking shades F-sectors islamabad | section on /car-parking-shades-islamabad | add area section
 [x] 2026-11-30 page   | car parking shades DHA islamabad | section on /car-parking-shades-islamabad | add area section
-[ ] faq    | add 3 Roman Urdu FAQs | /industrial-sheds | guides.ts faqs
+[x] 2026-12-04 faq    | add 3 Roman Urdu FAQs | /industrial-sheds | guides.ts faqs
 [ ] faq    | add 3 Roman Urdu FAQs | /swimming-pool-shades | guides.ts
 [ ] faq    | add 3 Roman Urdu FAQs | /tensile-marquee-structures | guides.ts
 [ ] faq    | add 3 Roman Urdu FAQs | /padel-court-shades | guides.ts

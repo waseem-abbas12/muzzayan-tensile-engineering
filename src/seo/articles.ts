@@ -3017,4 +3017,376 @@ export const ARTICLES: TopicDef[] = [
       { question: 'How deep should a double car shade be?', answer: 'Around 5.5 m covers most sedans, SUVs and pickups fully.' },
     ],
   },
+
+  // 13 ─────────────────────────────────────────────────────────────
+  {
+    key: 'blog-monsoon-checklist',
+    path: '/blog/monsoon-shade-checklist',
+    label: 'Pre-Monsoon Car Shade Checklist',
+    title: 'Car Shade Monsoon Checklist: 8 Checks Before the Rains | MTE',
+    description:
+      'A pre-monsoon checklist for car parking shades in Lahore and Islamabad: fabric tension, ponding, drains, bolts, rust and what to do after a storm.',
+    eyebrow: 'Guide · Maintenance',
+    h1: 'Pre-Monsoon Checklist for Car Parking Shades',
+    lead: 'Most monsoon damage to car shades starts weeks before the first storm: a slightly loose fabric, a blocked drain spout or a bolt that has worked loose over summer. Lahore and Islamabad usually get their heaviest rain from July to September, often with strong gusts in front of the clouds. Spending half an hour on the checks below in June keeps the shade quiet, dry and safe, and tells you early if anything needs our attention.',
+    ogImage: '/images/project_cantilever_parking.jpg',
+    breadcrumbParent: ['/blog', 'Blog'],
+    article: { published: '2026-12-04', updated: '2026-12-04', readMins: 5 },
+    blocks: [
+      {
+        kind: 'section',
+        h2: '1. Check the fabric tension',
+        paras: [
+          'Press the fabric gently from below with a broom handle. A well-tensioned membrane feels firm, like a drum, and springs back at once. If it sags, wrinkles near the corners or flaps loudly in a breeze, it has lost tension. Loose fabric is the main reason shades tear in storms, because wind can grab it and whip it against the frame.',
+          'Re-tensioning is a quick job for a trained team, so call before the season starts rather than after a tear.',
+        ],
+      },
+      {
+        kind: 'section',
+        h2: '2. Look for ponding and clear the water path',
+        items: [
+          'After the first light shower, look for any spot where water collects on the fabric instead of running off.',
+          'Clear leaves, dust and bird nests from the low edge and any gutter or spout.',
+          'Make sure the water lands on a drain or soft ground, not on your gate, a neighbour’s wall or the driveway where people walk.',
+        ],
+        paras: [
+          'Even a small pond grows heavier with every storm and stretches the fabric. If you see one, do not push the water off with a sharp object; tell us so the shape or tension can be corrected.',
+        ],
+      },
+      {
+        kind: 'section',
+        h2: '3. Bolts, plates and the steel frame',
+        paras: [
+          'Walk around the frame and look at the base plates, anchor bolts and the joints where the arm meets the column. Look for rust streaks, cracked paint, missing nuts or gaps between the base plate and the floor. Hot-dip galvanized frames resist rust well, but a scratch from a car door or a ladder can still let water in.',
+          'Touch up small paint scratches with a zinc-rich primer. Anything more than surface rust, or a bolt that turns freely, should be checked by an engineer.',
+        ],
+      },
+      {
+        kind: 'section',
+        h2: '4. Clean the fabric before the rain',
+        paras: [
+          'Dust from the dry months turns into dark streaks once it gets wet. Rinse the top with low-pressure water and a soft brush, using mild soap if needed. Avoid pressure washers, bleach and solvents, which can damage the coating. A clean surface also sheds water faster.',
+        ],
+      },
+      {
+        kind: 'section',
+        h2: '5. During and after a storm',
+        items: [
+          'Do not park under any shade, tree or wall during a severe storm warning if you can avoid it.',
+          'Never climb onto the fabric or frame to clear water or debris.',
+          'After the storm, look for new sagging, small tears near the edges, and water marks on the frame.',
+          'Send photos on WhatsApp so a small issue can be fixed before the next storm makes it worse.',
+        ],
+        paras: [
+          `Our team in Lahore and Islamabad inspects and re-tensions existing shades. WhatsApp a few photos to ${phone} and we will tell you honestly whether it needs a visit.`,
+        ],
+      },
+      {
+        kind: 'links',
+        h2: 'Related',
+        links: [
+          ['/blog/tensile-shade-maintenance-guide', 'Tensile shade maintenance guide'],
+          ['/blog/can-tensile-shades-survive-storms', 'Can tensile shades survive storms?'],
+          ['/blog/tensile-fabric-replacement-guide', 'Fabric replacement and re-tensioning'],
+          ['/car-parking-shades-lahore', 'Car parking shades in Lahore'],
+        ],
+      },
+    ],
+    faqs: [
+      { question: 'Barish se pehle car shade mein kya check karna chahiye?', answer: 'Kapre ka tension, pani ruknay wali jagah, drain ka rasta, bolts aur base plates. Agar kapra dheela ho ya pani jama hota ho to monsoon se pehle hamein photos WhatsApp karein.' },
+      { question: 'Can I remove pooled water from the fabric myself?', answer: 'Do not use anything sharp and do not climb on the shade. Ponding means the tension or shape needs correcting, so ask a trained team to fix the cause.' },
+      { question: 'How often should a car shade be re-tensioned?', answer: 'There is no fixed interval. Check it every year before the monsoon; if it sags or flaps, it needs re-tensioning.' },
+    ],
+  },
+
+  // 14 ─────────────────────────────────────────────────────────────
+  {
+    key: 'blog-pvc-pvdf-lifespan',
+    path: '/blog/pvc-vs-pvdf-lifespan',
+    label: 'PVC vs PVDF Fabric Lifespan',
+    title: 'PVC vs PVDF Tensile Fabric: How Long Does Each Last? | MTE',
+    description:
+      'How long PVC and PVDF tensile fabrics last in Pakistan’s sun, what shortens their life, and how to get the fabric grade and warranty in writing.',
+    eyebrow: 'Guide · Fabrics',
+    h1: 'PVC vs PVDF Tensile Fabric: Real Lifespan in Pakistan',
+    lead: 'Two shades can look identical on the day they go up and age very differently. The difference is mostly in the fabric coating. PVC-coated polyester typically lasts around 15 to 20 years, while fabric with a PVDF top coat lasts longer and stays cleaner. But the label alone does not decide the lifespan: fabric weight, tension, installation and the local climate all matter. This guide explains what to compare and what to get in writing.',
+    ogImage: '/images/detail.jpg',
+    breadcrumbParent: ['/blog', 'Blog'],
+    article: { published: '2026-12-04', updated: '2026-12-04', readMins: 6 },
+    blocks: [
+      {
+        kind: 'section',
+        h2: 'What PVC and PVDF actually mean',
+        paras: [
+          'Most architectural tensile fabric is a woven polyester base cloth coated with PVC on both sides. The base cloth gives strength; the PVC coating makes it waterproof and protects the fibres from UV light.',
+          'The word PVDF refers to an extra lacquer on top of that PVC coating. PVDF is very resistant to UV and does not stay sticky in heat, so dust and pollution wash off more easily in rain. That top coat is the main reason PVDF fabric keeps its colour and strength for longer.',
+        ],
+      },
+      {
+        kind: 'section',
+        h2: 'Typical lifespan, and why it varies',
+        items: [
+          'PVC-coated fabric: typically around 15 to 20 years when properly tensioned.',
+          'PVDF top-coated fabric: longer, and it stays cleaner and brighter through those years.',
+          'Cheap uncoated or lightly coated fabrics: far shorter, often cracking or turning brittle within a few summers.',
+        ],
+        paras: [
+          'Our fabrics are international grade, heat proof and waterproof, and designed for up to 20 years of service. In Lahore’s summer sun and Islamabad’s hail and monsoon storms, how well the fabric is installed matters as much as which coating it has.',
+        ],
+      },
+      {
+        kind: 'section',
+        h2: 'What shortens fabric life',
+        items: [
+          'Low tension: fabric that flaps rubs against the frame and wears at the edges.',
+          'Ponding: water sitting in a flat spot stretches and weakens the membrane.',
+          'Sharp steel edges or rough welds touching the fabric.',
+          'Harsh cleaning with bleach, solvents or pressure washers.',
+          'Heavy dust and smoke left on the surface for years.',
+        ],
+      },
+      {
+        kind: 'section',
+        h2: 'Which one should you choose?',
+        paras: [
+          'For a home car porch where the budget is tight, a good PVC fabric is a sound choice and will serve for many years. For commercial parking, schools, mosques, restaurants and anywhere the shade is part of the building’s image, a PVDF top coat usually pays off because it stays clean and looks new for longer.',
+          'White and light colours reflect more heat; darker colours hide dust but run hotter underneath. Our free site survey covers both fabric and colour so you can compare them on your own site.',
+        ],
+      },
+      {
+        kind: 'section',
+        h2: 'Get the grade and warranty in writing',
+        items: [
+          'Ask for the fabric type (PVC or PVDF top coat) and its weight in grams per square metre on the quotation.',
+          'Ask whether the steel is hot-dip galvanized and what paint system is used.',
+          'Get the structural warranty and the fabric warranty written separately.',
+        ],
+        paras: [
+          `We give a structural warranty of up to 15 years, with the fabric specification written into every quotation. Call or WhatsApp ${phone} to book a free survey.`,
+        ],
+      },
+      {
+        kind: 'links',
+        h2: 'Related',
+        links: [
+          ['/blog/pvc-vs-pvdf-vs-hdpe-tensile-fabric', 'PVC vs PVDF vs HDPE fabric'],
+          ['/blog/pvc-fabric-colours-guide', 'PVC fabric colours and heat'],
+          ['/blog/how-long-does-a-tensile-shade-last', 'How long a tensile shade lasts'],
+          ['/tensile-structures', 'Tensile structures in Pakistan'],
+        ],
+      },
+    ],
+    faqs: [
+      { question: 'PVC aur PVDF kapre mein kya farq hai?', answer: 'Dono mein polyester par PVC coating hoti hai. PVDF mein upar ek extra coat hota hai jo dhoop se zyada bachata hai aur mitti asaani se dhul jati hai, is liye ye zyada arsa saaf aur mazboot rehta hai.' },
+      { question: 'Is PVDF worth it for a home car shade?', answer: 'It depends on how long you plan to keep it and how much the look matters. A good PVC fabric works well for homes; PVDF suits commercial and premium projects.' },
+      { question: 'What should the quotation say about the fabric?', answer: 'The fabric type, its weight and the fabric warranty, written separately from the structural warranty.' },
+    ],
+  },
+
+  // 15 ─────────────────────────────────────────────────────────────
+  {
+    key: 'blog-urdu-parking-lahore',
+    path: '/blog/car-parking-shade-lahore-urdu',
+    label: 'کار پارکنگ شیڈ لاہور',
+    title: 'کار پارکنگ شیڈ لاہور: ڈیزائن، کپڑا اور مفت سروے | MTE',
+    description:
+      'لاہور میں کار پارکنگ شیڈ لگوانے سے پہلے کیا جانیں: کینٹی لیور، دیوار والا یا پول شیڈ، کپڑے کی قسم، سوسائٹی اجازت اور مفت سائٹ سروے۔',
+    eyebrow: 'رہنمائی · لاہور',
+    h1: 'لاہور میں کار پارکنگ شیڈ: مکمل رہنمائی',
+    lead: 'لاہور کی گرمیوں میں دھوپ میں کھڑی گاڑی کا اندر کا حصہ تپ جاتا ہے، ڈیش بورڈ اور سیٹیں خراب ہوتی ہیں اور مون سون میں بارش اور آندھی الگ مسئلہ ہے۔ اچھا کار پارکنگ شیڈ ان سب سے بچاتا ہے، مگر صحیح ڈیزائن آپ کی جگہ پر منحصر ہے۔ یہاں ہم بتاتے ہیں کہ لاہور کے گھروں اور دفاتر کے لیے کون سا شیڈ موزوں ہے، کپڑا کیسے چنیں اور کام کیسے شروع ہوتا ہے۔',
+    ogImage: '/images/project_cantilever_parking.jpg',
+    breadcrumbParent: ['/blog', 'Blog'],
+    article: { published: '2026-12-04', updated: '2026-12-04', readMins: 5 },
+    rtl: true,
+    blocks: [
+      {
+        kind: 'section',
+        h2: 'لاہور کے لیے شیڈ کی اقسام',
+        items: [
+          'کینٹی لیور شیڈ: کالم صرف پیچھے ہوتے ہیں، آگے کوئی پول نہیں، اس لیے گاڑی آسانی سے آتی جاتی ہے اور دروازے کھلتے ہیں۔',
+          'دیوار والا شیڈ: 5 یا 10 مرلے کے تنگ ڈرائیو وے کے لیے، جہاں دیوار مضبوط ہو۔',
+          'پول شیڈ (2 یا 4 پول): فارم ہاؤس، لان اور کھلی پارکنگ کے لیے۔',
+          'کمرشل پارکنگ شیڈ: پلازہ، ہسپتال، سکول اور دفاتر میں کئی گاڑیوں کے لیے لمبی قطاریں۔',
+        ],
+      },
+      {
+        kind: 'section',
+        h2: 'کپڑے کا انتخاب',
+        paras: [
+          'HDPE کپڑا ہوادار ہوتا ہے اور دھوپ روکتا ہے مگر بارش نہیں۔ PVC اور PVDF کپڑا مکمل واٹر پروف ہے اور زیادہ عرصہ چلتا ہے۔ ہم انٹرنیشنل معیار کا ہیٹ پروف اور واٹر پروف کپڑا لگاتے ہیں جو 20 سال تک چلنے کے لیے ڈیزائن کیا جاتا ہے۔',
+          'سفید اور ہلکے رنگ زیادہ گرمی واپس پھینکتے ہیں، اس لیے لاہور کی دھوپ میں نیچے کی جگہ ٹھنڈی رہتی ہے۔',
+        ],
+      },
+      {
+        kind: 'section',
+        h2: 'سائز اور جگہ',
+        paras: [
+          'ہمارا معیاری کینٹی لیور بازو 5.5 میٹر گہرا ہے اور آگے سے 2.4 میٹر اونچائی رکھی جاتی ہے، جس میں ایس یو وی اور ڈبل کیبن بھی آرام سے آتی ہیں۔ ڈبل شیڈ کے لیے عام طور پر ہر گاڑی کو تقریباً 3 میٹر چوڑائی دی جاتی ہے تاکہ دروازے کھل سکیں۔',
+        ],
+      },
+      {
+        kind: 'section',
+        h2: 'سوسائٹی کی اجازت',
+        paras: [
+          'ڈی ایچ اے، بحریہ ٹاؤن اور دوسری سوسائٹیوں میں سامنے کے حصے اور اونچائی کے اپنے قواعد ہوتے ہیں۔ کام شروع کرنے سے پہلے اپنی سوسائٹی سے معلوم کریں؛ ضرورت ہو تو ہم ڈرائنگ دے دیتے ہیں تاکہ منظوری میں آسانی ہو۔',
+        ],
+      },
+      {
+        kind: 'section',
+        h2: 'کام کیسے ہوتا ہے',
+        items: [
+          'مفت سائٹ سروے اور پیمائش۔',
+          'ڈیزائن اور تحریری کوٹیشن، جس میں کپڑا اور سٹیل لکھا ہوتا ہے۔',
+          'فیروزپور روڈ ورکشاپ میں فریم کی تیاری۔',
+          'سائٹ پر تنصیب، گھریلو شیڈ عموماً ایک دن میں۔',
+        ],
+        paras: [
+          `ہم لاہور کے تمام علاقوں میں کام کرتے ہیں، جیسے ڈی ایچ اے، بحریہ ٹاؤن، گلبرگ، جوہر ٹاؤن، ماڈل ٹاؤن، لیک سٹی اور واپڈا ٹاؤن۔ سٹرکچرل وارنٹی 15 سال تک۔ کال یا واٹس ایپ: ${phone}`,
+        ],
+      },
+      { kind: 'links', h2: 'مزید پڑھیں', links: [['/car-parking-shades-lahore', 'Car Parking Shades Lahore (English)'], ['/blog/car-parking-shade-price-urdu', 'کار پارکنگ شیڈ کی قیمت کیسے طے ہوتی ہے'], ['/blog/wall-mounted-car-shade-guide', 'Wall mounted car shade guide']] },
+    ],
+    faqs: [
+      { question: 'کیا آپ لاہور میں مفت سروے کرتے ہیں؟', answer: 'جی ہاں، لاہور کے ہر علاقے میں سائٹ سروے مفت ہے۔ ہماری ورکشاپ فیروزپور روڈ، بینک سٹاپ کے قریب ہے۔' },
+      { question: 'Lahore mein car shade kitne din mein lag jata hai?', answer: 'Design final hone ke baad frame workshop mein tayyar hota hai aur ghar ka aam shade site par aksar ek din mein lag jata hai.' },
+      { question: 'کیا PVC شیڈ بارش روکتا ہے؟', answer: 'جی ہاں، PVC اور PVDF کپڑا مکمل واٹر پروف ہے۔ صرف HDPE کپڑے سے بارش کا پانی گزرتا ہے۔' },
+    ],
+  },
+
+  // 16 ─────────────────────────────────────────────────────────────
+  {
+    key: 'blog-urdu-tensile-kya-hai',
+    path: '/blog/tensile-shed-kya-hai-urdu',
+    label: 'ٹینسائل شیڈ کیا ہے؟',
+    title: 'ٹینسائل شیڈ کیا ہے؟ اقسام، فائدے اور استعمال | MTE',
+    description:
+      'ٹینسائل شیڈ کیا ہوتا ہے، کیسے کام کرتا ہے، اس کی اقسام (ہائپر، ڈوم، کینٹی لیور) اور گھر، سکول، مسجد اور پارکنگ میں اس کے فائدے۔',
+    eyebrow: 'رہنمائی · ٹینسائل',
+    h1: 'ٹینسائل شیڈ کیا ہے؟ آسان الفاظ میں',
+    lead: 'ٹینسائل شیڈ ایک ایسی چھت ہے جس میں مضبوط کپڑے کو سٹیل کے فریم اور تاروں کے ذریعے کھینچ کر تانا جاتا ہے۔ کپڑا کھنچا ہوا رہتا ہے، اس لیے ہوا میں نہیں پھڑپھڑاتا اور بارش کا پانی بہہ جاتا ہے۔ یہ ٹین یا فائبر کی چھت سے ہلکا، خاموش اور ٹھنڈا ہوتا ہے، اور خوبصورت شکلوں میں بنتا ہے۔ آج پاکستان میں کار پارکنگ، سکول، مسجد، ریسٹورنٹ اور سوئمنگ پول پر یہ عام ہو رہا ہے۔',
+    ogImage: '/images/hero.jpg',
+    breadcrumbParent: ['/blog', 'Blog'],
+    article: { published: '2026-12-04', updated: '2026-12-04', readMins: 5 },
+    rtl: true,
+    blocks: [
+      {
+        kind: 'section',
+        h2: 'ٹینسائل شیڈ کیسے کام کرتا ہے؟',
+        paras: [
+          'ٹینسائل کا مطلب ہے کھنچاؤ۔ کپڑے کو ہر کونے سے صحیح طاقت سے کھینچا جاتا ہے، جس سے وہ ڈرم کی طرح سخت ہو جاتا ہے۔ اس کی شکل اس طرح بنائی جاتی ہے کہ پانی کہیں نہ رکے اور ہوا کا دباؤ سٹیل کے فریم تک پہنچے۔ اسی لیے ڈیزائن اور تنصیب انجینئر کی نگرانی میں ہونی چاہیے۔',
+        ],
+      },
+      {
+        kind: 'section',
+        h2: 'ٹینسائل شیڈ کی اقسام',
+        items: [
+          'ہائپر شیڈ: مڑا ہوا کپڑا، دو کونے اونچے اور دو نیچے۔',
+          'ڈوم اور بیرل والٹ: خمدار آرچز پر کپڑا، لمبے راستوں اور پارکنگ کے لیے۔',
+          'پیرامڈ یا کون: درمیان میں اونچی چوٹی، بیٹھنے کی جگہوں کے لیے۔',
+          'کینٹی لیور: ایک طرف سے لٹکا ہوا، آگے کوئی کالم نہیں، کار پارکنگ کے لیے بہترین۔',
+          'سیل شیڈ: تکونی یا چوکور کپڑے، لان اور پول کے اوپر۔',
+        ],
+      },
+      {
+        kind: 'section',
+        h2: 'فائدے',
+        items: [
+          'گرمی کم: سفید کپڑا دھوپ واپس پھینکتا ہے اور نیچے ہوا چلتی رہتی ہے۔',
+          'بارش میں خاموش: ٹین کی چھت کی طرح شور نہیں کرتا۔',
+          'کم کالم: بڑی جگہ بغیر رکاوٹ کے ڈھک جاتی ہے۔',
+          'خوبصورت شکل جو عمارت کی پہچان بنتی ہے۔',
+          'اچھا کپڑا 20 سال تک چلنے کے لیے ڈیزائن کیا جاتا ہے۔',
+        ],
+      },
+      {
+        kind: 'section',
+        h2: 'کہاں استعمال ہوتا ہے؟',
+        paras: [
+          'گھروں کے پورچ اور کار پارکنگ، دفاتر اور پلازوں کی پارکنگ، سکولوں کے صحن، مساجد کے صحن، ہسپتالوں کے راستے، ریسٹورنٹ کی چھتیں، سوئمنگ پول، پیڈل کورٹ اور شادی ہال۔ ہر جگہ کا ڈیزائن مختلف ہوتا ہے، اس لیے پہلے سائٹ دیکھنا ضروری ہے۔',
+        ],
+      },
+      {
+        kind: 'section',
+        h2: 'ہمارے ساتھ کام',
+        paras: [
+          `ہمارا کام انجینئر شوکت رؤف کی نگرانی میں ہوتا ہے، جنہیں سٹرکچرل سٹیل اور ٹینسائل میں 18 سال سے زیادہ کا تجربہ ہے۔ ورکشاپس لاہور (فیروزپور روڈ) اور اسلام آباد (G-12/4) میں ہیں، سٹرکچرل وارنٹی 15 سال تک اور سائٹ سروے مفت۔ کال یا واٹس ایپ: ${phone}`,
+        ],
+      },
+      { kind: 'links', h2: 'مزید پڑھیں', links: [['/blog/what-is-a-tensile-structure', 'What is a tensile structure? (English)'], ['/blog/tensile-shapes-explained', 'Tensile shapes explained'], ['/tensile-structures', 'Tensile structures in Pakistan']] },
+    ],
+    faqs: [
+      { question: 'کیا ٹینسائل شیڈ آندھی میں محفوظ ہے؟', answer: 'جی ہاں، اگر صحیح ڈیزائن اور صحیح کھنچاؤ کے ساتھ لگایا جائے۔ ہمارے کینٹی لیور شیڈ 130 کلومیٹر فی گھنٹہ تک کی ہوا کے لیے ڈیزائن کیے جاتے ہیں۔' },
+      { question: 'Tensile shed aur tin shed mein kya farq hai?', answer: 'Tensile shed mein khincha hua fabric hota hai jo thanda aur barish mein khamosh rehta hai. Tin shed garam hota hai aur barish mein shor karta hai.' },
+      { question: 'کیا ٹینسائل شیڈ پر رنگ کا انتخاب ہو سکتا ہے؟', answer: 'جی ہاں، کپڑا کئی رنگوں میں آتا ہے۔ ہلکے رنگ کم گرم ہوتے ہیں، اس لیے دھوپ والی جگہ کے لیے سفید یا بیج بہتر ہے۔' },
+    ],
+  },
+
+  // 17 ─────────────────────────────────────────────────────────────
+  {
+    key: 'blog-urdu-industrial-shed',
+    path: '/blog/industrial-shed-urdu',
+    label: 'انڈسٹریل شیڈ',
+    title: 'انڈسٹریل شیڈ: فیکٹری اور گودام شیڈ کی مکمل رہنمائی | MTE',
+    description:
+      'انڈسٹریل شیڈ کیسے بنتا ہے: سپین، اونچائی، فاؤنڈیشن، سٹیل فریم، چھت کی شیٹ یا سینڈوچ پینل، اور فیکٹری یا گودام کے لیے منصوبہ بندی۔',
+    eyebrow: 'رہنمائی · انڈسٹریل شیڈ',
+    h1: 'انڈسٹریل شیڈ: فیکٹری اور گودام کے لیے رہنمائی',
+    lead: 'انڈسٹریل شیڈ فیکٹری، گودام، کولڈ سٹوریج یا ڈیری فارم کے لیے سٹیل کے فریم اور شیٹ کی چھت والی عمارت ہے۔ صحیح شیڈ وہ ہے جو آپ کے کام کے مطابق ہو: کتنی چوڑائی بغیر کالم کے چاہیے، فورک لفٹ یا کرین کے لیے کتنی اونچائی، اور ٹرک کہاں سے آئیں گے۔ یہ فیصلے شروع میں ٹھیک ہو جائیں تو عمارت کئی دہائیوں تک کام دیتی ہے۔ یہاں ہم ہر مرحلہ آسان الفاظ میں بتاتے ہیں۔',
+    ogImage: '/images/project_industrial_warehouse.jpg',
+    breadcrumbParent: ['/blog', 'Blog'],
+    article: { published: '2026-12-04', updated: '2026-12-04', readMins: 6 },
+    rtl: true,
+    blocks: [
+      {
+        kind: 'section',
+        h2: 'منصوبہ بندی: استعمال سے شروع کریں',
+        items: [
+          'کیا بنے گا یا رکھا جائے گا، اور سامان کیسے اٹھایا جائے گا: ہاتھ سے، فورک لفٹ یا اوور ہیڈ کرین سے؟',
+          'کلیئر سپین: فرش کتنا چوڑا بغیر کالم کے چاہیے؟',
+          'اونچائی: ریک اور فورک لفٹ کو اکثر اندازے سے زیادہ اونچائی چاہیے۔',
+          'دروازے اور لوڈنگ: ایک وقت میں کتنے ٹرک اور کس طرف سے؟',
+          'آگے توسیع: سائیڈ کی دیوار اس طرح بنائیں کہ شیڈ بعد میں بڑھایا جا سکے۔',
+        ],
+      },
+      {
+        kind: 'section',
+        h2: 'سٹیل فریم: PEB یا روایتی',
+        paras: [
+          'پری انجینئرڈ (PEB) شیڈ میں سٹیل کے حصے بوجھ کے مطابق پتلے اور موٹے کیے جاتے ہیں، اس لیے سٹیل صرف اتنا لگتا ہے جتنا ضروری ہو۔ روایتی شیڈ میں سیدھے سیکشن استعمال ہوتے ہیں۔ دونوں صورتوں میں انجینئر ہوا، کرین اور چھت کے بوجھ کے مطابق فریم ڈیزائن کرتا ہے۔',
+        ],
+      },
+      {
+        kind: 'section',
+        h2: 'چھت: PPGI شیٹ یا سینڈوچ پینل',
+        paras: [
+          'سادہ PPGI شیٹ ہلکی اور جلد لگنے والی ہے، عام گوداموں کے لیے موزوں۔ سینڈوچ پینل میں دو شیٹوں کے درمیان انسولیشن ہوتی ہے، جو گرمی بہت کم کرتی ہے؛ یہ فیکٹری کے کام کی جگہ، کولڈ سٹوریج اور دفاتر کے لیے بہتر ہے۔ ہوا کے لیے ٹربو وینٹی لیٹر اور روشنی کے لیے سکائی لائٹ بھی شامل کیے جا سکتے ہیں۔',
+        ],
+      },
+      {
+        kind: 'section',
+        h2: 'فاؤنڈیشن اور زمین',
+        paras: [
+          'ہر کالم کے نیچے کنکریٹ کی فاؤنڈیشن اور اینکر بولٹ ہوتے ہیں۔ ان کا سائز زمین کی حالت اور فریم کے بوجھ سے طے ہوتا ہے۔ نرم یا بھرائی والی زمین ہو تو پہلے مٹی کی جانچ کروانا بہتر ہے۔',
+        ],
+      },
+      {
+        kind: 'section',
+        h2: 'ہمارے ساتھ کام کیسے ہوتا ہے',
+        items: [
+          'مفت سائٹ سروے اور ضرورت کی تفصیل۔',
+          'ڈیزائن اور تحریری کوٹیشن، جس میں سٹیل اور چھت کی تفصیل لکھی ہو۔',
+          'ورکشاپ میں سٹیل کی تیاری، پھر سائٹ پر کھڑا کرنا اور چھت لگانا۔',
+        ],
+        paras: [
+          `ہم لاہور، اسلام آباد، راولپنڈی اور پورے پاکستان میں انڈسٹریل شیڈ بناتے ہیں۔ سٹرکچرل وارنٹی 15 سال تک۔ کال یا واٹس ایپ: ${phone}`,
+        ],
+      },
+      { kind: 'links', h2: 'مزید پڑھیں', links: [['/industrial-sheds', 'Industrial sheds (English)'], ['/blog/warehouse-shed-construction-guide', 'Warehouse shed construction guide'], ['/blog/sandwich-panel-vs-ppgi-roof', 'Sandwich panel vs PPGI roof']] },
+    ],
+    faqs: [
+      { question: 'انڈسٹریل شیڈ کتنے عرصے میں بنتا ہے؟', answer: 'یہ سائز پر منحصر ہے۔ سروے اور ڈیزائن کے بعد تحریری ٹائم لائن کوٹیشن کے ساتھ دی جاتی ہے۔' },
+      { question: 'Kya purane shed ko barhaya ja sakta hai?', answer: 'Aksar haan. Pehle engineer purane frame aur foundation ka survey karta hai, phir naya hissa us ke saath jorne ka design banta hai.' },
+      { question: 'کیا آپ ڈیری اور کولڈ سٹوریج شیڈ بھی بناتے ہیں؟', answer: 'جی ہاں، ڈیری فارم شیڈ اور سینڈوچ پینل والے کولڈ سٹوریج شیڈ بھی بناتے ہیں۔' },
+    ],
+  },
 ];

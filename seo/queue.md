@@ -1,4 +1,6 @@
 # Content queue (top = next). Mark done as [x] with date + URL.
+- [ ] (research 2026-12-04) NEW page /blog/car-parking-shed-designs-for-home: real-photo guide to car parking shed designs for Pakistani homes (cantilever, wall-mounted, pyramid, double-side; sizes per car count, column positions, drainage). Targets 'low cost simple car parking shed design for home' (110/mo), 'parking shed design' (90/mo), 'car parking shed design in pakistan' (30/mo). Use only real project photos from public/; no prices.
+- [ ] (research 2026-12-04) REFRESH car parking shades hub: use buyer wording 'car parking shed' (170/mo) alongside 'shade' in lead, one H2 and FAQ; answer 'car parking shade' (480/mo) in first 2 sentences.
 # Format: [ ] type | target keyword(s) | path | notes
 [x] 2026-11-30 article | wall mounted car shade lahore, wall mounted shed | /blog/wall-mounted-car-shade-guide | narrow driveways, wall check, 5-10 marla
 [x] 2026-11-30 article | pole parking shed, 4 post car shade | /blog/pole-parking-shed-guide | 2-post vs 4-post, farmhouses, lots

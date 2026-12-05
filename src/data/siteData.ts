@@ -601,7 +601,7 @@ export const locations: Record<string, LocationData> = {
     "tagline": "Architectural Membrane Structures & Parking Sheds / Islamabad",
     "metaTitle": "Parking Sheds & Car Parking Shades in Islamabad | MTE",
     "metaDescription": "Cantilever car parking shades and tensile structures in Islamabad: Blue Area, F-sectors, DHA and Bahria Town. G-12/4 workshop. Call 0302 4001063.",
-    "heroSub": "Engineered tensile membrane roofs, cantilever car parking canopies, entrance walkways and rooftop pergolas designed for the architectural elegance and weather conditions of Islamabad and the Capital Territory.",
+    "heroSub": "We build car parking shades in Islamabad from our own G-12/4 workshop: cantilever, wall mounted, porch and multi-bay sheds in waterproof PVC or PVDF fabric on galvanized steel, sloped and tensioned for the capital's rain, hail and Margalla wind. We also make tensile roofs, entrance walkways and rooftop pergolas across Islamabad and Rawalpindi, with a free site survey.",
     "phone": "0302 4001063",
     "whatsapp": "923024001063",
     "address": "G-12/4, near Suzuki Stop, Islamabad",

@@ -3389,4 +3389,330 @@ export const ARTICLES: TopicDef[] = [
       { question: 'کیا آپ ڈیری اور کولڈ سٹوریج شیڈ بھی بناتے ہیں؟', answer: 'جی ہاں، ڈیری فارم شیڈ اور سینڈوچ پینل والے کولڈ سٹوریج شیڈ بھی بناتے ہیں۔' },
     ],
   },
+  // 47 ─────────────────────────────────────────────────────────────
+  {
+    key: 'blog-pvc-tensile-shade',
+    path: '/blog/pvc-tensile-shade-explained',
+    label: 'PVC Tensile Shade Explained',
+    title: 'PVC Tensile Shade: What You Should Actually Be Getting | MTE',
+    description:
+      'What "PVC tensile shade" means in an advert or quote, how to tell coated fabric from sheet or tarpaulin, and the fabric, frame and drainage details to check.',
+    eyebrow: 'Guide · PVC fabric shades',
+    h1: 'PVC Tensile Shade: What the Term Means and What to Check',
+    lead: 'A PVC tensile shade is a woven polyester fabric coated on both sides with PVC, pulled tight over a steel frame so it holds its shape without sagging. It is waterproof and reflects heat, unlike HDPE net. The same words are used in adverts for everything from proper membrane fabric to thin tarpaulin, so this guide explains what to check in the fabric, the frame and the quotation before you pay.',
+    ogImage: '/images/detail.jpg',
+    breadcrumbParent: ['/blog', 'Blog'],
+    article: { published: '2026-12-05', updated: '2026-12-05', readMins: 7 },
+    blocks: [
+      {
+        kind: 'section',
+        h2: 'What a real PVC tensile fabric is made of',
+        paras: [
+          'Tensile fabric has three layers: a woven polyester base cloth that carries the load, a PVC coating on both faces that makes it waterproof and holds the UV stabilisers, and on better grades a thin top lacquer (acrylic or PVDF) that stops dust sticking and slows ageing. The strength comes from the polyester weave; the coating protects it.',
+          'Tarpaulin and banner material look similar on a phone photo, but they are made for short life: thin coating, low tear strength and little UV protection. Under a Lahore or Islamabad summer they go brittle and start cracking at the edges within a few seasons, which is why "PVC shade" quotes can differ so much.',
+        ],
+      },
+      {
+        kind: 'section',
+        h2: 'Fabric vs sheet: they are not the same product',
+        paras: [
+          'Some sellers use "PVC shade" for corrugated PVC or polycarbonate sheet fixed on purlins. Sheet is a rigid roof: it needs purlins every metre or so, it rattles in wind, it can crack under hail and it traps heat underneath. Tensile fabric is flexible and works in tension, so it spans between the frame edges with few or no purlins and gives the curved, clean look people usually want.',
+          'If the quote mentions purlin spacing, sheet thickness in millimetres or screws through the roof, you are being offered sheet, not tensile fabric. Ask which one it is before comparing rates.',
+        ],
+      },
+      {
+        kind: 'section',
+        h2: 'Fabric weight, grade and colour',
+        items: [
+          'Weight: tensile PVC fabric is specified in grams per square metre (g/m²). Car shades and porches normally use a mid-weight membrane; larger spans and windy sites need heavier grades. A quote with no weight written is a warning sign.',
+          'Top coat: PVC with an acrylic or PVDF lacquer stays cleaner and lasts longer than plain PVC. Full PVDF fabric is the choice for commercial frontage where the look must hold for years.',
+          'Colour: white, off-white and light beige reflect the most heat. Dark colours look smart but get hot to the touch and show fading sooner.',
+          'Imported or local: what matters is not the country printed in the advert but the written weight, coating type, UV rating and a fabric warranty in writing. Ask to see and feel a sample at the survey.',
+        ],
+      },
+      {
+        kind: 'section',
+        h2: 'The frame and tension make or break the shade',
+        paras: [
+          'Good fabric on a weak frame still fails. The fabric must be cut to a pattern and stretched with a fixed pretension; if it is simply laced loosely onto pipes it flaps in wind, rubs at the edges and holds water after rain. Edges should run in a steel cable or a welded edge pipe with a proper pocket, and corners need plates with rounded edges so the fabric is not cut.',
+          'Ask for the column size and wall thickness, the cantilever arm length, galvanizing or primer-plus-paint details, and the foundation size. For a single cantilever car shade, all columns stand at the back, so the footing has to resist overturning, not just carry weight.',
+        ],
+      },
+      {
+        kind: 'section',
+        h2: 'Slope and drainage',
+        paras: [
+          'A PVC tensile shade is waterproof, so every litre of rain must go somewhere. The fabric needs a clear fall towards one edge or a low point, and that point should sit over a drain, a gutter or open ground, not over the gate or a neighbour’s wall. Flat panels pond water, the fabric stretches under the weight, and the pond grows each storm.',
+          'In Islamabad and Rawalpindi, where hail and heavy rain are common, we keep a steeper slope and higher tension so water and hailstones slide off. In Lahore the bigger concern is short, heavy monsoon bursts, so the water exit point is planned at the drawing stage.',
+        ],
+      },
+      {
+        kind: 'section',
+        h2: 'Maintenance that keeps PVC fabric looking new',
+        paras: [
+          'Rinse the fabric with plain water and a soft brush two or three times a year, more often in the smog months. Do not use detergent powder, bleach or pressure washers close up. Check the corner plates and cables before the monsoon, remove leaves from the low point, and ask for re-tensioning if the fabric starts to flap.',
+        ],
+      },
+      {
+        kind: 'section',
+        h2: 'Checklist before you sign',
+        items: [
+          'Fabric type written: PVC tensile membrane, with weight (g/m²) and top coat.',
+          'Fabric warranty and structural warranty written separately.',
+          'Drawing showing column positions, arm length and where rain water goes.',
+          'Steel section sizes and finish (galvanized or primer plus paint).',
+          'Foundation size and anchor bolt details.',
+          'A fabric sample you have seen and handled.',
+        ],
+        after: [`Our engineers bring fabric samples to a free site survey anywhere in Lahore, Islamabad and Rawalpindi. Structural warranty up to 15 years. Call or WhatsApp ${phone}.`],
+      },
+      {
+        kind: 'links',
+        h2: 'Related',
+        links: [
+          ['/pvc-fabric-shades', 'PVC fabric shades'],
+          ['/car-parking-shades-lahore', 'Car parking shades in Lahore'],
+          ['/tensile-structures', 'Tensile structures in Pakistan'],
+          ['/blog/tensile-vs-fiberglass-vs-polycarbonate-shades', 'Tensile vs fiberglass vs polycarbonate'],
+          ['/blog/pvc-vs-pvdf-lifespan', 'PVC vs PVDF lifespan'],
+          ['/blog/pvc-fabric-colours-guide', 'PVC fabric colours guide'],
+          ['/blog/car-shade-foundation-guide', 'Car shade foundation guide'],
+          ['/blog/tensile-shade-maintenance-guide', 'Tensile shade maintenance guide'],
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: 'PVC tensile shade aur tarpal (tarpaulin) mein kya farq hai?',
+        answer:
+          'Tensile fabric mein mazboot polyester ka bunaa hua kapra hota hai jis ke dono taraf moti PVC coating aur UV protection hoti hai. Tarpal patli hoti hai, dhoop mein jaldi sakht ho kar phatne lagti hai. Quotation mein fabric ka weight (g/m²) zaroor likhwayein.',
+      },
+      {
+        question: 'Is a PVC tensile shade waterproof?',
+        answer:
+          'Yes. Coated PVC fabric is waterproof, which is why it needs a proper slope and a planned exit point for rain water. HDPE shade net, by contrast, lets rain through.',
+      },
+      {
+        question: 'Does PVC fabric need purlins like a sheet roof?',
+        answer:
+          'No. It is stretched in tension between the frame edges and cables, so it needs few or no purlins. If a quote lists purlin spacing and sheet thickness, it is a sheet roof, not tensile fabric.',
+      },
+    ],
+  },
+  // 48 ─────────────────────────────────────────────────────────────
+  {
+    key: 'blog-iron-shed',
+    path: '/blog/iron-shed-vs-steel-structure',
+    label: 'Iron Shed vs Engineered Steel Shed',
+    title: 'Iron Shed or Engineered Steel Shed? What Buyers Get | MTE',
+    description:
+      'What a pipe-and-angle "lohay ka shed" gives you compared with a designed steel portal frame: spans, columns, foundations, rust, wind and when each makes sense.',
+    eyebrow: 'Guide · Industrial sheds',
+    h1: 'Iron Shed or Engineered Steel Shed: What You Actually Get',
+    lead: 'An "iron shed" (lohay ka shed) is usually built from pipes, angles and sheet on site without a structural design, while an engineered steel shed is a portal frame sized by an engineer for its span, height, wind and roof load. For a small store or animal shelter a simple shed can be enough; for a factory, warehouse or any span over a few metres, the designed frame is safer and usually uses steel more efficiently. Here is how to tell the two apart.',
+    ogImage: '/images/project_industrial_warehouse.jpg',
+    breadcrumbParent: ['/blog', 'Blog'],
+    article: { published: '2026-12-05', updated: '2026-12-05', readMins: 7 },
+    blocks: [
+      {
+        kind: 'section',
+        h2: 'How a typical site-built iron shed is made',
+        paras: [
+          'A welder fixes pipe or square-tube columns into small concrete pits, runs angle or pipe trusses across, adds purlins and screws on corrugated sheet. Sizes come from experience or from the last job, not from calculations. Welds are done on site, often without proper surface cleaning, and the paint is a single coat over mill scale.',
+          'For a 3–4 metre wide store or a cattle shelter this can work for years. The trouble starts when the same approach is stretched to a 12–20 metre warehouse, a shed with a crane, or a roof that will carry insulated panels and solar.',
+        ],
+      },
+      {
+        kind: 'section',
+        h2: 'What an engineered steel shed adds',
+        items: [
+          'A design for the actual loads: span, eave height, roof sheet or sandwich panels, wind on open sides, solar panels and any crane.',
+          'Portal frames (columns and rafters joined by rigid bolted connections) that give a clear floor without internal columns, so forklifts and racking can move freely.',
+          'Purlins, girts and bracing sized and spaced to the design, so the roof does not sag or rack sideways in a storm.',
+          'Workshop fabrication: members cut, welded, drilled and painted under cover, then bolted on site.',
+          'Foundations and anchor bolts drawn with positions and sizes, cast before the steel arrives.',
+        ],
+      },
+      {
+        kind: 'section',
+        h2: 'Spans and column positions',
+        paras: [
+          'Spans are where site-built sheds go wrong first. A pipe truss that looks fine at 6 metres starts to deflect at 10, and builders add a middle row of columns to hold it up. Those columns then sit exactly where the trucks, machines or stock need to go.',
+          'An engineered portal frame is designed for the clear width you need, with frames typically spaced 6–8 metres apart along the length. Before design, mark out where machines, loading doors and future extension will go, so the column grid works around them rather than the other way round.',
+        ],
+      },
+      {
+        kind: 'section',
+        h2: 'Foundations, wind and uplift',
+        paras: [
+          'A light sheet roof is not pushed down hard; it is pulled up. Storm wind getting under an open-sided shed creates uplift, and a column standing in a shallow pit with no anchor bolts can lift and twist. Engineered sheds use pad footings with anchor bolts set to a template, and the roof sheets are fixed to purlins at the spacing the wind load needs.',
+          'Pre-monsoon storms in Punjab and spring gusts around Islamabad regularly strip roofs that were screwed down too sparsely or sit on undersized frames. Ask your builder how the shed resists uplift; the answer should mention anchor bolts, bracing and sheet fixing.',
+        ],
+      },
+      {
+        kind: 'section',
+        h2: 'Rust, paint and how long the steel lasts',
+        paras: [
+          'Rust is the slow killer of iron sheds. Pipes rust from the inside where water gets in, and site welds rust first because they are rarely cleaned and primed. A designed frame is shot- or wire-cleaned, primed and top-coated in the workshop, or hot-dip galvanized, and touched up only at bolted joints on site.',
+          'Inside the shed, keep columns off wet floors with a raised plinth, and seal open pipe ends. For dairy and coastal sites, galvanizing is worth considering.',
+        ],
+      },
+      {
+        kind: 'section',
+        h2: 'When a simple shed is enough',
+        paras: [
+          'A small open store, a generator cover, a short motorcycle or cattle shelter, or a temporary site shed can be built simply, as long as the span is short, the columns are anchored and the roof is fixed properly. Even then, a one-page sketch from an engineer showing column size, footing and sheet fixing costs little and prevents most failures. For anything people work inside, anything with machines, or any span you plan to extend later, go for a designed frame.',
+        ],
+      },
+      {
+        kind: 'section',
+        h2: 'Checklist when comparing quotes',
+        items: [
+          'Clear span and eave height written in the quote.',
+          'Steel sizes for columns, rafters and purlins, not just total tonnage.',
+          'Foundation sizes and anchor bolt details on a drawing.',
+          'Surface preparation and paint system, or galvanizing.',
+          'Roof sheet or panel type and fixing spacing.',
+          'Structural warranty in writing.',
+        ],
+        after: [`We design and fabricate industrial sheds at our workshops in Lahore and Islamabad, with a structural warranty up to 15 years. For a free site survey call or WhatsApp ${phone}.`],
+      },
+      {
+        kind: 'links',
+        h2: 'Related',
+        links: [
+          ['/industrial-sheds', 'Industrial sheds in Pakistan'],
+          ['/industrial-sheds-lahore', 'Industrial sheds in Lahore'],
+          ['/blog/warehouse-shed-construction-guide', 'Warehouse shed construction guide'],
+          ['/blog/peb-vs-conventional-steel-vs-rcc-sheds', 'PEB vs conventional steel vs RCC'],
+          ['/blog/factory-shed-design-lahore', 'Factory shed design in Lahore'],
+          ['/blog/galvanized-vs-painted-steel-frame', 'Galvanized vs painted steel frame'],
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: 'Lohay ka shed aur engineered steel shed mein asal farq kya hai?',
+        answer:
+          'Lohay ka shed aam tor par site par pipe aur angle se bina design ke banta hai. Engineered shed ka frame engineer span, height, hawa aur chhat ke wazan ke hisaab se design karta hai, is liye bara span bina darmiyani columns ke mumkin hota hai aur toofan mein zyada mehfooz rehta hai.',
+      },
+      {
+        question: 'Can an existing iron shed be strengthened?',
+        answer:
+          'Often, yes. An engineer surveys the columns, trusses and footings, then proposes extra bracing, new anchor bolts or replacement members. Sometimes replacing the roof frame is more sensible than patching it.',
+      },
+      {
+        question: 'What span needs an engineered frame?',
+        answer:
+          'There is no single cut-off, but once the clear width goes beyond a small store, or the shed will carry insulated panels, solar or a crane, have it designed. The cost of design is small next to the cost of a failed roof.',
+      },
+    ],
+  },
+  // 49 ─────────────────────────────────────────────────────────────
+  {
+    key: 'blog-motorcycle-shed',
+    path: '/blog/motorcycle-parking-shed-guide',
+    label: 'Motorcycle Parking Shed Guide',
+    title: 'Motorcycle Parking Shed for Factories and Offices: Guide | MTE',
+    description:
+      'Planning a bike parking shed for staff at a factory, office, school or hospital: bay sizes, row layout, column positions, drainage, lighting and fabric choice.',
+    eyebrow: 'Guide · Parking shades',
+    h1: 'Motorcycle Parking Sheds for Factories, Offices and Schools',
+    lead: 'A good motorcycle parking shed is a long, low run of shade over one or two rows of bikes, with columns placed on the row line so they never block a handlebar or the aisle. In Pakistan, where most factory and office staff ride to work, it is often the most used shade on site. This guide covers bay sizes, layouts, foundations, drainage, lighting and the fabric or roof to choose.',
+    ogImage: '/images/project_factory_canopy.jpg',
+    breadcrumbParent: ['/blog', 'Blog'],
+    article: { published: '2026-12-05', updated: '2026-12-05', readMins: 6 },
+    blocks: [
+      {
+        kind: 'section',
+        h2: 'Bay sizes and how many bikes fit',
+        paras: [
+          'A typical 70cc to 125cc motorcycle needs a bay roughly 0.8–1.0 m wide and 2.0–2.2 m deep, with the bike parked nose-in. Add an aisle of about 1.5–2 m behind the row so riders can push out without hitting the next bike. Two rows facing an aisle, or two rows back to back, use space best.',
+          'Count staff per shift, not total staff, and add a margin for visitors and growth. Mark the bays on the ground with paint so the shed is sized for real use, not guesswork.',
+        ],
+      },
+      {
+        kind: 'section',
+        h2: 'Layouts that work',
+        items: [
+          'Single cantilever along a boundary wall: columns at the back, open front, ideal for one row beside a factory wall or school boundary.',
+          'Double cantilever (T-type): one central column line with arms each side, covering two rows of bikes parked back to back. Very efficient for long staff rows.',
+          '4-post or portal shed: columns at both ends of the bay, good for wide areas and when the shed also covers cycles or a guard post.',
+          'Wall-mounted run: brackets on a strong existing wall where there is no space for columns at all; the wall must be checked by an engineer first.',
+        ],
+      },
+      {
+        kind: 'section',
+        h2: 'Height and column positions',
+        paras: [
+          'Bike sheds can be lower than car shades, but keep at least about 2.4 m clear at the low edge so a rider sitting on the bike, or a helmet on a mirror, never touches the frame. Columns should sit on the line between bays, set back from the aisle, and be protected at the base with a small concrete plinth so wheels and stands do not knock the paint off.',
+          'Long runs are built in repeating bays, usually 5–6 m between columns, so the shed can be extended later in the same pattern.',
+        ],
+      },
+      {
+        kind: 'section',
+        h2: 'Foundations and floor',
+        paras: [
+          'Cantilever bike sheds need footings that resist overturning, because all the roof weight and wind act on one side of the column. On factory sites, find buried drains, cables and gas lines before digging. A level, paved or concrete floor with a slight fall away from the shed stops bikes standing in water and makes the stands steady.',
+        ],
+      },
+      {
+        kind: 'section',
+        h2: 'Roof choice and drainage',
+        paras: [
+          'Waterproof PVC tensile fabric keeps seats dry and reflects heat, so bikes are not too hot to sit on after a summer shift. HDPE shade net is lighter and breathable but lets rain through. For very long industrial runs, some owners prefer a sheet roof matching the factory; tensile fabric gives a lighter, cleaner look at entrances and offices.',
+          'A long roof collects a lot of water. Slope it towards the back or the central line, and put a gutter and downpipes at intervals so water does not pour into the aisle where riders walk.',
+        ],
+      },
+      {
+        kind: 'section',
+        h2: 'Lighting, security and maintenance',
+        paras: [
+          'Night shifts need light: LED fittings fixed under the frame, with cables run inside conduit along the beams. Leave space for a CCTV camera at each end. Keep the low points free of leaves, rinse the fabric during the smog season, and check bolts and paint at the column bases every year, since this is where knocks happen.',
+        ],
+      },
+      {
+        kind: 'section',
+        h2: 'Quick planning checklist',
+        items: [
+          'Number of bikes per shift, plus margin.',
+          'Bays marked on site, with aisle width.',
+          'Column line chosen so no post blocks a bay or the aisle.',
+          'Clear height at the low edge.',
+          'Rain water exit, gutters and floor fall.',
+          'Lighting and CCTV points.',
+        ],
+        after: [`We build parking sheds for factories, offices, schools and hospitals in Lahore, Islamabad and Rawalpindi. Free site survey; call or WhatsApp ${phone}.`],
+      },
+      {
+        kind: 'links',
+        h2: 'Related',
+        links: [
+          ['/car-parking-shades', 'Car parking shades'],
+          ['/blog/car-parking-shades-for-commercial-buildings', 'Parking shades for commercial buildings'],
+          ['/industrial-sheds', 'Industrial sheds'],
+          ['/blog/car-parking-shade-designs-pakistan', 'Parking shade designs explained'],
+          ['/blog/car-shade-foundation-guide', 'Shade foundation guide'],
+          ['/blog/pvc-tensile-shade-explained', 'What a PVC tensile shade should include'],
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: 'Ek motorcycle ke liye kitni jagah chahiye?',
+        answer:
+          'Aam tor par har bike ke liye taqreeban 0.8 se 1 meter chaurai aur 2 se 2.2 meter lambai, aur peeche nikalne ke liye 1.5 se 2 meter ka raasta. Site survey par asal jagah naap kar layout banaya jata hai.',
+      },
+      {
+        question: 'Can one shed cover both bikes and cars?',
+        answer:
+          'Yes. A longer frame can cover a bike row on one side and car bays on the other, as long as the clear height and column positions suit the cars.',
+      },
+      {
+        question: 'Which roof is better for a staff bike shed, fabric or sheet?',
+        answer:
+          'Waterproof PVC fabric keeps seats dry and cooler and looks neater near entrances. Sheet can match an existing factory roof on very long runs. We show both options at the survey.',
+      },
+    ],
+  },
 ];

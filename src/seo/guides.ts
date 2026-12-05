@@ -206,8 +206,37 @@ export const GUIDES: Record<string, PageGuideDef> = {
           { label: 'Double car shade size for SUVs', href: '/blog/double-car-shade-size-guide' },
         ],
       },
+      {
+        h2: 'Before the survey: what to measure at an Islamabad house',
+        paras: [
+          'A few measurements before our visit make the first drawing much closer to final. Measure the driveway width wall to wall, the depth from the gate to the porch or house wall, and the gate opening and swing. Note where the main drain, gas meter, water tank and any underground lines run, because cantilever columns sit at the back and their footings go deep.',
+          'In Islamabad, also look at where rain water will go. A waterproof PVC shade over a two-car driveway collects a lot of water in a monsoon downpour, so the low edge should fall towards a drain or lawn, not the gate or the neighbour’s wall. On sloping plots in E-11, Bani Gala and parts of DHA, the column heights are set so the fabric keeps a proper fall despite the slope.',
+        ],
+        bullets: [
+          'Driveway width, depth and gate opening.',
+          'Cars to cover now and later, including SUVs and double cabins.',
+          'Position of drains, meters and underground lines.',
+          'Where rain water can safely run off.',
+          'Society or CDA rules that apply to your plot.',
+        ],
+        links: [
+          { label: 'Hail proof car shades in Islamabad', href: '/blog/hail-proof-car-shade-islamabad' },
+          { label: 'What a PVC tensile shade should include', href: '/blog/pvc-tensile-shade-explained' },
+          { label: 'Car shade approval: DHA, LDA, CDA', href: '/blog/car-shade-approval-dha-lda-cda' },
+        ],
+      },
     ],
     faqs: [
+      {
+        question: 'Do I need CDA or society approval for a car parking shade in Islamabad?',
+        answer:
+          'It depends on the sector or society and on whether the shade is inside the plot line. In CDA sectors, DHA Islamabad and Bahria Town, permanent structures in front of the house can need permission and must respect setback and height rules. We check this with you at the survey and prepare drawings when an application is needed.',
+      },
+      {
+        question: 'Islamabad mein site survey kaise hota hai?',
+        answer:
+          `Survey free hai aur hamari G-12/4 workshop se hota hai. Engineer driveway naapta hai, columns ki jagah aur pani ke nikas ka point dekhta hai aur fabric samples dikhata hai. Waqt tay karne ke liye ${PHONE} par call ya WhatsApp karein.`,
+      },
       {
         question: 'Islamabad mein aap ki workshop kahan hai?',
         answer: `Hamari Islamabad workshop ${ISB_WS} par hai. Islamabad aur Rawalpindi ka survey, fabrication aur installation yahin se hota hai.`,
@@ -400,8 +429,31 @@ export const GUIDES: Record<string, PageGuideDef> = {
           { label: 'Tensile structures in Pakistan', href: '/tensile-structures' },
         ],
       },
+      {
+        h2: 'Planning a tensile shade in Lahore: height, slope and fixing points',
+        paras: [
+          'Three decisions shape every tensile shade in Lahore. First, height: in a 45°C June, hot air collects under a low roof, so for courtyards, school grounds and rooftop seating we keep the fabric well above head height and leave the sides open where possible so the air can move. Car parking shades can sit lower, as long as the low edge clears an SUV or a van.',
+          'Second, slope and water: coated PVC and PVDF are waterproof, so the shape must send monsoon rain to planned points with a drain, gutter or open ground below. Hyper (twisted) and cone shapes shed water naturally; flat panels do not. Third, fixing points: on rooftops and old buildings we check whether the slab and parapets can carry the column loads and the wind uplift before fixing anything, and use separate base plates or a steel grid where they cannot.',
+        ],
+        bullets: [
+          'Clear height chosen for the use: people, cars or vans.',
+          'Water exit points shown on the drawing.',
+          'Roof slab, parapet or wall checked before fixing.',
+          'Fabric grade and colour agreed from samples at the survey.',
+        ],
+        links: [
+          { label: 'Heat proof shade in Lahore', href: '/blog/heat-proof-shade-lahore' },
+          { label: 'What a PVC tensile shade should include', href: '/blog/pvc-tensile-shade-explained' },
+          { label: 'Dome, hyper and pyramid shapes explained', href: '/blog/tensile-shapes-explained' },
+        ],
+      },
     ],
     faqs: [
+      {
+        question: 'Do you make tensile shades in Lahore?',
+        answer:
+          `Yes. We design and build tensile shades in Lahore for homes, car parks, schools, mosques, restaurants and offices. The steel is fabricated at our workshop at ${LHR_WS}, and the site survey is free.`,
+      },
       {
         question: 'Tensile shed aur tensile structure mein kya farq hai?',
         answer:
@@ -516,6 +568,8 @@ export const GUIDES: Record<string, PageGuideDef> = {
           { label: 'PVC vs PVDF vs HDPE fabric', href: '/blog/pvc-vs-pvdf-vs-hdpe-tensile-fabric' },
           { label: 'PVC vs PVDF fabric lifespan', href: '/blog/pvc-vs-pvdf-lifespan' },
           { label: 'Pre-monsoon car shade checklist', href: '/blog/monsoon-shade-checklist' },
+          { label: 'PVC tensile shade: what to check', href: '/blog/pvc-tensile-shade-explained' },
+          { label: 'Motorcycle parking sheds for staff', href: '/blog/motorcycle-parking-shed-guide' },
         ],
       },
     ],
@@ -683,6 +737,7 @@ export const GUIDES: Record<string, PageGuideDef> = {
           { label: 'Cold storage shed guide', href: '/blog/cold-storage-shed-guide' },
           { label: 'Sandwich panel vs PPGI roof', href: '/blog/sandwich-panel-vs-ppgi-roof' },
           { label: 'انڈسٹریل شیڈ رہنمائی (اردو)', href: '/blog/industrial-shed-urdu' },
+          { label: 'Iron shed or engineered steel shed?', href: '/blog/iron-shed-vs-steel-structure' },
         ],
       },
       {

@@ -20,14 +20,14 @@ NAP (copy exactly):
 | 3 | Bing Places | PENDING publish | check status, publish when allowed | Claude |
 | 4 | Brownbook.net | PENDING | open verification email, click link | Waseem |
 | 5 | Apple Business Connect | NOT STARTED | needs Apple ID sign-in | Waseem |
-| 6 | Cybo.com | TODO | add free listing | Claude (browser) |
-| 7 | Foursquare (for Apple Maps / AI data) | TODO | add place | Claude (browser) |
+| 6 | Cybo.com | NEEDS WASEEM: https://www.cybo.com/add-business/ (human-check/CAPTCHA khud pass karein, phir Claude listing bharega) (2026-12-05) | add free listing | Claude (browser) |
+| 7 | Foursquare (for Apple Maps / AI data) | NEEDS WASEEM: https://foursquare.com/add-place (email/phone login code se sign in karein) (2026-12-05) | add place | Claude (browser) |
 | 8 | Hotfrog | RETRY (site did not load) | retry | Claude (browser) |
 | 9 | Bizpages | RETRY (site did not load) | retry | Claude (browser) |
 | 10 | Facebook Page | CHECK | complete About: NAP + website + 24h | Waseem/Claude |
 | 11 | LinkedIn Company Page | TODO | create page with NAP + website | Waseem login |
 | 12 | YouTube channel | TODO | upload short project clips with keyword titles | Waseem |
-| 13 | Pinterest business | TODO | pin project photos linking to service pages | Claude (browser) |
+| 13 | Pinterest business | NEEDS WASEEM: https://www.pinterest.com/login/ (built-in browser mein sign in karein, phir daily pins Claude karega) (2026-12-05) | pin project photos linking to service pages | Claude (browser) |
 | 14 | OLX ads (Lahore + Islamabad) | TODO | ads use real photos + website in text where allowed | Waseem |
 | 15 | businesslist.pk | SKIP (paid) | - | - |
 | 16 | LocalePak (localepak.com) | TODO | free Pakistan directory, Lahore listing | Claude (browser) |

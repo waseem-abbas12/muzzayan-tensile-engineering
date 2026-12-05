@@ -56,6 +56,13 @@ export const CityPage: React.FC<CityPageProps> = ({ cityKey, setActivePage, open
             <MessageCircle className="w-4 h-4" /> WhatsApp {city.phone}
           </a>
         </div>
+        <p className="text-sm text-slate-600 dark:text-slate-300 mt-4">
+          Not sure what size you need?{' '}
+          <a href="/car-parking-shed-size-calculator" className="underline font-semibold text-slate-900 dark:text-white">
+            Estimate your car parking shed size
+          </a>{' '}
+          by number of cars and layout.
+        </p>
       </header>
 
       {/* Direct answer block (answer-engine friendly) */}

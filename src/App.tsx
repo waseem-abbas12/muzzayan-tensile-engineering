@@ -23,6 +23,7 @@ import { company } from './data/siteData';
 import { CityPage } from './pages/CityPage';
 import { ServiceCityPage } from './pages/ServiceCityPage';
 import { TopicPage } from './pages/TopicPage';
+import { CalculatorPage } from './pages/CalculatorPage';
 import { routes, findRoute, pathForPage, legacyHashMap, normalizePath, type RouteDef, type PageId } from './seo/routes';
 import { applyHead } from './seo/applyHead';
 
@@ -110,6 +111,8 @@ function AppContent({ initialPath }: { initialPath: string }) {
         return <AboutPage openSurveyModal={() => setSurveyModalOpen(true)} />;
       case 'faq':
         return <FaqPage openSurveyModal={() => setSurveyModalOpen(true)} />;
+      case 'calculator':
+        return <CalculatorPage openSurveyModal={() => setSurveyModalOpen(true)} />;
       case 'contact':
         return <ContactPage openSurveyModal={() => setSurveyModalOpen(true)} />;
       case 'home':

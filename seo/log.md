@@ -33,3 +33,4 @@
 2026-12-04: added https://www.muzzayantensileengineering.com/blog/tensile-shed-kya-hai-urdu
 2026-12-04: added https://www.muzzayantensileengineering.com/blog/industrial-shed-urdu
 2026-12-04: added 3 Roman Urdu FAQs https://www.muzzayantensileengineering.com/industrial-sheds
+2026-12-04: added https://www.muzzayantensileengineering.com/car-parking-shed-size-calculator (free planning tool; linked from footer and city pages)

@@ -131,6 +131,7 @@ export const Footer: React.FC<FooterProps> = ({ setActivePage, openSurveyModal }
                 ['/car-parking-shades-dha-lahore', 'Car Parking Shades DHA Lahore'],
                 ['/car-parking-shade-price', 'Car Parking Shade Cost Guide'],
                 ['/cantilever-car-parking-shades', 'Cantilever Car Parking Shades'],
+                ['/car-parking-shed-size-calculator', 'Parking Shed Size Calculator'],
                 ['/car-parking-shades-bahria-town', 'Car Parking Shades Bahria Town'],
                 ['/car-porch-shades', 'Car Porch Shades'],
                 ['/swimming-pool-shades', 'Swimming Pool Shades'],

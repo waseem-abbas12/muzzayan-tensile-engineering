@@ -85,6 +85,16 @@ const staticRoutes: RouteDef[] = [
     changefreq: 'monthly',
   },
   {
+    path: '/car-parking-shed-size-calculator',
+    page: 'calculator',
+    label: 'Parking Shed Size Calculator',
+    title: 'Car Parking Shed Size Calculator (Pakistan) | MTE',
+    description:
+      'Free calculator: enter the number of cars and layout to estimate car parking shed size, covered area, column count and clear height before a site survey.',
+    priority: 0.8,
+    changefreq: 'monthly',
+  },
+  {
     path: '/engineering',
     page: 'engineering',
     label: 'Engineering',
@@ -260,7 +270,7 @@ export const routes: RouteDef[] = [...staticRoutes, ...cityRoutes, ...serviceCit
 export const legacyHashMap: Record<string, string> = {
   solutions: '/solutions',
   projects: '/projects',
-  calculator: '/contact',
+  calculator: '/car-parking-shed-size-calculator',
   engineering: '/engineering',
   process: '/process',
   locations: '/locations',

@@ -21,7 +21,7 @@ NAP (copy exactly):
 | 4 | Brownbook.net | PENDING | open verification email, click link | Waseem |
 | 5 | Apple Business Connect | NOT STARTED | needs Apple ID sign-in | Waseem |
 | 6 | Cybo.com | NEEDS WASEEM: https://www.cybo.com/add-business/ (human-check/CAPTCHA khud pass karein, phir Claude listing bharega) (2026-12-05) | add free listing | Claude (browser) |
-| 7 | Foursquare (for Apple Maps / AI data) | NEEDS WASEEM: https://foursquare.com/add-place (email/phone login code se sign in karein) (2026-12-05) | add place | Claude (browser) |
+| 7 | Foursquare (for Apple Maps / AI data) | NEEDS WASEEM | new accounts only via Swarm phone app: install Swarm, sign up with muzzayantensileengineering@gmail.com, then Claude adds place | Claude (browser) |
 | 8 | Hotfrog | RETRY (site did not load) | retry | Claude (browser) |
 | 9 | Bizpages | RETRY (site did not load) | retry | Claude (browser) |
 | 10 | Facebook Page | CHECK | complete About: NAP + website + 24h | Waseem/Claude |
@@ -30,14 +30,14 @@ NAP (copy exactly):
 | 13 | Pinterest business | NEEDS WASEEM: https://www.pinterest.com/login/ (built-in browser mein sign in karein, phir daily pins Claude karega) (2026-12-05) | pin project photos linking to service pages | Claude (browser) |
 | 14 | OLX ads (Lahore + Islamabad) | TODO | ads use real photos + website in text where allowed | Waseem |
 | 15 | businesslist.pk | SKIP (paid) | - | - |
-| 16 | LocalePak (localepak.com) | TODO | free Pakistan directory, Lahore listing | Claude (browser) |
+| 16 | LocalePak (localepak.com) | WAIT (account created 2026-12-05) | free listing quota full until 15 Feb 2027; MTE form ready, only paid fast-track now (skip paid); retry 15 Feb 2027 | Claude (browser) |
 | 17 | EzKarobar | TODO | free Pakistan listing | Claude (browser) |
 | 18 | Expat.com pro listing | TODO | free simple listing (name, phone, address) | Claude (browser) |
 | 19 | Clutch | TODO | free company profile | Claude (browser) |
 | 20 | Hotfrog Pakistan / Yellow pages | TODO | retry free listing | Claude (browser) |
 | 21 | Muzzayan own Blogger blog | TODO | create MTE brand blog on waseem's Blogger (needs only a click), then 1 original article/week | Claude (browser) |
 | 22 | Medium article | READY | post offpage/medium-car-parking-shades-lahore.md (needs Medium sign-in once) | Waseem login, then Claude |
-| 23 | Jamal's Yellow Pages (jamals.com) | TODO | free basic listing, category tensile/shade structures | Claude (browser) |
+| 23 | Jamal's Yellow Pages (jamals.com) | SKIP (site suspended 2026-12-05) | - | Claude (browser) |
 | 24 | b2bpakistan.com | TODO | free company listing | Claude (browser) |
 | 25 | findpk.com | TODO | free listing | Claude (browser) |
 | 26 | Houzz free pro profile | TODO | free basic profile with project photos (no paid trial) | Claude (browser) |

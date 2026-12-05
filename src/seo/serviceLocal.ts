@@ -20,7 +20,7 @@ export const SERVICE_LOCAL: Record<string, Record<string, ServiceLocal>> = {
     lahore: {
       description:
         'Tensile membrane roofs for Lahore schools, mosques, plazas and rooftops, built at our Ferozepur Road workshop. Heat proof, waterproof fabric.',
-      lead: `Most tensile work in Lahore is shade for places where people actually stand: school assembly areas, mosque courtyards, restaurant rooftops, hospital walkways and plaza drop-offs. We cut, weld and paint every frame at our own workshop (${LAHORE_WS}), so the steel never travels far and the same team that builds it installs it.`,
+      lead: `We design and build tensile shades and tensile structures in Lahore: PVC or PVDF fabric roofs stretched over steel frames for schools, mosques, restaurants, car parks and walkways, heat proof, waterproof and backed by a structural warranty of up to 15 years. Most tensile work in Lahore is shade for places where people actually stand: school assembly areas, mosque courtyards, restaurant rooftops, hospital walkways and plaza drop-offs. We cut, weld and paint every frame at our own workshop (${LAHORE_WS}), so the steel never travels far and the same team that builds it installs it.`,
       needsTitle: 'What a Lahore site needs from a tensile roof',
       needs: [
         'Heat first. June afternoons regularly cross 45°C, so we use light, high-reflectance PVC or PVDF fabric and keep enough height under the roof for hot air to escape.',

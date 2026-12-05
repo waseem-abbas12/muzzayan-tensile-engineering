@@ -1,5 +1,10 @@
 # Run log (newest first)
 
+2026-12-05: added https://www.muzzayantensileengineering.com/blog/pvc-tensile-shade-explained (+ links from /blog index, /pvc-fabric-shades, /car-parking-shades)
+2026-12-05: added https://www.muzzayantensileengineering.com/blog/iron-shed-vs-steel-structure (+ links from /blog index, /industrial-sheds)
+2026-12-05: added https://www.muzzayantensileengineering.com/blog/motorcycle-parking-shed-guide (+ links from /blog index, /car-parking-shades)
+2026-12-05: refreshed: https://www.muzzayantensileengineering.com/car-parking-shades-islamabad (answer-first lead, survey/measuring section, 2 FAQs, links to hail-proof + PVC guide)
+2026-12-05: refreshed: https://www.muzzayantensileengineering.com/tensile-structures-lahore (tensile shade lead, planning section, FAQ, links to heat-proof, PVC guide, shapes)
 2026-12-02: added https://www.muzzayantensileengineering.com/blog/school-shades-islamabad-rawalpindi (+ links from /tensile-structures-islamabad, /blog/school-shade-structures-guide)
 2026-12-02: added https://www.muzzayantensileengineering.com/blog/mosque-shed-lahore (+ links from /tensile-structures-lahore, /blog/mosque-shade-guide)
 2026-12-02: added https://www.muzzayantensileengineering.com/blog/factory-shed-design-lahore (+ links from /industrial-sheds-lahore, /industrial-sheds)

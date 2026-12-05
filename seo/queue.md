@@ -1,8 +1,8 @@
 # Content queue (top = next). Mark done as [x] with date + URL.
-- [ ] (research 2026-12-05) /car-parking-shades-islamabad: add an 'Islamabad guides' block linking /blog/hail-proof-car-shade-islamabad, /blog/commercial-parking-shades-islamabad and /blog/car-shade-approval-dha-lda-cda, plus real Islamabad project photos from public/ with true captions and 2 Islamabad-specific FAQs (CDA/society approval, survey time from G-12/4). Target 'car parking shades islamabad' (not in top 10 today).
-- [ ] (research 2026-12-05) /tensile-structures-lahore (seo/serviceLocal.ts): use 'tensile shade' wording naturally in the lead and add one FAQ 'Do you make tensile shades in Lahore?'. Do NOT create a separate /tensile-shade-lahore page (near-duplicate). Target 'tensile shade lahore'.
+- [x] 2026-12-05 refreshed https://www.muzzayantensileengineering.com/car-parking-shades-islamabad (survey section linking hail-proof, CDA approval and PVC guide + 2 FAQs; photos not added: Islamabad photo captions still need confirming) (research 2026-12-05) /car-parking-shades-islamabad: add an 'Islamabad guides' block linking /blog/hail-proof-car-shade-islamabad, /blog/commercial-parking-shades-islamabad and /blog/car-shade-approval-dha-lda-cda, plus real Islamabad project photos from public/ with true captions and 2 Islamabad-specific FAQs (CDA/society approval, survey time from G-12/4). Target 'car parking shades islamabad' (not in top 10 today).
+- [x] 2026-12-05 refreshed https://www.muzzayantensileengineering.com/tensile-structures-lahore (tensile shade lead, planning section, FAQ) (research 2026-12-05) /tensile-structures-lahore (seo/serviceLocal.ts): use 'tensile shade' wording naturally in the lead and add one FAQ 'Do you make tensile shades in Lahore?'. Do NOT create a separate /tensile-shade-lahore page (near-duplicate). Target 'tensile shade lahore'.
 - [ ] (research 2026-12-05) /industrial-sheds-lahore (seo/serviceLocal.ts): add a Lahore industrial projects strip (real photos only, true captions) and 2 more FAQs (drawing approval in Sundar / Quaid-e-Azam estates, crane runway beams); add links to it from /blog/factory-shed-design-lahore and /blog/extend-existing-factory-shed. Target 'industrial shed lahore'.
-- [ ] (research 2026-12-04) NEW page /blog/car-parking-shed-designs-for-home: real-photo guide to car parking shed designs for Pakistani homes (cantilever, wall-mounted, pyramid, double-side; sizes per car count, column positions, drainage). Targets 'low cost simple car parking shed design for home' (110/mo), 'parking shed design' (90/mo), 'car parking shed design in pakistan' (30/mo). Use only real project photos from public/; no prices.
+- [skipped: templated] near-duplicate of /blog/car-parking-shade-designs-pakistan + /blog/car-porch-shade-designs; better to refresh that article with 'car parking shed design' wording. (research 2026-12-04) NEW page /blog/car-parking-shed-designs-for-home: real-photo guide to car parking shed designs for Pakistani homes (cantilever, wall-mounted, pyramid, double-side; sizes per car count, column positions, drainage). Targets 'low cost simple car parking shed design for home' (110/mo), 'parking shed design' (90/mo), 'car parking shed design in pakistan' (30/mo). Use only real project photos from public/; no prices.
 - [ ] (research 2026-12-04) REFRESH car parking shades hub: use buyer wording 'car parking shed' (170/mo) alongside 'shade' in lead, one H2 and FAQ; answer 'car parking shade' (480/mo) in first 2 sentences.
 # Format: [ ] type | target keyword(s) | path | notes
 [x] 2026-11-30 article | wall mounted car shade lahore, wall mounted shed | /blog/wall-mounted-car-shade-guide | narrow driveways, wall check, 5-10 marla
@@ -47,15 +47,27 @@
 [ ] faq    | add 3 Roman Urdu FAQs | /tensile-marquee-structures | guides.ts
 [ ] faq    | add 3 Roman Urdu FAQs | /padel-court-shades | guides.ts
 [ ] refresh| update dates + add 1 section | oldest blog article | keep content fresh
-[ ] article | car parking shade gulberg lahore | /blog/car-shade-gulberg-lahore | commercial + houses, MM Alam frontage
-[ ] article | car shade johar town lahore, wapda town | /blog/car-shade-johar-town-lahore | 5-10 marla driveways, wall mount
-[ ] article | car parking shade dha islamabad, gulberg greens | /blog/car-shade-dha-islamabad | farmhouses, society rules
-[ ] article | car shade bahria town rawalpindi phase 7 8 | /blog/car-shade-bahria-rawalpindi | society approval, hail
-[ ] article | car shade f-11 e-11 islamabad | /blog/car-shade-f-sectors-islamabad | CDA sectors, setbacks, porch
-[ ] article | pvc tensile shade (OLX term) | /blog/pvc-tensile-shade-explained | what sellers mean, fabric vs sheet
-[ ] article | imported pvc fabric shade vs local fabric | /blog/imported-vs-local-pvc-fabric | coating, UV, warranty in writing; no brand names
-[ ] article | iron shed, lohay ka shed (OLX term) | /blog/iron-shed-vs-steel-structure | pipe shed vs engineered frame
+[skipped: templated] article | car parking shade gulberg lahore | /blog/car-shade-gulberg-lahore | commercial + houses, MM Alam frontage
+[skipped: templated] article | car shade johar town lahore, wapda town | /blog/car-shade-johar-town-lahore | 5-10 marla driveways, wall mount
+[skipped: templated] article | car parking shade dha islamabad, gulberg greens | /blog/car-shade-dha-islamabad | farmhouses, society rules
+[skipped: templated] article | car shade bahria town rawalpindi phase 7 8 | /blog/car-shade-bahria-rawalpindi | society approval, hail
+[skipped: templated] article | car shade f-11 e-11 islamabad | /blog/car-shade-f-sectors-islamabad | CDA sectors, setbacks, porch
+[x] 2026-12-05 article | pvc tensile shade (OLX term) | /blog/pvc-tensile-shade-explained | what sellers mean, fabric vs sheet
+[x] 2026-12-05 (covered by /blog/pvc-tensile-shade-explained) article | imported pvc fabric shade vs local fabric | /blog/imported-vs-local-pvc-fabric | coating, UV, warranty in writing; no brand names
+[x] 2026-12-05 article | iron shed, lohay ka shed (OLX term) | /blog/iron-shed-vs-steel-structure | pipe shed vs engineered frame
 [ ] article | industrial shed sundar industrial estate lahore | /blog/industrial-shed-sundar-estate | estate approval, spans
 [ ] article | godown shed rawalpindi islamabad | /blog/godown-shed-rawalpindi | I-9/I-10, Rawat, small warehouses
 [ ] article | sail shade garden lawn lahore | /blog/sail-shade-garden-lahore | hypar sails, lawns, rooftops
-[ ] article | motorcycle parking shed factory office | /blog/motorcycle-parking-shed-guide | staff bikes, long rows, lighting
+[x] 2026-12-05 article | motorcycle parking shed factory office | /blog/motorcycle-parking-shed-guide | staff bikes, long rows, lighting
+[ ] article | car shade sloping driveway islamabad | /blog/car-shade-sloping-driveway | (research 2026-12-05) E-11, Bani Gala, DHA slopes: column heights, fabric fall, footing steps
+[ ] article | tensile shade water ponding fix | /blog/tensile-shade-water-ponding-fix | (research 2026-12-05) why fabric holds water, re-tensioning, adding slope, when to re-pattern
+[ ] article | car shade flapping noise in wind | /blog/car-shade-flapping-fix | (research 2026-12-05) loose tension, edge cables, worn corners; Margalla gusts, pre-monsoon storms
+[ ] article | car shade installation process day by day | /blog/car-shade-installation-process | (research 2026-12-05) survey, drawing, footing cure, fabrication, fixing; what the owner must arrange (no invented timelines)
+[ ] article | removable car shade for rented house | /blog/removable-car-shade-rented-house | (research 2026-12-05) bolted base plates, wall brackets, what can be shifted, landlord permission
+[ ] article | car parking shade with EV charger | /blog/ev-charging-parking-shade | (research 2026-12-05) cable routing, charger on column, layout; confirm EV canopy project details with owner first
+[ ] article | shopfront tensile canopy lahore | /blog/shopfront-tensile-canopy | (research 2026-12-05) shop and plaza frontage, signage clearance, drainage onto pavement, market rules
+[ ] article | main gate canopy design house | /blog/main-gate-canopy-design | (research 2026-12-05) gate entrance shade, guard post, height for cars, matching elevation
+[ ] article | factory shed cooling ventilation | /blog/factory-shed-cooling-ventilation | (research 2026-12-05) ridge vents, turbo ventilators, insulated panels, roof colour in Punjab summer
+[ ] article | factory shed roof leak repair | /blog/factory-shed-roof-leak-repair | (research 2026-12-05) sheet laps, screws/washers, gutters, skylight joints; when to replace sheet
+[ ] article | shed with overhead crane design | /blog/overhead-crane-shed-design | (research 2026-12-05) crane capacity, runway beams, bracket columns, hook height: what to tell the engineer
+[ ] article | rooftop car parking shade plaza | /blog/rooftop-parking-shade-plaza | (research 2026-12-05) top-floor parking: slab check, base plates, wind uplift, drainage to roof outlets

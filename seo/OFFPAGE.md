@@ -37,6 +37,12 @@ NAP (copy exactly):
 | 20 | Hotfrog Pakistan / Yellow pages | TODO | retry free listing | Claude (browser) |
 | 21 | Muzzayan own Blogger blog | TODO | create MTE brand blog on waseem's Blogger (needs only a click), then 1 original article/week | Claude (browser) |
 | 22 | Medium article | READY | post offpage/medium-car-parking-shades-lahore.md (needs Medium sign-in once) | Waseem login, then Claude |
+| 23 | Jamal's Yellow Pages (jamals.com) | TODO | free basic listing, category tensile/shade structures | Claude (browser) |
+| 24 | b2bpakistan.com | TODO | free company listing | Claude (browser) |
+| 25 | findpk.com | TODO | free listing | Claude (browser) |
+| 26 | Houzz free pro profile | TODO | free basic profile with project photos (no paid trial) | Claude (browser) |
+| 27 | Source of Sources / Qwoted (expert quotes) | TODO | Engr. Shaukat Rauf expert profile; answer relevant journalist requests on shade/heat/construction | Waseem login, then Claude |
+| 28 | Client & partner mentions | TODO | ask real clients (schools, plazas, societies, architects) for a project mention with link; no link swaps | Waseem login, then Claude |
 
 ## B. Own-profile publishing ("parasite" pages on high-authority sites)
 Ready-to-paste articles are in seo/offpage/. Each is unique: do not paste the website pages, and do not reuse one article on two platforms.

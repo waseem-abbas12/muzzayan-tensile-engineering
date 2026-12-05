@@ -30,6 +30,13 @@ NAP (copy exactly):
 | 13 | Pinterest business | TODO | pin project photos linking to service pages | Claude (browser) |
 | 14 | OLX ads (Lahore + Islamabad) | TODO | ads use real photos + website in text where allowed | Waseem |
 | 15 | businesslist.pk | SKIP (paid) | - | - |
+| 16 | LocalePak (localepak.com) | TODO | free Pakistan directory, Lahore listing | Claude (browser) |
+| 17 | EzKarobar | TODO | free Pakistan listing | Claude (browser) |
+| 18 | Expat.com pro listing | TODO | free simple listing (name, phone, address) | Claude (browser) |
+| 19 | Clutch | TODO | free company profile | Claude (browser) |
+| 20 | Hotfrog Pakistan / Yellow pages | TODO | retry free listing | Claude (browser) |
+| 21 | Muzzayan own Blogger blog | TODO | create MTE brand blog on waseem's Blogger (needs only a click), then 1 original article/week | Claude (browser) |
+| 22 | Medium article | READY | post offpage/medium-car-parking-shades-lahore.md (needs Medium sign-in once) | Waseem login, then Claude |
 
 ## B. Own-profile publishing ("parasite" pages on high-authority sites)
 Ready-to-paste articles are in seo/offpage/. Each is unique: do not paste the website pages, and do not reuse one article on two platforms.

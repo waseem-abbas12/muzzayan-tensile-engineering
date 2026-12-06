@@ -34,3 +34,7 @@
 2026-12-04: added https://www.muzzayantensileengineering.com/blog/industrial-shed-urdu
 2026-12-04: added 3 Roman Urdu FAQs https://www.muzzayantensileengineering.com/industrial-sheds
 2026-12-04: added https://www.muzzayantensileengineering.com/car-parking-shed-size-calculator (free planning tool; linked from footer and city pages)
+2026-12-06: https://www.muzzayantensileengineering.com/blog/shop-front-awning-shade-guide
+2026-12-06: https://www.muzzayantensileengineering.com/blog/car-showroom-parking-shade-guide
+2026-12-06: refreshed: https://www.muzzayantensileengineering.com/car-parking-shades-lahore (meta "car parking sheds", size + process FAQs)
+2026-12-06: refreshed: https://www.muzzayantensileengineering.com/car-parking-shades-islamabad (meta "car parking sheds", G-12/4 survey + size FAQs)

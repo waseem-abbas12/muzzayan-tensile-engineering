@@ -479,7 +479,7 @@ export const locations: Record<string, LocationData> = {
     "h1": "Car Parking Sheds & Tensile Shades in Lahore",
     "tagline": "Premier Tensile Membrane Architecture & Cantilever Shades / Lahore",
     "metaTitle": "Parking Sheds & Car Parking Shades in Lahore | MTE",
-    "metaDescription": "Cantilever car parking shades and tensile structures in Lahore: DHA, Bahria Town, Gulberg, Model Town. Own workshop, free site visit. Call 0302 4001063.",
+    "metaDescription": "Car parking sheds and shades in Lahore: cantilever, porch and double-side for DHA, Bahria Town, Gulberg and Model Town. Own workshop, free site survey.",
     "heroSub": "Custom engineered cantilever car parking shades, swimming pool canopies, entrance walkways and tensile membrane roofs built for Lahore's 48°C extreme summer heat. DHA and Bahria Town approved structural standards.",
     "phone": "0302 4001063",
     "whatsapp": "923024001063",
@@ -575,6 +575,14 @@ export const locations: Record<string, LocationData> = {
     ],
     "faqs": [
       {
+        "question": "What size car parking shed do I need in Lahore for 2, 4 or 10 cars?",
+        "answer": "As a planning guide, allow about 2.6 m (8.5 ft) of width and 5.5 m (18 ft) of depth per car. That is roughly 19 x 18 ft for 2 cars, 36 x 18 ft for 4 cars in one row, and for 10 cars either one long cantilever row or a double-side shade with 5 cars per side. Our free parking shed size calculator gives a quick estimate, and the final size is fixed at the free site survey."
+      },
+      {
+        "question": "Lahore mein car parking shed lagwane ka tareeqa kya hai?",
+        "answer": "Pehle 0302 4001063 par call ya WhatsApp karein. Hamara engineer free site survey kar ke jagah naapta hai, deewar, zameen aur paani ke nikas ko check karta hai, phir written quotation deta hai. Manzoori ke baad frame workshop mein banta hai aur site par fitting hoti hai."
+      },
+      {
         "question": "How much does a car parking shade cost in Lahore?",
         "answer": "The cost of a car parking shade in Lahore depends on the fabric (HDPE shade cloth, German PVC coated fabric or PVDF), the structure (cantilever or post-supported), the number of cars and the site. Our engineers visit free of charge anywhere in Lahore, measure the site and send a written quotation with the design."
       },
@@ -600,7 +608,7 @@ export const locations: Record<string, LocationData> = {
     "h1": "Car Parking Sheds & Tensile Shades in Islamabad",
     "tagline": "Architectural Membrane Structures & Parking Sheds / Islamabad",
     "metaTitle": "Parking Sheds & Car Parking Shades in Islamabad | MTE",
-    "metaDescription": "Cantilever car parking shades and tensile structures in Islamabad: Blue Area, F-sectors, DHA and Bahria Town. G-12/4 workshop. Call 0302 4001063.",
+    "metaDescription": "Car parking sheds and shades in Islamabad from our G-12/4 workshop: cantilever, porch and double-side for F, E, G sectors, DHA and Bahria Town. Free site survey.",
     "heroSub": "We build car parking shades in Islamabad from our own G-12/4 workshop: cantilever, wall mounted, porch and multi-bay sheds in waterproof PVC or PVDF fabric on galvanized steel, sloped and tensioned for the capital's rain, hail and Margalla wind. We also make tensile roofs, entrance walkways and rooftop pergolas across Islamabad and Rawalpindi, with a free site survey.",
     "phone": "0302 4001063",
     "whatsapp": "923024001063",
@@ -695,6 +703,14 @@ export const locations: Record<string, LocationData> = {
       }
     ],
     "faqs": [
+      {
+        "question": "How do you plan car parking sheds in Islamabad?",
+        "answer": "Our team visits from the G-12/4 workshop for a free site survey, measures the bays, checks columns, foundation, drainage and wind exposure, and then gives a written quotation. For Islamabad we design the slope and fabric tension with storms and hail in mind."
+      },
+      {
+        "question": "Islamabad mein ghar ke liye 2 gaariyon ka shed kitna bara hona chahiye?",
+        "answer": "Andazan har gaari ke liye 8.5 feet chaurai aur 18 feet lambai rakhein, yani 2 gaariyon ke liye taqreeban 19 x 18 feet. SUV ho to thora zyada. Final size free site survey par tay hota hai."
+      },
       {
         "question": "Do you offer car parking shade fabrication in Islamabad?",
         "answer": "Yes, Muzzayan Tensile Engineering (MTE) has its own workshop in G-12/4 (near Suzuki Stop), Islamabad. We offer free on-site survey and laser measurement across all F, G, E, and H sectors, Blue Area, DHA Islamabad, and Bahria Town."

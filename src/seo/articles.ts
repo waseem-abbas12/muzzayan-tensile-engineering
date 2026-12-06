@@ -489,7 +489,9 @@ export const ARTICLES: TopicDef[] = [
           `For a site visit and a tender-ready quotation, call or WhatsApp ${phone}.`,
         ],
       },
-      { kind: 'links', h2: 'Related', links: [['/projects', 'Projects'], ['/cantilever-car-parking-shades', 'Cantilever car parking shades'], ['/blog/how-to-choose-a-tensile-shade-company', '10 checks before hiring']] },
+      { kind: 'links', h2: 'Related', links: [
+          ['/blog/shop-front-awning-shade-guide', 'Shop front awnings and shades'],
+          ['/blog/car-showroom-parking-shade-guide', 'Shades for car showrooms'],['/projects', 'Projects'], ['/cantilever-car-parking-shades', 'Cantilever car parking shades'], ['/blog/how-to-choose-a-tensile-shade-company', '10 checks before hiring']] },
     ],
     faqs: has([faq('Do you handle everything — design, fabrication and installation?'), faq('How long does it take to get a quote?')]),
   },
@@ -3690,6 +3692,7 @@ export const ARTICLES: TopicDef[] = [
         links: [
           ['/car-parking-shades', 'Car parking shades'],
           ['/blog/car-parking-shades-for-commercial-buildings', 'Parking shades for commercial buildings'],
+          ['/blog/car-showroom-parking-shade-guide', 'Shades for car showrooms'],
           ['/industrial-sheds', 'Industrial sheds'],
           ['/blog/car-parking-shade-designs-pakistan', 'Parking shade designs explained'],
           ['/blog/car-shade-foundation-guide', 'Shade foundation guide'],
@@ -3715,4 +3718,199 @@ export const ARTICLES: TopicDef[] = [
       },
     ],
   },
+  {
+    key: 'blog-shop-front-awning',
+    path: '/blog/shop-front-awning-shade-guide',
+    label: 'Shop Front Awning and Shade Guide',
+    title: 'Shop Front Awning and Fabric Shade Guide for Lahore | MTE',
+    description:
+      'Planning a shop front awning or fabric shade in Lahore or Islamabad: projection, height, fixing to the building, rain water, signage space and upkeep.',
+    eyebrow: 'Guide · Commercial shades',
+    h1: 'Shop Front Awnings and Fabric Shades: A Practical Guide',
+    lead: 'A shop front awning should shade the display window and the entrance, keep rain off customers, and leave the signboard visible. In practice that means a projection of about 1.2 to 2.5 m, a clear height above head level, a frame fixed to solid structure, and a slope that throws water away from the door. This guide covers the decisions to make before you order one.',
+    ogImage: '/images/project_factory_canopy.jpg',
+    breadcrumbParent: ['/blog', 'Blog'],
+    article: { published: '2026-12-06', updated: '2026-12-06', readMins: 5 },
+    blocks: [
+      {
+        kind: 'section',
+        h2: 'How far out and how high',
+        paras: [
+          'Most shop fronts need an awning that projects about 1.2 to 2.5 m. Less than that shades only the glass at midday; more than that usually needs posts at the front or a heavier frame. Market and plaza rules often limit how far a shade may project over a shared corridor or footpath, so check with the plaza management or society first.',
+          'Keep the lowest edge at least about 2.4 m above the walkway so customers and staff do not hit it, and higher still if delivery vehicles stop close to the shop.',
+        ],
+      },
+      {
+        kind: 'section',
+        h2: 'Fixing to the building',
+        items: [
+          'Brick or RCC wall or beam: brackets are bolted with chemical or expansion anchors sized by the engineer.',
+          'Glass or ACP shop front: the frame is fixed to the steel or concrete behind the cladding, never to the cladding itself.',
+          'Weak or uncertain wall: slim front posts take part of the load so the wall carries less.',
+          'Corner shops: the frame can wrap two faces, with a corner bracket so the fabric runs continuously.',
+        ],
+      },
+      {
+        kind: 'section',
+        h2: 'Rain water and wind',
+        paras: [
+          'A fabric awning collects rain over its whole area. Give it a clear fall, usually towards the sides, so water does not pour onto the entrance step. A small gutter with a downpipe keeps the walkway dry in monsoon.',
+          'Shop fronts on main roads catch strong gusts. The fabric must be tensioned so it does not flap, and the brackets and anchors are designed for wind from below as well as weight from above.',
+        ],
+      },
+      {
+        kind: 'section',
+        h2: 'Fabric, colour and signage',
+        paras: [
+          'Waterproof PVC coated fabric keeps rain off; shade net lets air and some water through and suits only sun shading. Light colours keep the area under the awning cooler and brighter; darker colours hide dust on busy roads.',
+          'Plan the signboard first. The awning should sit below or beside the sign so it does not hide your shop name from the road, and lighting can be fixed under the frame for evening trade.',
+        ],
+      },
+      {
+        kind: 'section',
+        h2: 'Cleaning and upkeep',
+        paras: [
+          'Wash the fabric with plain water and mild soap every few months, especially on dusty roads, and check that bolts and tension are tight before and after the monsoon. Avoid hanging banners or goods from the fabric.',
+        ],
+      },
+      {
+        kind: 'section',
+        h2: 'Quick checklist before you order',
+        items: [
+          'Width of the shop front and the projection you need.',
+          'Height of the lowest edge above the walkway.',
+          'What the frame will be fixed to (wall, beam, steel behind cladding).',
+          'Plaza or society rules on projection and colour.',
+          'Where rain water will go.',
+          'Signboard position and lighting.',
+        ],
+        after: [`We design and install shop front awnings and fabric shades in Lahore, Islamabad and Rawalpindi. Free site survey; call ${company.phone}.`],
+      },
+      {
+        kind: 'links',
+        h2: 'Related',
+        links: [
+          ['/blog/car-parking-shades-for-commercial-buildings', 'Parking shades for commercial buildings'],
+          ['/blog/wall-mounted-car-shade-guide', 'Wall mounted shade guide'],
+          ['/blog/pvc-fabric-colours-guide', 'PVC fabric colours guide'],
+          ['/blog/monsoon-shade-checklist', 'Monsoon shade checklist'],
+          ['/contact', 'Book a free site survey'],
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: 'Dukan ke aage shade lagwane ke liye kitni jagah chahiye?',
+        answer:
+          'Aam tor par 1.2 se 2.5 meter bahar tak shade kaafi hota hai, aur neeche ka kinara kam se kam taqreeban 8 feet uncha. Plaza ya market ke rules check kar ke site survey par final size tay hota hai.',
+      },
+      {
+        question: 'Can an awning be fixed to a glass or ACP shop front?',
+        answer:
+          'Not to the glass or the ACP sheet itself. The brackets are fixed to the steel or concrete structure behind the cladding, or slim front posts are added.',
+      },
+      {
+        question: 'Will a fabric awning hide my signboard?',
+        answer:
+          'It should not. The sign position is planned first and the awning is set below or beside it, with lighting under the frame if you trade in the evening.',
+      },
+    ],
+  },
+  {
+    key: 'blog-car-showroom-shade',
+    path: '/blog/car-showroom-parking-shade-guide',
+    label: 'Car Showroom and Dealer Shade Guide',
+    title: 'Car Showroom and Dealer Yard Shades: Planning Guide | MTE',
+    description:
+      'Shading a car showroom forecourt or dealer yard: protecting paint and interiors, layouts that keep cars visible, column positions, height and drainage.',
+    eyebrow: 'Guide · Parking shades',
+    h1: 'Shades for Car Showrooms and Dealer Yards',
+    lead: 'A car showroom or dealer yard needs shade that protects paint, dashboards and tyres from sun and dust while keeping every car easy to see and move. The usual answer is a long cantilever or double-side frame with columns on one line, a clear height for SUVs, and fabric that keeps the area bright. Here is how to plan it.',
+    ogImage: '/images/project_factory_canopy.jpg',
+    breadcrumbParent: ['/blog', 'Blog'],
+    article: { published: '2026-12-06', updated: '2026-12-06', readMins: 5 },
+    blocks: [
+      {
+        kind: 'section',
+        h2: 'What the shade has to do',
+        items: [
+          'Keep direct sun off paint, dashboards and seats for most of the day.',
+          'Keep rain and dust down so cars need less washing before a viewing.',
+          'Leave cars visible from the road: no walls, few columns at the front.',
+          'Let cars move in and out without shuffling the whole row.',
+        ],
+      },
+      {
+        kind: 'section',
+        h2: 'Layouts that keep cars on show',
+        paras: [
+          'A single cantilever along the back boundary leaves the road side completely open, so the display line stays visible. For deeper yards, a double-side frame with one central column line covers two rows back to back with the fewest posts.',
+          'Allow about 2.6 to 2.8 m of width per car so doors open fully for customers. Our free parking shed size calculator gives a quick estimate of size, columns and area for any number of cars.',
+        ],
+      },
+      {
+        kind: 'section',
+        h2: 'Height, columns and access',
+        paras: [
+          'Dealers handle SUVs, pick-ups and sometimes vans, so plan a clear height of about 2.7 m or more at the low edge, and more where car carriers unload. Columns go on the back or centre line, with spacing chosen so no post sits in a bay or blocks the drive aisle.',
+        ],
+      },
+      {
+        kind: 'section',
+        h2: 'Fabric and light',
+        paras: [
+          'Light coloured waterproof PVC fabric keeps the area under the shade bright, so cars still look good to customers and in photos. Dark shade can make paint look dull. For evening viewing, LED lights can be fixed under the frame with cables in conduit.',
+        ],
+      },
+      {
+        kind: 'section',
+        h2: 'Drainage and floor',
+        paras: [
+          'A long roof sheds a lot of water at its low edge. Put gutters and downpipes there and give the floor a fall towards a drain, so cars are not parked in standing water after rain.',
+        ],
+      },
+      {
+        kind: 'section',
+        h2: 'Planning checklist',
+        items: [
+          'Number of display cars and largest vehicle size.',
+          'Which side faces the road and must stay open.',
+          'Column line and drive aisle width.',
+          'Clear height for SUVs and carriers.',
+          'Fabric colour and under-shade lighting.',
+          'Rain water exit and floor fall.',
+        ],
+        after: [`We build cantilever and double-side shades for showrooms, dealer yards and commercial car parks in Lahore, Islamabad and Rawalpindi. Free site survey; call ${company.phone}.`],
+      },
+      {
+        kind: 'links',
+        h2: 'Related',
+        links: [
+          ['/car-parking-shed-size-calculator', 'Parking shed size calculator'],
+          ['/cantilever-car-parking-shades', 'Cantilever car parking shades'],
+          ['/blog/car-parking-shades-for-commercial-buildings', 'Parking shades for commercial buildings'],
+          ['/blog/car-parking-shade-size-guide', 'Car parking shade size guide'],
+          ['/blog/pvc-fabric-colours-guide', 'PVC fabric colours guide'],
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: 'Showroom ke liye kaunsa shade behtar hai?',
+        answer:
+          'Aam tor par cantilever ya double-side shade, kyun ke columns peeche ya beech me hotay hain aur road ki taraf se gaariyan saaf nazar aati hain. Final layout site survey par tay hota hai.',
+      },
+      {
+        question: 'Does a shade protect car paint and interiors?',
+        answer:
+          'It keeps direct sun, rain and much of the dust off, which reduces fading and heat build-up inside the cars. It does not replace normal cleaning.',
+      },
+      {
+        question: 'How high should a dealer yard shade be?',
+        answer:
+          'Plan about 2.7 m or more of clear height at the low edge for SUVs and pick-ups, and more where carriers unload.',
+      },
+    ],
+  },
 ];
+

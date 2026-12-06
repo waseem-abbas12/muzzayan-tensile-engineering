@@ -22,8 +22,8 @@ NAP (copy exactly):
 | 5 | Apple Business Connect | NOT STARTED | needs Apple ID sign-in | Waseem |
 | 6 | Cybo.com | NEEDS WASEEM: https://www.cybo.com/add-business/ (human-check/CAPTCHA khud pass karein, phir Claude listing bharega) (2026-12-05) | add free listing | Claude (browser) |
 | 7 | Foursquare (for Apple Maps / AI data) | NEEDS WASEEM | new accounts only via Swarm phone app: install Swarm, sign up with muzzayantensileengineering@gmail.com, then Claude adds place | Claude (browser) |
-| 8 | Hotfrog | RETRY (site did not load) | retry | Claude (browser) |
-| 9 | Bizpages | RETRY (site did not load) | retry | Claude (browser) |
+| 8 | Hotfrog | NEEDS WASEEM: https://www.hotfrog.com/add-business (ALTCHA human-check khud pass karein, phir Claude listing bharega) (2026-12-06) | retry | Claude (browser) |
+| 9 | Bizpages | NEEDS WASEEM: https://bizpages.org/cgi-bin/login.cgi?par=login (Google se khud sign in karein; sirf free listing, paid nahi) (2026-12-06) | retry | Claude (browser) |
 | 10 | Facebook Page | CHECK | complete About: NAP + website + 24h | Waseem/Claude |
 | 11 | LinkedIn Company Page | TODO | create page with NAP + website | Waseem login |
 | 12 | YouTube channel | TODO | upload short project clips with keyword titles | Waseem |

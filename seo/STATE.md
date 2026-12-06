@@ -6,7 +6,7 @@ Facts (only these): phone 0302 4001063 · open 24h · Lahore workshop House 10, 
 Hard rules: no prices · no invented projects/reviews/facts · no "#1"/guarantee · no other brands/phones · never mention any other website of the owner · Google spam policies (no doorway/templated area pages, no generic "X vs Y", no link buying/exchanges/automation).
 
 ## IDs
-GBP id 8322198241015553910 · GA4 G-J5XYKDX90C (default in src/analytics.ts) · Clarity: not set yet (VITE_CLARITY_ID) · IndexNow key 434c1e87625a9d3d3cc82a60c7515324 · Pinterest business account (muzzayantensileengineering@gmail.com) created 2026-12-05, website claimed.
+CrakSEO IndexNow key 211816ff723fa10925631ef00b76aa39 (file in public/; enables free notify_search_engines_free from cloud) · GBP id 8322198241015553910 · GA4 G-J5XYKDX90C (default in src/analytics.ts) · Clarity: not set yet (VITE_CLARITY_ID) · IndexNow key 434c1e87625a9d3d3cc82a60c7515324 · Pinterest business account (muzzayantensileengineering@gmail.com) created 2026-12-05, website claimed.
 Search Console + GA4 on waseem000094@gmail.com. GSC request-indexing quota ~10/day shared.
 
 ## Code map

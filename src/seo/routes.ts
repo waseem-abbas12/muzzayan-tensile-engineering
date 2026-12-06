@@ -247,7 +247,7 @@ const topicRoutes: RouteDef[] = TOPICS.map((t) => ({
 const SERP_PHONE = '0302 4001063';
 export function withSerpPhone<T extends { title: string; description: string }>(r: T): T {
   let title = r.title;
-  if (!title.includes(SERP_PHONE) && (title + ' | ' + SERP_PHONE).length <= 65) title = `${title} | ${SERP_PHONE}`;
+  if (!title.includes(SERP_PHONE) && (title + ' | ' + SERP_PHONE).length <= 60) title = `${title} | ${SERP_PHONE}`;
   let description = r.description;
   if (description.indexOf(SERP_PHONE) < 0 || description.indexOf(SERP_PHONE) > 60) {
     // drop a trailing sentence that only carries the phone, then lead with it

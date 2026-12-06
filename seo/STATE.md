@@ -1,0 +1,27 @@
+# MTE state (read this instead of re-discovering anything)
+
+Site: https://www.muzzayantensileengineering.com · Vercel · repo waseem-abbas12/muzzayan-tensile-engineering
+Owner: Waseem Abbas (replies in Roman Urdu, never Hindi script). Engineer: Engr. Shaukat Rauf.
+Facts (only these): phone 0302 4001063 · open 24h · Lahore workshop House 10, St 1, Muhallah Salman Park, Ashiana Road, Bank Stop, Ferozepur Road · Islamabad workshop G-12/4 near Suzuki Stop · international grade PVC fabric (waterproof, heat proof) · structural warranty up to 15 years · free site survey + written quotation.
+Hard rules: no prices · no invented projects/reviews/facts · no "#1"/guarantee · no other brands/phones · never mention any other website of the owner · Google spam policies (no doorway/templated area pages, no generic "X vs Y", no link buying/exchanges/automation).
+
+## IDs
+GBP id 8322198241015553910 · GA4 G-J5XYKDX90C (default in src/analytics.ts) · Clarity: not set yet (VITE_CLARITY_ID) · IndexNow key 434c1e87625a9d3d3cc82a60c7515324 · Pinterest business account (muzzayantensileengineering@gmail.com) created 2026-12-05, website claimed.
+Search Console + GA4 on waseem000094@gmail.com. GSC request-indexing quota ~10/day shared.
+
+## Code map
+Routes/meta: src/seo/routes.ts (withSerpPhone adds phone to title/description) · articles: src/seo/articles.ts (3.7k lines — never read whole; grep the slug, patch with python) · city data: src/data/siteData.ts · pages: src/pages/*.tsx · CTA: src/components/CallCtaBand.tsx, MobileBottomBar.tsx.
+Build: npm ci && npx tsc --noEmit (3 known siteData errors) && npm run build (ends with SEO guard: title ≤65, desc 70–160, no prices/phones/brands). Fix text, never the guard.
+Tools live: /car-parking-shed-size-calculator.
+
+## Workflow
+Branch → commit (git -c user.name="Waseem Abbas" -c user.email="waseem-abbas12@users.noreply.github.com") → PR via gh api → wait Vercel status success → squash merge (standing approval). Log every new/refreshed URL in seo/log.md.
+
+## Token rules (every run)
+- Read only: this file, the task file, the top 15 open items of seo/queue.md, the last 10 lines of seo/log.md.
+- Never print or read whole big files; use grep -n and sed -n ranges; edit with python/str-replace.
+- No narration; final message ≤8 lines Roman Urdu.
+
+## Status (update when it changes)
+- 2026-12-05 live check: not in top 10 for 8 tracked Lahore/Islamabad keywords; GSC avg position ~15.9. Referring domains: 0 (main gap). Plan: citations, profiles, reviews, earned links (calculator).
+- Off-page tracker: seo/OFFPAGE.md (statuses NEEDS WASEEM = owner action).

@@ -38,3 +38,8 @@
 2026-12-06: https://www.muzzayantensileengineering.com/blog/car-showroom-parking-shade-guide
 2026-12-06: refreshed: https://www.muzzayantensileengineering.com/car-parking-shades-lahore (meta "car parking sheds", size + process FAQs)
 2026-12-06: refreshed: https://www.muzzayantensileengineering.com/car-parking-shades-islamabad (meta "car parking sheds", G-12/4 survey + size FAQs)
+2026-12-07: https://www.muzzayantensileengineering.com/blog/apartment-society-parking-shade-guide
+2026-12-07: https://www.muzzayantensileengineering.com/blog/rooftop-water-tank-solar-inverter-shade
+2026-12-07: https://www.muzzayantensileengineering.com/blog/petrol-pump-forecourt-canopy-guide
+2026-12-07: refreshed: https://www.muzzayantensileengineering.com/car-parking-shades (parking shade lead, homes/offices/plazas H2, fabric facts, size FAQ)
+2026-12-07: refreshed: https://www.muzzayantensileengineering.com/pvc-fabric-shades (PVC tensile fabric vs sheet H2 + FAQ, title 57 chars)

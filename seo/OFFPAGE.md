@@ -61,7 +61,7 @@ Ready-to-paste articles are in seo/offpage/. Each is unique: do not paste the we
 |----------|------|--------|
 | Medium | offpage/medium-car-parking-shades-lahore.md | READY to post |
 | LinkedIn article | offpage/linkedin-tensile-shades-islamabad.md | LIVE 2026-12-07: https://www.linkedin.com/pulse/tensile-shade-structures-islamabad-rawalpindi-engineers-waseem-abbas-ynmuf/ (on Waseem's profile) |
-| Google Sites (free mini-site) | offpage/google-sites-industrial-sheds.md | READY to post |
+| Google Sites (free mini-site) | offpage/google-sites-industrial-sheds.md | LIVE https://sites.google.com/view/industrial-sheds-and-tensile-s (2026-12-07, single page; add photos later) |
 | Quora answers (5) | offpage/quora-answers.md | READY to post |
 
 ## C. Reviews (biggest GBP lever)

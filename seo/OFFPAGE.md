@@ -24,15 +24,15 @@ NAP (copy exactly):
 | 7 | Foursquare (for Apple Maps / AI data) | NEEDS WASEEM | new accounts only via Swarm phone app: install Swarm, sign up with muzzayantensileengineering@gmail.com, then Claude adds place | Claude (browser) |
 | 8 | Hotfrog | NEEDS WASEEM: https://www.hotfrog.com/add-business (ALTCHA human-check khud pass karein, phir Claude listing bharega) (2026-12-06) | retry | Claude (browser) |
 | 9 | Bizpages | NEEDS WASEEM: https://bizpages.org/cgi-bin/login.cgi?par=login (Google se khud sign in karein; sirf free listing, paid nahi) (2026-12-06) | retry | Claude (browser) |
-| 10 | Facebook Page | CHECK | complete About: NAP + website + 24h | Waseem/Claude |
+| 10 | Facebook Page | NEEDS WASEEM: https://www.facebook.com/pages/?category=your_pages (signed-in FB account sirf 'Humayl Consultants' page manage karta hai; MTE page ka admin access dein ya MTE page khud banayein, phir Claude About bharega) (2026-12-07) | complete About: NAP + website + 24h | Waseem/Claude |
 | 11 | LinkedIn Company Page | TODO | create page with NAP + website | Waseem login |
 | 12 | YouTube channel | TODO | upload short project clips with keyword titles | Waseem |
-| 13 | Pinterest business | NEEDS WASEEM: https://www.pinterest.com/login/ (built-in browser mein sign in karein, phir daily pins Claude karega) (2026-12-05) | pin project photos linking to service pages | Claude (browser) |
+| 13 | Pinterest business | LIVE: https://www.pinterest.com/muzzayantensileengineering/ (signed in in Chrome; board 'Tensile Shades & Car Parking Shades'; 2026-12-07: https://www.pinterest.com/pin/225743000071216237/ -> /car-parking-shades, https://www.pinterest.com/pin/225743000071216264/ -> /industrial-sheds) | 2 pins/day with real site photos, next: hero.jpg, project_radio_pakistan.jpg, project_factory_canopy.jpg, walkway.jpg | Claude (Chrome) |
 | 14 | OLX ads (Lahore + Islamabad) | TODO | ads use real photos + website in text where allowed | Waseem |
 | 15 | businesslist.pk | SKIP (paid) | - | - |
 | 16 | LocalePak (localepak.com) | WAIT (account created 2026-12-05) | free listing quota full until 15 Feb 2027; MTE form ready, only paid fast-track now (skip paid); retry 15 Feb 2027 | Claude (browser) |
-| 17 | EzKarobar | TODO | free Pakistan listing | Claude (browser) |
-| 18 | Expat.com pro listing | TODO | free simple listing (name, phone, address) | Claude (browser) |
+| 17 | EzKarobar | SKIP (site not reachable / not found in search, 2026-12-07) | - | - |
+| 18 | Expat.com pro listing | NEEDS WASEEM: https://www.expat.com/en/business/ ('Add your business' account maangta hai; khud free account bana kar sign in karein, phir Claude listing bharega) (2026-12-07) | free simple listing (name, phone, address) | Claude (browser) |
 | 19 | Clutch | TODO | free company profile | Claude (browser) |
 | 20 | Hotfrog Pakistan / Yellow pages | TODO | retry free listing | Claude (browser) |
 | 21 | Muzzayan own Blogger blog | TODO | create MTE brand blog on waseem's Blogger (needs only a click), then 1 original article/week | Claude (browser) |
@@ -48,6 +48,11 @@ NAP (copy exactly):
 | 31 | directpk.com | TODO | free Pakistan directory | Claude (browser) |
 | 32 | Tuugo | TODO | free international directory with Pakistan section | Claude (browser) |
 | 33 | bizpages.org Pakistan | TODO | free company listing | Claude (browser) |
+| 34 | ExportHub (exporthub.com) | TODO | free supplier profile only (Pakistan B2B), no paid plan; added 2026-12-07 | Claude (browser) |
+| 35 | TradeWheel (tradewheel.com) | TODO | free basic seller profile only, skip premium; added 2026-12-07 | Claude (browser) |
+| 36 | Architizer firm profile | TODO | free firm/brand profile + real project photos (info.architizer.com help); added 2026-12-07 | Claude (browser) |
+| 37 | OpenStreetMap POI | TODO | add Lahore office + Islamabad workshop as craft/contractor POIs with website + phone (feeds many map apps); needs OSM account; added 2026-12-07 | Claude (browser) |
+| 38 | Trustpilot business profile | TODO | free business account; only invite real clients, never write reviews; added 2026-12-07 | Claude (browser) |
 
 ## B. Own-profile publishing ("parasite" pages on high-authority sites)
 Ready-to-paste articles are in seo/offpage/. Each is unique: do not paste the website pages, and do not reuse one article on two platforms.
@@ -55,7 +60,7 @@ Ready-to-paste articles are in seo/offpage/. Each is unique: do not paste the we
 | Platform | File | Status |
 |----------|------|--------|
 | Medium | offpage/medium-car-parking-shades-lahore.md | READY to post |
-| LinkedIn article | offpage/linkedin-tensile-shades-islamabad.md | READY to post |
+| LinkedIn article | offpage/linkedin-tensile-shades-islamabad.md | LIVE 2026-12-07: https://www.linkedin.com/pulse/tensile-shade-structures-islamabad-rawalpindi-engineers-waseem-abbas-ynmuf/ (on Waseem's profile) |
 | Google Sites (free mini-site) | offpage/google-sites-industrial-sheds.md | READY to post |
 | Quora answers (5) | offpage/quora-answers.md | READY to post |
 

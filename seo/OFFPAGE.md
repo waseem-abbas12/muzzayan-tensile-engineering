@@ -36,7 +36,7 @@ NAP (copy exactly):
 | 19 | Clutch | TODO | free company profile | Claude (browser) |
 | 20 | Hotfrog Pakistan / Yellow pages | TODO | retry free listing | Claude (browser) |
 | 21 | Muzzayan own Blogger blog | LIVE https://muzzayan-tensile-shades.blogspot.com/ (created 2026-12-07; blog id 2348447535223639262; post 1: parking shed sizes) | 1 original article/week via Chrome (Google signed in) | Claude (Chrome) |
-| 22 | Medium article | READY | post offpage/medium-car-parking-shades-lahore.md (needs Medium sign-in once) | Waseem login, then Claude |
+| 22 | Medium article | LIVE https://medium.com/@waseem000094/car-parking-shades-in-lahore-what-to-check-before-you-build-one-655b7ea8b5ef (2026-12-07, posted under Waseem's personal Medium profile) | next article only after a new unique draft | Claude (Chrome) |
 | 23 | Jamal's Yellow Pages (jamals.com) | SKIP (site suspended 2026-12-05) | - | Claude (browser) |
 | 24 | b2bpakistan.com | TODO | free company listing | Claude (browser) |
 | 25 | findpk.com | TODO | free listing | Claude (browser) |
@@ -59,7 +59,7 @@ Ready-to-paste articles are in seo/offpage/. Each is unique: do not paste the we
 
 | Platform | File | Status |
 |----------|------|--------|
-| Medium | offpage/medium-car-parking-shades-lahore.md | READY to post |
+| Medium | offpage/medium-car-parking-shades-lahore.md | LIVE 2026-12-07 |
 | LinkedIn article | offpage/linkedin-tensile-shades-islamabad.md | LIVE 2026-12-07: https://www.linkedin.com/pulse/tensile-shade-structures-islamabad-rawalpindi-engineers-waseem-abbas-ynmuf/ (on Waseem's profile) |
 | Google Sites (free mini-site) | offpage/google-sites-industrial-sheds.md | LIVE https://sites.google.com/view/industrial-sheds-and-tensile-s (2026-12-07, single page; add photos later) |
 | Quora answers (5) | offpage/quora-answers.md | READY to post |

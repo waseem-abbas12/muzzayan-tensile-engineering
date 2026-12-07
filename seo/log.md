@@ -46,3 +46,5 @@
 2026-12-07: refreshed: https://www.muzzayantensileengineering.com/tensile-structures (answer-first lead, fabric structures H2, links)
 2026-12-07: refreshed: https://www.muzzayantensileengineering.com/pvc-fabric-shades (PVC tensile fabric sheet H2 + FAQ)
 2026-12-07: refreshed: https://www.muzzayantensileengineering.com/tensile-structures-islamabad (fabric vs polycarbonate vs steel comparison section)
+2026-12-07: refreshed: https://www.muzzayantensileengineering.com/car-parking-shade-price (sizes by cars table, 2 FAQs)
+2026-12-07: refreshed: https://www.muzzayantensileengineering.com/car-porch-shades (home design by plot section, FAQ)

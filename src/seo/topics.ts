@@ -232,10 +232,19 @@ export const TOPICS: TopicDef[] = [
       'Tensile membrane roofs, entrance canopies, pool and walkway shades and marquee structures in Pakistan. PVDF and PTFE fabric, FEA-designed steel, free survey.',
     eyebrow: 'Tensile membrane structures',
     h1: 'Tensile Structures in Pakistan',
-    lead: `${sol('tensile-roofs').desc}`,
+    lead: `A tensile structure is a roof or canopy made of tensioned fabric stretched over a steel frame, so the fabric carries load by being pulled tight instead of resting on beams. It is light, waterproof and column-efficient, which is why tensile fabric structures are used for car parks, entrances, walkways, pools and event areas. ${sol('tensile-roofs').desc}`,
     ogImage: '/images/commercial.jpg',
     solutionSlug: 'tensile-roofs',
     blocks: [
+      {
+        kind: 'section',
+        h2: 'Tensile fabric structures: how they work',
+        paras: [
+          'Tensile fabric structures get their strength from shape. The fabric is curved in two directions and pulled tight against steel members, so wind and rain load travels through the membrane into the frame and foundations. A flat or loose fabric flaps and fails, which is why design, tension and slope matter more than fabric thickness alone.',
+          'The fabric choice depends on the job: PVC coated polyester for most shades, PVDF top-coated fabric where longer colour life and self-cleaning matter, and PTFE for permanent landmark roofs. Read the full guide in What is a tensile structure?',
+        ],
+      },
+      { kind: 'links', h2: 'Learn more', links: [['/blog/what-is-a-tensile-structure', 'What is a tensile structure?'], ['/pvc-fabric-shades', 'PVC fabric shades'], ['/blog/pvc-vs-pvdf-lifespan', 'PVC vs PVDF lifespan']] },
       { kind: 'links', h2: 'Tensile structures by city', links: [...cityLinks('tensile-structures', ['lahore', 'islamabad', 'rawalpindi'], 'Tensile structures')] },
       { kind: 'solution', slug: 'tensile-roofs', h2: 'Tensile membrane roofs and canopies' },
       { kind: 'solution', slug: 'pool-canopies', h2: 'Swimming pool and walkway shades' },
@@ -434,6 +443,14 @@ export const MORE_TOPICS: TopicDef[] = [
     blocks: [
       {
         kind: 'section',
+        h2: 'PVC tensile fabric sheet: what you are buying',
+        paras: [
+          'People often call the fabric a PVC tensile sheet or PVC sheet shade. It is the same material: a woven polyester base coated with PVC and sold by the roll, then cut, welded and tensioned onto a steel frame. It is not the rigid sheet used for roofing, and it is not shade net.',
+          'When you compare offers, ask for the fabric grade, the roll weight, whether seams are welded, and how the fabric is fixed to the frame, because these decide how long the shade stays tight.',
+        ],
+      },
+      {
+        kind: 'section',
         h2: 'What is PVC tensile fabric?',
         paras: [
           'PVC tensile fabric is a strong woven polyester base coated on both sides with PVC. The coating makes it waterproof and protects it from UV; a top lacquer helps it shed dust and keep its colour. Thicker, better-coated grades last longer and stay tight on the frame.',
@@ -511,6 +528,10 @@ export const MORE_TOPICS: TopicDef[] = [
       },
     ],
     faqs: [
+      {
+        question: 'Is PVC tensile sheet the same as PVC fabric?',
+        answer: 'Yes, in shade work the two names mean the same thing: coated polyester tensile fabric supplied in rolls and tensioned over a steel frame. It is different from rigid roofing sheet and from HDPE shade net, which lets rain through.',
+      },
       {
         question: 'Is PVC fabric shade waterproof?',
         answer: 'Yes. Coated PVC fabric is fully waterproof, unlike HDPE shade net, which lets rain pass through.',

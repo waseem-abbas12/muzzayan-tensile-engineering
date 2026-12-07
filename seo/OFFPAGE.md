@@ -35,7 +35,7 @@ NAP (copy exactly):
 | 18 | Expat.com pro listing | TODO | free simple listing (name, phone, address) | Claude (browser) |
 | 19 | Clutch | TODO | free company profile | Claude (browser) |
 | 20 | Hotfrog Pakistan / Yellow pages | TODO | retry free listing | Claude (browser) |
-| 21 | Muzzayan own Blogger blog | TODO | create MTE brand blog on waseem's Blogger (needs only a click), then 1 original article/week | Claude (browser) |
+| 21 | Muzzayan own Blogger blog | LIVE https://muzzayan-tensile-shades.blogspot.com/ (created 2026-12-07; blog id 2348447535223639262; post 1: parking shed sizes) | 1 original article/week via Chrome (Google signed in) | Claude (Chrome) |
 | 22 | Medium article | READY | post offpage/medium-car-parking-shades-lahore.md (needs Medium sign-in once) | Waseem login, then Claude |
 | 23 | Jamal's Yellow Pages (jamals.com) | SKIP (site suspended 2026-12-05) | - | Claude (browser) |
 | 24 | b2bpakistan.com | TODO | free company listing | Claude (browser) |

@@ -491,7 +491,7 @@ export const ARTICLES: TopicDef[] = [
       },
       { kind: 'links', h2: 'Related', links: [
           ['/blog/shop-front-awning-shade-guide', 'Shop front awnings and shades'],
-          ['/blog/car-showroom-parking-shade-guide', 'Shades for car showrooms'],['/projects', 'Projects'], ['/cantilever-car-parking-shades', 'Cantilever car parking shades'], ['/blog/how-to-choose-a-tensile-shade-company', '10 checks before hiring']] },
+          ['/blog/car-showroom-parking-shade-guide', 'Shades for car showrooms'],['/blog/petrol-pump-forecourt-canopy-guide', 'Petrol pump forecourt canopies'],['/blog/apartment-society-parking-shade-guide', 'Apartment and society parking shades'],['/projects', 'Projects'], ['/cantilever-car-parking-shades', 'Cantilever car parking shades'], ['/blog/how-to-choose-a-tensile-shade-company', '10 checks before hiring']] },
     ],
     faqs: has([faq('Do you handle everything — design, fabrication and installation?'), faq('How long does it take to get a quote?')]),
   },
@@ -1255,6 +1255,7 @@ export const ARTICLES: TopicDef[] = [
           ['/pvc-fabric-shades', 'PVC fabric shades'],
           ['/blog/can-tensile-shades-survive-storms', 'Can tensile shades survive storms?'],
           ['/blog/heat-proof-shade-lahore', 'Heat proof shade for Lahore summer'],
+          ['/blog/rooftop-water-tank-solar-inverter-shade', 'Shade for a rooftop water tank and inverter'],
         ],
       },
     ],
@@ -3912,5 +3913,259 @@ export const ARTICLES: TopicDef[] = [
       },
     ],
   },
+  {
+    key: 'blog-apartment-society-parking',
+    path: '/blog/apartment-society-parking-shade-guide',
+    label: 'Apartment and Society Parking Shade Guide',
+    title: 'Car Shade for Apartments & Society Parking | MTE',
+    description:
+      'Planning a car shade over apartment or housing society common parking: committee approval, shared column lines, numbered bays, drainage and phased builds.',
+    eyebrow: 'Guide · Parking shades',
+    h1: 'Car Shade for Apartment and Housing Society Parking',
+    lead: 'An apartment block or society common car park is best shaded with long cantilever or double-side runs on shared column lines, so every flat gets a covered bay without posts in the drive aisle. Start with written approval from the management committee, a bay plan agreed by residents and one fabric colour for the whole block, then build in phases if the budget is shared. Here is what to settle before work starts.',
+    ogImage: '/images/project_cantilever_parking.jpg',
+    breadcrumbParent: ['/blog', 'Blog'],
+    article: { published: '2026-12-07', updated: '2026-12-07', readMins: 5 },
+    blocks: [
+      {
+        kind: 'section',
+        h2: 'Who needs to approve a shared parking shade?',
+        paras: [
+          'Common parking belongs to all residents, so the management committee or society office usually has to approve the shade in writing before any digging. Many blocks also want the design, colour and column positions shown on a drawing and agreed at a residents meeting.',
+          'Ask the society office whether a separate approval or NOC is needed for structures in common areas. We provide a site drawing and written quotation after the free survey so the committee has something concrete to approve.',
+        ],
+      },
+      {
+        kind: 'section',
+        h2: 'Layout: shared columns and numbered bays',
+        paras: [
+          'Long runs work better than many small shades. A cantilever along a boundary wall, or a double-side frame with one central column line between two rows, covers the most cars with the fewest posts.',
+          'Plan about 2.6 to 2.8 m of width per bay and about 5 to 5.5 m of depth so doors open and bigger cars fit. Number the bays to match flats, so every resident knows which part of the shade is theirs. Our free parking shed size calculator gives a quick count of size and columns.',
+        ],
+      },
+      {
+        kind: 'section',
+        h2: 'Keep fire lanes, gates and windows clear',
+        items: [
+          'Leave the fire tender route, ramps and gate swing completely free of columns.',
+          'Keep the low edge high enough for SUVs and delivery vans: about 2.4 to 2.7 m clear.',
+          'Do not block ground floor windows or ventilation; keep a gap to the building face.',
+          'Plan lighting under the frame so the car park is not darker at night.',
+        ],
+      },
+      {
+        kind: 'section',
+        h2: 'Rain water and drainage',
+        paras: [
+          'A long shade collects a lot of water at its low edge. Fit a gutter with downpipes that discharge into the existing drains, never onto walkways or the building wall, and check the floor falls away from the shade line so cars do not stand in water.',
+        ],
+      },
+      {
+        kind: 'section',
+        h2: 'Building in phases',
+        paras: [
+          'If residents pay separately, the frame can be designed for the full car park and built one run at a time. Foundations and column spacing stay the same, so each phase joins the last cleanly and the colour matches.',
+          'International grade PVC fabric is waterproof and heat proof, and the structure carries a warranty of up to 15 years, which matters for a shared asset the committee has to look after.',
+        ],
+        after: [`For a free survey of your block or society car park in Lahore, Islamabad or Rawalpindi, call ${company.phone}.`],
+      },
+      {
+        kind: 'links',
+        h2: 'Related',
+        links: [
+          ['/car-parking-shed-size-calculator', 'Parking shed size calculator'],
+          ['/cantilever-car-parking-shades', 'Cantilever car parking shades'],
+          ['/blog/car-parking-shade-size-guide', 'Car parking shade size guide'],
+          ['/blog/car-parking-shades-for-commercial-buildings', 'Parking shades for commercial buildings'],
+          ['/contact', 'Book a free site survey'],
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: 'Society ki common parking par shade lagwane ke liye kis ki ijazat chahiye?',
+        answer:
+          'Aam tor par management committee ya society office ki likhit ijazat chahiye hoti hai. Hum free survey ke baad drawing aur written quotation dete hain taa ke committee faisla kar sake.',
+      },
+      {
+        question: 'Can one shade cover parking for several flats?',
+        answer:
+          'Yes. A long cantilever or double-side run on one column line can cover many bays, numbered to match the flats, with no posts in the drive aisle.',
+      },
+      {
+        question: 'Can we build the shade in phases?',
+        answer:
+          'Yes. The frame is designed for the whole car park first, then built one run at a time with the same column spacing and fabric colour.',
+      },
+    ],
+  },
+  {
+    key: 'blog-rooftop-tank-solar-shade',
+    path: '/blog/rooftop-water-tank-solar-inverter-shade',
+    label: 'Rooftop Water Tank and Inverter Shade',
+    title: 'Shade for Rooftop Water Tank & Solar Inverter Area | MTE',
+    description:
+      'How to shade a rooftop water tank and solar inverter or battery area: keeping heat down, fixing against wind, leaving access for cleaning and repairs.',
+    eyebrow: 'Guide · Rooftop shades',
+    h1: 'Shade for a Rooftop Water Tank and Solar Inverter Area',
+    lead: 'A small fabric shade over a rooftop water tank and inverter or battery corner keeps direct sun off, so the water is less hot in summer and the equipment runs cooler. It must be fixed firmly against roof-top wind, sit high enough to open the tank lid and service the inverter, and never shadow the solar panels. Here is how to plan one.',
+    ogImage: '/images/detail.jpg',
+    breadcrumbParent: ['/blog', 'Blog'],
+    article: { published: '2026-12-07', updated: '2026-12-07', readMins: 4 },
+    blocks: [
+      {
+        kind: 'section',
+        h2: 'Why shade the tank and inverter corner?',
+        items: [
+          'Plastic tanks in full sun heat the water and age faster; shade cuts the direct heat.',
+          'Inverters and batteries work best kept out of direct sun and rain, with air around them.',
+          'Cleaning, meter reading and repairs are easier when the corner is not baking in June.',
+        ],
+      },
+      {
+        kind: 'section',
+        h2: 'Keep it off the solar panels',
+        paras: [
+          'Even a small shadow across part of a panel cuts its output. Place the shade on the side of the roof where its shadow at morning, noon and evening falls away from the panels, or keep its height low enough that the shadow never reaches them. We check sun angles on site before fixing the frame.',
+        ],
+      },
+      {
+        kind: 'section',
+        h2: 'Wind on the roof',
+        paras: [
+          'Wind is stronger on a roof than at ground level, and a shade acts like a sail. Columns are bolted to the roof slab or a strong parapet with anchor plates, and the fabric is tensioned tight so it does not flap. Fixings are sealed so the roof waterproofing is not damaged.',
+          'An open-sided design with a slope lets wind pass and rain run off in one direction, away from the stair door and the inverter.',
+        ],
+      },
+      {
+        kind: 'section',
+        h2: 'Height and access for maintenance',
+        items: [
+          'Leave about 2.1 to 2.4 m of clear height so a person can stand and open the tank lid.',
+          'Keep the ladder, hatch and walkway to the tank free of columns and guy cables.',
+          'Leave space on all sides of the inverter for air and for a technician to work.',
+          'Run cables in conduit along the frame, not through the fabric.',
+        ],
+      },
+      {
+        kind: 'section',
+        h2: 'Fabric and frame',
+        paras: [
+          'International grade PVC fabric is waterproof and heat proof, so the inverter stays dry in monsoon rain as well as shaded. A light colour reflects more heat. The steel frame is primed and painted against rust, which matters on a roof that stays damp after rain.',
+        ],
+        after: [`We fabricate rooftop shades at our Lahore and Islamabad workshops. For a free site survey, call ${company.phone}.`],
+      },
+      {
+        kind: 'links',
+        h2: 'Related',
+        links: [
+          ['/blog/restaurant-rooftop-tensile-shade', 'Rooftop tensile shades'],
+          ['/pvc-fabric-shades', 'PVC fabric shades'],
+          ['/blog/tensile-shade-maintenance-guide', 'How to look after a fabric shade'],
+          ['/contact', 'Book a free site survey'],
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: 'Kya chhat par tanki aur inverter ke upar shade lag sakta hai?',
+        answer:
+          'Ji haan. Chhota PVC fabric shade slab ya parapet par bolt karke lagaya jata hai, aur iski jagah aisi rakhi jati hai ke solar panels par saya na aaye.',
+      },
+      {
+        question: 'Will the shade block my solar panels?',
+        answer:
+          'It should not. We check where its shadow falls through the day and place or size it so the panels stay in full sun.',
+      },
+      {
+        question: 'Is a rooftop shade safe in strong wind?',
+        answer:
+          'Yes, when the columns are anchored into the slab or a strong parapet and the fabric is tensioned tight. Loose fabric is what fails in storms.',
+      },
+    ],
+  },
+  {
+    key: 'blog-petrol-pump-canopy',
+    path: '/blog/petrol-pump-forecourt-canopy-guide',
+    label: 'Petrol Pump Forecourt Canopy Guide',
+    title: 'Petrol Pump Canopy & Forecourt Parking Shade Guide | MTE',
+    description:
+      'Planning a petrol pump forecourt canopy or service station parking shade: clear height for trucks, column positions around dispensers, lighting and drainage.',
+    eyebrow: 'Guide · Commercial shades',
+    h1: 'Petrol Pump Forecourt Canopy and Parking Shade',
+    lead: 'A petrol pump forecourt canopy must give enough clear height for the tallest vehicle that fuels there, keep columns on the dispenser islands rather than in the lanes, and carry lights and drainage safely. Service station parking, tyre shops and car wash bays nearby can be covered with lower cantilever shades. Here is how to plan both.',
+    ogImage: '/images/commercial.jpg',
+    breadcrumbParent: ['/blog', 'Blog'],
+    article: { published: '2026-12-07', updated: '2026-12-07', readMins: 5 },
+    blocks: [
+      {
+        kind: 'section',
+        h2: 'How high should a forecourt canopy be?',
+        paras: [
+          'Height is set by the tallest vehicle. Where only cars and pick-ups fuel, a lower canopy works; where trucks, buses and tankers fuel, plan about 5 m or more of clear height under the lowest part of the frame, lights and signage included.',
+          'Separate diesel lanes for heavy vehicles are often given a taller canopy than the car lanes, so the car side does not look oversized.',
+        ],
+      },
+      {
+        kind: 'section',
+        h2: 'Columns around dispensers and lanes',
+        items: [
+          'Put columns on the dispenser islands, protected by the island kerb, never in a driving lane.',
+          'Keep turning space for trucks entering and leaving; check the swept path on the plan.',
+          'Leave the underground tank area and fill points clear for tanker unloading.',
+          'Keep columns away from air and water points and the shop entrance.',
+        ],
+      },
+      {
+        kind: 'section',
+        h2: 'Approvals and safety',
+        paras: [
+          'Fuel stations follow the safety rules of the oil marketing company and the local authority. Their approved site layout decides where the canopy, islands and tank area go. We design the canopy to the approved layout and provide structural drawings for their review.',
+          'Lighting and wiring near the dispensers must follow the station safety requirements; cables are run in conduit inside or along the frame.',
+        ],
+      },
+      {
+        kind: 'section',
+        h2: 'Rain, wind and drainage',
+        paras: [
+          'A large flat canopy collects a lot of rain. It needs internal or edge gutters with downpipes running down the columns into the forecourt drains, so water does not fall on customers at the dispensers. Large open canopies also catch wind, so foundations and bracing are sized for it.',
+        ],
+      },
+      {
+        kind: 'section',
+        h2: 'Shades for the rest of the station',
+        paras: [
+          'Customer and staff parking, tyre and oil change bays, car wash areas and truck rest areas can use cantilever or double-side tensile shades. International grade PVC fabric is waterproof and heat proof, and the structures carry a warranty of up to 15 years.',
+        ],
+        after: [`We survey and build commercial canopies and parking shades in Lahore, Islamabad and on the GT Road and motorway belt. Call ${company.phone} for a free site survey and written quotation.`],
+      },
+      {
+        kind: 'links',
+        h2: 'Related',
+        links: [
+          ['/blog/car-parking-shades-for-commercial-buildings', 'Parking shades for commercial buildings'],
+          ['/cantilever-car-parking-shades', 'Cantilever car parking shades'],
+          ['/industrial-sheds', 'Industrial and warehouse sheds'],
+          ['/car-parking-shed-size-calculator', 'Parking shed size calculator'],
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: 'Petrol pump canopy kitni oonchi honi chahiye?',
+        answer:
+          'Agar truck, bus ya tanker bhi fuel karte hain to canopy ke sab se neeche wale hissay ke neeche takreeban 5 meter ya us se zyada clear height rakhi jati hai. Sirf cars ke liye kam height kaafi hai.',
+      },
+      {
+        question: 'Where do the canopy columns go?',
+        answer:
+          'On the dispenser islands, protected by the island kerb, so no column stands in a driving lane or the tanker unloading area.',
+      },
+      {
+        question: 'Can you shade parking and car wash bays at a service station?',
+        answer:
+          'Yes. Cantilever or double-side tensile shades suit customer parking, tyre bays and car wash areas around the forecourt.',
+      },
+    ],
+  },
 ];
-

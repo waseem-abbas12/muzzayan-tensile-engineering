@@ -187,11 +187,24 @@ export const TOPICS: TopicDef[] = [
       'Cantilever, pole parking, wall mounted, porch and commercial car parking shades in Lahore, Islamabad, Rawalpindi and Karachi. Heat proof, waterproof fabric.',
     eyebrow: 'Car parking shades',
     h1: 'Car Parking Shades in Pakistan',
-    lead: `${company.name} designs, fabricates and installs car parking shades for homes, offices, plazas, hospitals and government buildings across Pakistan — from single-car porch shades to multi-bay cantilever canopies.`,
+    lead: `A car parking shade (also called a car parking shed) is a steel frame covered with tensioned PVC fabric that keeps sun, rain and dust off parked cars. For homes it is usually a wall-mounted or cantilever shade over 1 to 3 cars; for offices, plazas and hospitals it is a long cantilever or double-side run. ${company.name} designs, fabricates and installs car parking shades across Pakistan — from single-car porch shades to multi-bay cantilever canopies.`,
     ogImage: '/images/project_cantilever_parking.jpg',
     solutionSlug: 'cantilever',
     blocks: [
       { kind: 'links', h2: 'Car parking shades by city', links: [...cityLinks('car-parking-shades', ['lahore', 'islamabad', 'rawalpindi', 'karachi'], 'Car parking shades'), ['/car-parking-shades-dha-lahore', 'Car parking shades in DHA Lahore']] },
+      {
+        kind: 'section',
+        h2: 'Parking shades for homes, offices and plazas',
+        paras: [
+          'Homes: a wall-mounted or cantilever parking shade over the driveway, about 2.6 to 2.8 m wide per car and 5 to 5.5 m deep, with no posts in front of the gate. Use our free parking shed size calculator to estimate size and columns for your number of cars.',
+          'Offices, plazas and hospitals: long cantilever runs along a boundary, or double-side frames with one central column line, so drive aisles stay clear. Apartment blocks and society car parks follow the same idea with numbered bays and committee approval.',
+        ],
+        items: [
+          'Fabric we use: international grade PVC fabric, waterproof and heat proof.',
+          'Structural warranty: up to 15 years.',
+          'Free site survey and written quotation before any work starts.',
+        ],
+      },
       { kind: 'solution', slug: 'cantilever', h2: 'Cantilever car parking shades' },
       { kind: 'cityPrices', h2: 'Fabric options', cities: ['lahore'] },
       {
@@ -199,9 +212,16 @@ export const TOPICS: TopicDef[] = [
         h2: 'Parking shade projects',
         items: projectCards((p) => /parking|driveway|cantilever/i.test(p.title)),
       },
-      { kind: 'links', h2: 'Guides', links: [['/car-parking-shade-price', 'What decides the price'], ['/cantilever-car-parking-shades', 'Cantilever vs 4-post shades'], ['/engineering', 'PVC vs PVDF vs HDPE fabric']] },
+      { kind: 'links', h2: 'Guides', links: [['/car-parking-shed-size-calculator', 'Parking shed size calculator'], ['/blog/car-parking-shade-size-guide', 'Car parking shade size guide'], ['/blog/apartment-society-parking-shade-guide', 'Shades for apartment and society parking'], ['/blog/car-showroom-parking-shade-guide', 'Shades for car showrooms'], ['/projects', 'Our projects'], ['/car-parking-shade-price', 'What decides the price'], ['/cantilever-car-parking-shades', 'Cantilever vs 4-post shades'], ['/engineering', 'PVC vs PVDF vs HDPE fabric']] },
     ],
-    faqs: pick([faqByQ(PRICE_FAQ), faqByQ(CANTI_FAQ), faqByQ(FABRIC_FAQ)]),
+    faqs: [
+      ...pick([faqByQ(PRICE_FAQ), faqByQ(CANTI_FAQ), faqByQ(FABRIC_FAQ)]),
+      {
+        question: 'What size parking shade do I need?',
+        answer:
+          'Allow about 2.6 to 2.8 m of width per car and 5 to 5.5 m of depth, so one car needs roughly 2.8 x 5.5 m and two cars about 5.5 x 5.5 m. The free size calculator gives a quick estimate; the final size is fixed at the site survey.',
+      },
+    ],
   },
   {
     key: 'tensile-structures',
@@ -402,12 +422,12 @@ export const MORE_TOPICS: TopicDef[] = [
     key: 'pvc-fabric-shades',
     path: '/pvc-fabric-shades',
     label: 'PVC Fabric Shades',
-    title: 'PVC Fabric Shades & PVC Tensile Sheds in Lahore & Islamabad | MTE',
+    title: 'PVC Fabric Shades & PVC Tensile Sheds | Lahore, Islamabad',
     description:
       'PVC tensile fabric shades and sheds for car parking, porches, schools, mosques and plazas in Lahore and Islamabad. Heat proof, waterproof, own workshops.',
     eyebrow: 'PVC tensile fabric',
     h1: 'PVC Fabric Shades and PVC Tensile Sheds',
-    lead: `A PVC fabric shade is a coated polyester fabric stretched over a steel frame. It is waterproof, reflects most of the sun’s heat and stays quiet in rain, which is why it is the most popular choice for car parking sheds, porches and courtyards in Pakistan. ${company.name} fabricates PVC tensile sheds at its own workshops in Lahore (Ferozepur Road) and Islamabad (G-12/4) and installs them across Pakistan.`,
+    lead: `A PVC fabric shade is PVC tensile fabric — a coated polyester fabric — stretched over a steel frame. It is waterproof, reflects most of the sun’s heat and stays quiet in rain, which is why it is the most popular choice for car parking sheds, porches and courtyards in Pakistan. ${company.name} fabricates PVC tensile sheds at its own workshops in Lahore (Ferozepur Road) and Islamabad (G-12/4) and installs them across Pakistan.`,
     ogImage: '/images/detail.jpg',
     solutionSlug: 'cantilever',
     breadcrumbParent: ['/tensile-structures', 'Tensile Structures'],
@@ -456,6 +476,14 @@ export const MORE_TOPICS: TopicDef[] = [
       },
       {
         kind: 'section',
+        h2: 'PVC tensile fabric vs “PVC sheet”: same thing?',
+        paras: [
+          'Many buyers ask for a “PVC sheet” or “tarpal” shade. In tensile work this usually means PVC tensile fabric: a flexible woven polyester base coated with PVC, cut to pattern, welded and stretched tight on steel. It is different from a rigid plastic sheet or a cheap loose tarpaulin, which sag, flap in wind and collect water.',
+          'If a quotation only says “PVC sheet”, ask whether it is coated tensile fabric, how the seams are joined (welded is best) and how the edges are tensioned to the frame.',
+        ],
+      },
+      {
+        kind: 'section',
         h2: 'How to check PVC fabric quality',
         items: [
           'Ask for the fabric brand and grade in writing, not just “PVC”.',
@@ -476,6 +504,9 @@ export const MORE_TOPICS: TopicDef[] = [
           ['/blog/pvc-vs-pvdf-vs-hdpe-tensile-fabric', 'PVC vs PVDF vs HDPE fabric'],
           ['/blog/tensile-shade-maintenance-guide', 'How to clean PVC fabric'],
           ['/blog/pvc-tensile-shade-explained', 'What a PVC tensile shade should include'],
+          ['/blog/tensile-shed-kya-hai-urdu', 'Tensile shed kya hai (Urdu)'],
+          ['/blog/apartment-society-parking-shade-guide', 'PVC shades for apartment and society parking'],
+          ['/blog/rooftop-water-tank-solar-inverter-shade', 'Rooftop water tank and inverter shade'],
         ],
       },
     ],
@@ -493,6 +524,11 @@ export const MORE_TOPICS: TopicDef[] = [
         question: 'Do you make PVC tensile sheds in Lahore and Islamabad?',
         answer:
           'Yes. We fabricate at our own workshops in Lahore (Salman Park, Ashiana Road, Ferozepur Road) and Islamabad (G-12/4, near Suzuki Stop) and install across Pakistan.',
+      },
+      {
+        question: 'Is PVC tensile sheet the same as PVC fabric?',
+        answer:
+          'Usually yes. What people call a “PVC sheet” in shades is PVC tensile fabric: a coated polyester fabric that is welded and stretched tight on a steel frame, not a rigid plastic sheet or loose tarpaulin.',
       },
       {
         question: 'PVC fabric aur HDPE mein kya farq hai?',

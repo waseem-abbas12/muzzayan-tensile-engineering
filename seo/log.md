@@ -43,3 +43,5 @@
 2026-12-07: https://www.muzzayantensileengineering.com/blog/petrol-pump-forecourt-canopy-guide
 2026-12-07: refreshed: https://www.muzzayantensileengineering.com/car-parking-shades (parking shade lead, homes/offices/plazas H2, fabric facts, size FAQ)
 2026-12-07: refreshed: https://www.muzzayantensileengineering.com/pvc-fabric-shades (PVC tensile fabric vs sheet H2 + FAQ, title 57 chars)
+2026-12-07: refreshed: https://www.muzzayantensileengineering.com/tensile-structures (answer-first lead, fabric structures H2, links)
+2026-12-07: refreshed: https://www.muzzayantensileengineering.com/pvc-fabric-shades (PVC tensile fabric sheet H2 + FAQ)

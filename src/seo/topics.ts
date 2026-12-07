@@ -67,6 +67,21 @@ export const TOPICS: TopicDef[] = [
     solutionSlug: 'cantilever',
     blocks: [
       {
+        kind: 'compare',
+        h2: 'Parking shed sizes by number of cars',
+        headers: ['Cars', 'Sedan bays (width x depth)', 'SUV bays (width x depth)', 'Covered area (sq ft, sedan / SUV)'],
+        rows: [
+          ['1 car', '2.6 x 5.5 m', '2.8 x 5.8 m', 'about 154 / 175'],
+          ['2 cars', '5.2 x 5.5 m', '5.6 x 5.8 m', 'about 308 / 350'],
+          ['3 cars', '7.8 x 5.5 m', '8.4 x 5.8 m', 'about 462 / 524'],
+        ],
+      },
+      {
+        kind: 'links',
+        h2: 'Plan your size first',
+        links: [['/car-parking-shed-size-calculator', 'Car parking shed size calculator'], ['/blog/car-parking-shade-size-guide', 'Car parking shade size guide']],
+      },
+      {
         kind: 'bullets',
         h2: 'What changes the price',
         items: [
@@ -100,7 +115,17 @@ export const TOPICS: TopicDef[] = [
         links: cityLinks('car-parking-shades', ['lahore', 'islamabad', 'rawalpindi', 'karachi'], 'Car parking shades'),
       },
     ],
-    faqs: pick([faqByQ(PRICE_FAQ), faqByQ(AFFECTS_FAQ), lahoreCostFaq, faqByQ(FABRIC_FAQ)]),
+    faqs: [
+      ...pick([faqByQ(PRICE_FAQ), faqByQ(AFFECTS_FAQ), lahoreCostFaq, faqByQ(FABRIC_FAQ)]),
+      {
+        question: 'What decides a parking shed price in Pakistan?',
+        answer: 'The number of car bays and the span, the fabric grade, the steel sections and foundations, and how easy the site is to work on. We do not quote by phone: a free site survey comes first, then a written quotation.',
+      },
+      {
+        question: 'What does the written quotation from MTE include?',
+        answer: 'It lists the covered area, the fabric grade, the steel specification and the scope of work, so you can compare it line by line with other quotations.',
+      },
+    ],
   },
   {
     key: 'cantilever-car-parking-shades',
@@ -337,12 +362,33 @@ export const MORE_TOPICS: TopicDef[] = [
     solutionSlug: 'cantilever',
     breadcrumbParent: ['/car-parking-shades', 'Car Parking Shades'],
     blocks: [
+      {
+        kind: 'section',
+        h2: 'Car parking shade for home: which design fits your plot',
+        items: [
+          'Narrow driveway or small plot: a wall-mounted shade keeps the driveway clear.',
+          'Wide frontage or larger plot: a cantilever or post-supported porch gives a clean look and free access.',
+          'Two cars side by side: allow about 5.2 to 5.6 m of width and keep columns away from the gate swing.',
+          'Not sure of your size? Use the free calculator, or read the porch design guide.',
+        ],
+      },
+      {
+        kind: 'links',
+        h2: 'Plan your porch',
+        links: [['/car-parking-shed-size-calculator', 'Car parking shed size calculator'], ['/blog/car-porch-shade-designs', 'Car porch shade designs']],
+      },
       { kind: 'cityPrices', h2: 'Fabric options for car porches', intro: 'HDPE is the usual choice for a budget porch; PVC and PVDF are fully waterproof.', cities: ['lahore'] },
       { kind: 'solution', slug: 'cantilever', h2: 'Cantilever porch shade specifications' },
       { kind: 'projects', h2: 'Residential porch and driveway work', items: projectCards((p) => p.type === 'Residential' && /driveway|villa|porch/i.test(p.title)) },
       { kind: 'links', h2: 'Related', links: [['/cantilever-car-parking-shades', 'Cantilever car parking shades'], ['/car-parking-shade-price', 'Car parking shade cost guide'], ['/car-parking-shades-dha-lahore', 'Car parking shades in DHA Lahore'], ['/car-parking-shades-bahria-town', 'Car parking shades in Bahria Town']] },
     ],
-    faqs: pick([lahoreCostFaq, rwp2CarFaq, faqByQ(HDPE_PVC_FAQ), faqByQ(CANTI_FAQ)]),
+    faqs: [
+      ...pick([lahoreCostFaq, rwp2CarFaq, faqByQ(HDPE_PVC_FAQ), faqByQ(CANTI_FAQ)]),
+      {
+        question: 'Which car parking shade is best for a home?',
+        answer: 'Wall-mounted suits narrow driveways, while cantilever or post-supported porches suit wider frontages. Our engineers check the wall, gate and driveway width at the free site survey before recommending one.',
+      },
+    ],
   },
   {
     key: 'car-parking-shades-bahria-town',

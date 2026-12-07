@@ -482,6 +482,17 @@ export const GUIDES: Record<string, PageGuideDef> = {
         ],
       },
       {
+        h2: 'Tensile fabric vs polycarbonate vs steel sheet in Islamabad',
+        bullets: [
+          'Tensile PVC or PVDF fabric: light, reflects much of the sun’s heat, quiet in rain, and sheds hail when it is tensioned and sloped correctly. It needs occasional cleaning and a re-tension check.',
+          'Polycarbonate sheet: lets daylight through, but thin sheets can crack under large hail and clear sheets can get hot in direct sun.',
+          'Steel sheet (GI or PPGI): strong and long lasting, but heats up in summer, is loud in rain and hail, and needs a heavier frame and foundation.',
+        ],
+        paras: [
+          'For car parking, porches and courtyards where you want shade without heat or noise, fabric usually fits best; for a fully closed roof, steel is common. Our engineers recommend one after the free site survey.',
+        ],
+      },
+      {
         h2: 'Mosque, school and cafe shades in the capital',
         paras: [
           'Islamabad mosques and schools often need shade that also keeps out rain, so we usually recommend coated PVC with good slope. For cafes and restaurant terraces in F-6, F-7 and the Blue Area, hyper and pyramid shapes give a modern look that suits the city’s architecture.',

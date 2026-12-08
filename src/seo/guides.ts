@@ -325,6 +325,27 @@ export const GUIDES: Record<string, PageGuideDef> = {
         ],
       },
       {
+        h2: 'What to have ready before the site survey in Lahore',
+        paras: [
+          'A survey goes faster and the quotation is more accurate when the engineer knows how the shed will be used. If you have these details ready, share them on the first visit:',
+        ],
+        bullets: [
+          'Plot size and the exact area to cover, with any boundary walls, existing columns or old foundations marked.',
+          'Machine layout and the clear span you need without columns, so production lines and forklift aisles are not blocked.',
+          'Overhead crane capacity and hook height, if a crane is planned now or later, because it changes the columns and runway beams.',
+          'Truck and container access: the tallest vehicle that must enter, door widths and where loading will happen.',
+          'Racking or stacking height for warehouses, which sets the eave height.',
+          'Heat and ventilation needs for Lahore summers: ridge vents, turbo ventilators, skylights or insulated sandwich panels.',
+          'Any estate or authority approval you need, so drawings can be prepared in the right format.',
+          'Plans to extend later, so the end frames can be designed to take a future bay.',
+        ],
+        links: [
+          { label: 'Iron (pipe) shed vs engineered steel structure', href: '/blog/iron-shed-vs-steel-structure' },
+          { label: 'Motorcycle parking shed for factories and offices', href: '/blog/motorcycle-parking-shed-guide' },
+          { label: 'Extending an existing factory shed', href: '/blog/extend-existing-factory-shed' },
+        ],
+      },
+      {
         h2: 'How a shed project runs',
         bullets: [
           'Free site survey and discussion of your process, machines and stock.',
@@ -343,6 +364,11 @@ export const GUIDES: Record<string, PageGuideDef> = {
         question: 'Do you build PEB steel buildings in Lahore?',
         answer:
           'Yes. We design and fabricate pre-engineered steel buildings for factories, warehouses and cold stores in Lahore and across Punjab, with fabrication at our Ferozepur Road workshop.',
+      },
+      {
+        question: 'Survey se pehle factory shed ke liye kya maloomat tayyar rakhein?',
+        answer:
+          'Plot ka size, machines ka layout, kitna span bina column ke chahiye, crane ho to us ki capacity, sab se oonchi truck ki height aur aage extension ka plan. In se engineer sahi design aur likhit quotation de sakta hai.',
       },
     ],
   },
@@ -643,6 +669,8 @@ export const GUIDES: Record<string, PageGuideDef> = {
           { label: 'Cantilever shades in Lahore', href: '/car-parking-shades-lahore' },
           { label: 'Cantilever shades in Islamabad', href: '/car-parking-shades-islamabad' },
           { label: 'Car shade foundation design', href: '/blog/car-shade-foundation-guide' },
+          { label: 'Petrol pump forecourt canopies', href: '/blog/petrol-pump-forecourt-canopy-guide' },
+          { label: 'Shop front awnings and shades', href: '/blog/shop-front-awning-shade-guide' },
         ],
       },
     ],

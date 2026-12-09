@@ -17,7 +17,7 @@ export const ARTICLES: TopicDef[] = [
     key: 'blog-designs',
     path: '/blog/car-parking-shade-designs-pakistan',
     label: 'Car Parking Shade Designs',
-    title: 'Car Parking Shade Designs in Pakistan: 7 Types Explained | MTE',
+    title: 'Car Parking Shade Designs: 7 Types with Photos | MTE',
     description:
       'Cantilever, double cantilever, butterfly, pyramid, conical, wall-mounted and 4-post car parking shades — how each works, where it fits and what it costs.',
     eyebrow: 'Guide · Designs',
@@ -1019,7 +1019,7 @@ export const ARTICLES: TopicDef[] = [
     key: 'blog-porch-designs',
     path: '/blog/car-porch-shade-designs',
     label: 'Car Porch Shade Designs',
-    title: 'Car Porch Shade Designs for Pakistani Homes (DHA, Bahria) | MTE',
+    title: 'Car Porch Shade Designs for Homes: 6 Styles | MTE',
     description:
       'Car porch shade designs for Pakistani houses: wall mounted, cantilever, arch, sail and pyramid styles, matched to the elevation, colours and DHA/Bahria rules.',
     eyebrow: 'Guide · Car porch shades',

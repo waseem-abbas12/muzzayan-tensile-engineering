@@ -1019,7 +1019,7 @@ export const ARTICLES: TopicDef[] = [
     key: 'blog-porch-designs',
     path: '/blog/car-porch-shade-designs',
     label: 'Car Porch Shade Designs',
-    title: 'Car Porch Shade Designs for Homes: 6 Styles | MTE',
+    title: 'Car Porch Shade Designs for Homes: 5 Styles | MTE',
     description:
       'Car porch shade designs for Pakistani houses: wall mounted, cantilever, arch, sail and pyramid styles, matched to the elevation, colours and DHA/Bahria rules.',
     eyebrow: 'Guide · Car porch shades',

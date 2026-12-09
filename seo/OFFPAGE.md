@@ -38,8 +38,8 @@ NAP (copy exactly):
 | 21 | Muzzayan own Blogger blog | LIVE https://muzzayan-tensile-shades.blogspot.com/ (created 2026-12-07; blog id 2348447535223639262; post 1: parking shed sizes) | 1 original article/week via Chrome (Google signed in) | Claude (Chrome) |
 | 22 | Medium article | LIVE https://medium.com/@waseem000094/car-parking-shades-in-lahore-what-to-check-before-you-build-one-655b7ea8b5ef (2026-12-07, posted under Waseem's personal Medium profile) | next article only after a new unique draft | Claude (Chrome) |
 | 23 | Jamal's Yellow Pages (jamals.com) | TODO (site wapis live 2026-12-09; free 'Seller' account chahiye: https://www.jamals.com/register) | free company profile only, paid package nahi | Claude (browser) |
-| 24 | b2bpakistan.com | NEEDS WASEEM: https://www.b2bpakistan.com/ (Cloudflare human-check khud pass karein, phir Claude free company listing bharega) (2026-12-09) | free company listing | Claude (browser) |
-| 25 | findpk.com | NEEDS WASEEM: https://findpk.com/login (free member account zaroori hai: 'Continue with Google' se khud sign in/sign up karein, phir Claude MTE ki free Yellow Pages listing bharega) (2026-12-09) | free listing | Claude (browser) |
+| 24 | b2bpakistan.com | SKIP (paid plan only; 2026-12-09) | - | free company listing | Claude (browser) |
+| 25 | findpk.com | WASEEM SAYS DONE 2026-12-09 (sign-in khud kiya; Claude ki browser mein login nahi mila, next run mein verify karega) - previous note: NEEDS WASEEM: https://findpk.com/login (free member account zaroori hai: 'Continue with Google' se khud sign in/sign up karein, phir Claude MTE ki free Yellow Pages listing bharega) (2026-12-09) | free listing | Claude (browser) |
 | 26 | Houzz free pro profile | TODO | free basic profile with project photos (no paid trial) | Claude (browser) |
 | 27 | Source of Sources / Qwoted (expert quotes) | TODO | Engr. Shaukat Rauf expert profile; answer relevant journalist requests on shade/heat/construction | Waseem login, then Claude |
 | 28 | Client & partner mentions | TODO | ask real clients (schools, plazas, societies, architects) for a project mention with link; no link swaps | Waseem login, then Claude |

@@ -434,7 +434,7 @@ export const GUIDES: Record<string, PageGuideDef> = {
       {
         h2: 'Choosing the right fabric',
         paras: [
-          'For most Lahore projects we recommend a coated PVC or PVDF membrane: heat proof, waterproof and designed for up to 20 years. HDPE shade cloth is a lighter, breathable option for play areas and nurseries, but it is not waterproof. We show you samples during the survey.',
+          'For most Lahore projects we recommend a coated PVC or PVDF membrane: heat proof and waterproof, on a steel frame backed by our structural warranty of up to 15 years. HDPE shade cloth is a lighter, breathable option for play areas and nurseries, but it is not waterproof. We show you samples during the survey.',
         ],
         links: [
           { label: 'PVC fabric shades', href: '/pvc-fabric-shades' },
@@ -473,8 +473,32 @@ export const GUIDES: Record<string, PageGuideDef> = {
           { label: 'Dome, hyper and pyramid shapes explained', href: '/blog/tensile-shapes-explained' },
         ],
       },
+      {
+        h2: 'Which tensile shade shape suits your Lahore site?',
+        paras: [
+          'The shape is not only about looks: it decides where rain runs off, how much height the hot air gets and where the columns stand. These are the shapes we build most in Lahore and the places each one fits best. We sketch the chosen shape on your site plan at the free survey, so you can see the column positions and water points before anything is fabricated.',
+        ],
+        bullets: [
+          'Hyper (twisted 4-point) shade: two high and two low corners, so rain runs to the low corners. Suits car porches, small courtyards, shop fronts and café seating.',
+          'Cone shade: fabric pulled up to a central ring or mast, giving a high centre where hot air can escape. Suits school courtyards, mosque sahn areas and large lawns.',
+          'Pyramid shade: four sides rising to one point, neat and symmetrical. Suits plaza entrances, food courts and rooftop seating.',
+          'Barrel-vault shade: curved arches in a long run. Suits walkways, corridors between buildings and long rows of parking.',
+          'Cantilever shade: columns at the back only, so nothing stands in front. Suits driveways, plaza parking and rooftops where the front edge must stay open.',
+          'Shade sails (triangles): lighter panels fixed to walls or posts. Suit swimming pools, play areas and small rooftop corners; HDPE cloth breathes, PVC keeps the area dry.',
+        ],
+        links: [
+          { label: 'Shade for a rooftop water tank and inverter', href: '/blog/rooftop-water-tank-solar-inverter-shade' },
+          { label: 'Shop front awning shade guide', href: '/blog/shop-front-awning-shade-guide' },
+          { label: 'Apartment and society parking shades', href: '/blog/apartment-society-parking-shade-guide' },
+        ],
+      },
     ],
     faqs: [
+      {
+        question: 'Lahore mein ghar ke courtyard ya chhat ke liye kaun si tensile shade shape behtar hai?',
+        answer:
+          'Chhote courtyard, porch ya chhat ke kone ke liye hyper (twisted) shape aksar behtar rehti hai, kyunke barish ka pani do neeche wale konon se nikal jata hai aur kam columns lagte hain. Bari jagah, jaise school ya masjid ke sahn, ke liye cone shape achhi hai kyunke beech mein oonchai zyada hoti hai aur garam hawa nikal jati hai. Hamare engineer free site survey par aap ki jagah dekh kar shape aur columns ki jagah batate hain.',
+      },
       {
         question: 'Do you make tensile shades in Lahore?',
         answer:

@@ -49,3 +49,4 @@
 2026-12-07: refreshed: https://www.muzzayantensileengineering.com/car-parking-shade-price (sizes by cars table, 2 FAQs)
 2026-12-07: refreshed: https://www.muzzayantensileengineering.com/car-porch-shades (home design by plot section, FAQ)
 2026-12-08: refreshed: https://www.muzzayantensileengineering.com/industrial-sheds-lahore (sprint day 2: 'what to have ready before the survey' H2, Roman Urdu FAQ, links to iron-shed + motorcycle shed guides); audit (Tue): links into /blog/petrol-pump-forecourt-canopy-guide + /blog/shop-front-awning-shade-guide from /cantilever-car-parking-shades
+2026-12-09: refreshed: https://www.muzzayantensileengineering.com/tensile-structures-lahore (sprint day 3: 'Which tensile shade shape suits your Lahore site?' H2, Roman Urdu shape FAQ, links to rooftop tank, shop front awning + society parking guides; fabric lifespan claim -> structural warranty); audit (Wed): service-city 'how long does it take' FAQ now answers in first sentence

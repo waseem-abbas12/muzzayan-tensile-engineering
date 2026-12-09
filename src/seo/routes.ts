@@ -507,7 +507,7 @@ export function serviceCityFaqs(serviceKey: string, cityKey: string) {
     },
     {
       question: `How long does a ${def.name.toLowerCase().replace(/s$/, '')} project take in ${c.name}?`,
-      answer: `It depends on size. After the free survey, design and approval drawings take a few days; fabrication is done in our own workshop and on-site erection follows. We confirm a written timeline with the quotation.`,
+      answer: `The timeline depends on the size of the project, and we confirm it in writing with the quotation. After the free survey, design and approval drawings take a few days; fabrication is done in our own workshop and on-site erection follows. We confirm a written timeline with the quotation.`,
     },
   ];
   if (def.key === 'tensile-structures') {

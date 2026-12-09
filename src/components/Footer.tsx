@@ -139,6 +139,8 @@ export const Footer: React.FC<FooterProps> = ({ setActivePage, openSurveyModal }
                 ['/padel-court-shades', 'Padel Court Shades'],
                 ['/pvc-fabric-shades', 'PVC Fabric Shades'],
                 ['/blog', 'Guides & Blog'],
+                ['/contact', 'Free Site Survey & Quote'],
+                ['/about', 'About Muzzayan Tensile Engineering'],
               ].map(([href, label]) => (
                 <li key={href}>
                   <a

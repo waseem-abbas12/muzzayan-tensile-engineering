@@ -26,3 +26,9 @@ Branch → commit (git -c user.name="Waseem Abbas" -c user.email="waseem-abbas12
 - 2026-12-06 SEO Rank Fixer scan (site id ef808026-a911-4c66-9654-28f928e05e5f): SEO 83 / AEO 87 / GEO 97; only medium issue (titles >60) fixed. AI crawlers allowed, llms.txt OK.
 - 2026-12-05 live check: not in top 10 for 8 tracked Lahore/Islamabad keywords; GSC avg position ~15.9. Referring domains: 0 (main gap). Plan: citations, profiles, reviews, earned links (calculator).
 - Off-page tracker: seo/OFFPAGE.md (statuses NEEDS WASEEM = owner action).
+
+## GSC analysis 2026-12-08 (28 days to 12-07)
+- MTE: 8 clicks / 631 impr. Pages at pos 7-11 with ~0 CTR: home (100 impr), /blog/car-parking-shade-designs-pakistan (95), /pvc-fabric-shades (74, pos 16), /blog/car-porch-shade-designs (54). Query demand: "car parking shade" (20 impr, pos 10.9), "car parking shades price in pakistan" (18, pos 13.8 -> /car-parking-shade-price), cantilever/car porch/car shade design terms.
+- Diagnosis: page-1 edge + weak snippets (CTR 1-3%) + 0 backlinks. Fix order: CTR titles/descriptions, then links/reviews. No prices (answer "what decides cost" instead).
+- Done 12-08: MTE 2 design-guide titles shortened/benefit-led.
+- Next: /pvc-fabric-shades (pos 16) add section; /car-parking-shades-islamabad (pos 19); price page answer-first lead. Re-check 7 days after Dec core update ends.

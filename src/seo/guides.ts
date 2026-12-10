@@ -160,7 +160,7 @@ export const GUIDES: Record<string, PageGuideDef> = {
         h2: 'Built for Islamabad weather: rain, hail and Margalla wind',
         paras: [
           'Islamabad gets heavier rain than Lahore and occasional spring hail, and gusts come down off the Margalla Hills. We give the fabric a proper slope and higher tension so water and hail slide off instead of collecting, and size the frame and anchors for wind.',
-          'The fabric is international grade, heat proof and waterproof, and designed for up to 20 years of service. Unlike fiberglass sheet, it does not crack in winter cold or under hail.',
+          'The fabric is international grade, heat proof and waterproof, and the structure carries a structural warranty of up to 15 years. Unlike fiberglass sheet, it does not crack in winter cold or under hail.',
         ],
         links: [{ label: 'Can tensile shades survive storms?', href: '/blog/can-tensile-shades-survive-storms' }],
       },
@@ -172,6 +172,24 @@ export const GUIDES: Record<string, PageGuideDef> = {
           'DHA Islamabad and Bahria Town: porch and cantilever designs drawn to suit society rules.',
           'Gulberg Greens, Chak Shahzad and Park Road farmhouses: pole parking sheds for several cars, tractors and SUVs.',
           'Blue Area offices, I-9 and I-10 industrial units: multi-bay parking and loading-area shades.',
+        ],
+      },
+      {
+        h2: 'Car parking sheds for plazas and offices in Islamabad',
+        paras: [
+          'For plazas, offices, hospitals and schools in Blue Area, I-8, I-9, I-10 and along the Expressway, the usual choice is a row of bays on one line of columns. A double cantilever puts the columns in the middle so cars park on both sides with no front posts to hit, and a multi-bay 4-post shed suits long open parking where posts are not a problem.',
+          'We plan the bays from your parking layout: number of cars, driving aisle, entry and exit, light poles and drains. The low edge of each bay falls towards a drain so monsoon water does not run into the aisle. Work can be done in stages so part of the parking stays open, and the survey and fabrication run from our Islamabad workshop near Suzuki Stop, G-12/4.',
+        ],
+        bullets: [
+          'Double cantilever: columns on the centre line, cars on both sides.',
+          'Single cantilever along a boundary wall: one row of cars, open front.',
+          'Multi-bay 4-post shed: long rows in open parking lots.',
+          'Society and apartment parking: shared bays planned with the management.',
+        ],
+        links: [
+          { label: 'Parking shades for offices and plazas in Islamabad', href: '/blog/commercial-parking-shades-islamabad' },
+          { label: 'Apartment and society parking shade guide', href: '/blog/apartment-society-parking-shade-guide' },
+          { label: 'Car parking shed size calculator', href: '/car-parking-shed-size-calculator' },
         ],
       },
       {
@@ -245,6 +263,11 @@ export const GUIDES: Record<string, PageGuideDef> = {
         question: 'Kya car parking shade Islamabad ki barish aur olay (hail) bardasht kar leta hai?',
         answer:
           'Ji haan. Fabric ko sahi dhalwan aur zyada tension ke saath lagaya jata hai taake pani aur olay ruk na sakein, aur fabric waterproof hai. Fiberglass ki tarah olon se toot ta nahi.',
+      },
+      {
+        question: 'Office ya plaza ki parking ke liye kaun sa shed behtar hai?',
+        answer:
+          'Agar parking dono taraf ho to double cantilever shed behtar hai, kyun ke columns beech mein aate hain aur aage koi pole nahi hota. Khuli lambi parking ke liye multi-bay 4-post shed theek rehta hai. Free site survey mein cars, aisle aur drain dekh kar layout aur written quotation di jati hai.',
       },
       {
         question: 'Do you install car shades in Rawalpindi too?',

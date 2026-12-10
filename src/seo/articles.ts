@@ -1763,7 +1763,7 @@ export const ARTICLES: TopicDef[] = [
         kind: 'links',
         h2: 'Related',
         links: [
-          ['/car-parking-shades-islamabad', 'Car parking shades in Islamabad'],
+          ['/car-parking-shades-islamabad', 'Car parking sheds in Islamabad'],
           ['/blog/can-tensile-shades-survive-storms', 'Can tensile shades survive storms?'],
           ['/blog/tensile-shade-maintenance-guide', 'Tensile shade maintenance guide'],
           ['/car-parking-shades-rawalpindi', 'Car parking shades in Rawalpindi'],

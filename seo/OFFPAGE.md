@@ -66,3 +66,14 @@ Ready-to-paste articles are in seo/offpage/. Each is unique: do not paste the we
 
 ## C. Reviews (biggest GBP lever)
 - After every finished project, send the client the GBP review link and ask for an honest review. Never write reviews yourself.
+
+## Directories 2026-12-10 (owner present; humans did sign-in/CAPTCHA)
+| Site | Status |
+|---|---|
+| Expat.com (Lahore, Housing & building contractors) | SUBMITTED 12-10, needs email verify (muzzayantensileengineering@gmail.com). Islamabad entry not yet. Free plan only, premium declined |
+| Bing Places | Verified, publish pending (ETA 7-12 days from sync) |
+| Foursquare (Lahore) | Submitted by owner 12-10 (reCAPTCHA by owner) |
+| UrduPoint business directory | Cloudflare/bot check blocks automation; owner submits form by hand (Lahore + Islamabad). Text in chat |
+| Pinterest | 3 pins live (12-08) |
+| Hotfrog | owner says listed; unverified, low value (no PK domain) |
+| Bizpages, Pakistani Yellow Pages | not loading from automation browser; skipped |

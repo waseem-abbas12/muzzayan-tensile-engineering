@@ -25,7 +25,7 @@ NAP (copy exactly):
 | 8 | Hotfrog | NEEDS WASEEM: https://www.hotfrog.com/add-business (ALTCHA human-check khud pass karein, phir Claude listing bharega) (2026-12-06) | retry | Claude (browser) |
 | 9 | Bizpages | NEEDS WASEEM: https://bizpages.org/cgi-bin/login.cgi?par=login (Google se khud sign in karein; sirf free listing, paid nahi) (2026-12-06) | retry | Claude (browser) |
 | 10 | Facebook Page | NEEDS WASEEM: https://www.facebook.com/pages/?category=your_pages (signed-in FB account sirf 'Humayl Consultants' page manage karta hai; MTE page ka admin access dein ya MTE page khud banayein, phir Claude About bharega) (2026-12-07) | complete About: NAP + website + 24h | Waseem/Claude |
-| 11 | LinkedIn Company Page | TODO | create page with NAP + website | Waseem login |
+| 11 | LinkedIn Company Page | SKIP (owner 2026-12-10: no LinkedIn page, no LinkedIn posts, do not retry) | - | - |
 | 12 | YouTube channel | TODO | upload short project clips with keyword titles | Waseem |
 | 13 | Pinterest business | LIVE: https://www.pinterest.com/muzzayantensileengineering/ (signed in in Chrome; board 'Tensile Shades & Car Parking Shades'; 2026-12-07: https://www.pinterest.com/pin/225743000071216237/ -> /car-parking-shades, https://www.pinterest.com/pin/225743000071216264/ -> /industrial-sheds) | 2 pins/day with real site photos; 2026-12-08: Radio Pakistan pin (-> /cantilever-car-parking-shades) DRAFT saved in Pin drafts, not published (computer/Chrome went offline mid-run) - publish it first next run; next: hero.jpg -> /tensile-structures, project_factory_canopy.jpg, walkway.jpg; 2026-12-09: Chrome offline aur built-in browser mein Pinterest signed out, koi pin nahi hua - draft abhi bhi pending | Claude (Chrome) |
 | 14 | OLX ads (Lahore + Islamabad) | TODO | ads use real photos + website in text where allowed | Waseem |
@@ -60,7 +60,7 @@ Ready-to-paste articles are in seo/offpage/. Each is unique: do not paste the we
 | Platform | File | Status |
 |----------|------|--------|
 | Medium | offpage/medium-car-parking-shades-lahore.md | LIVE 2026-12-07 |
-| LinkedIn article | offpage/linkedin-tensile-shades-islamabad.md | LIVE 2026-12-07: https://www.linkedin.com/pulse/tensile-shade-structures-islamabad-rawalpindi-engineers-waseem-abbas-ynmuf/ (on Waseem's profile) |
+| LinkedIn article (owner 2026-12-10: no more LinkedIn posts) | offpage/linkedin-tensile-shades-islamabad.md | LIVE 2026-12-07: https://www.linkedin.com/pulse/tensile-shade-structures-islamabad-rawalpindi-engineers-waseem-abbas-ynmuf/ (on Waseem's profile) |
 | Google Sites (free mini-site) | offpage/google-sites-industrial-sheds.md | LIVE https://sites.google.com/view/industrial-sheds-and-tensile-s (2026-12-07, single page; add photos later) |
 | Quora answers (5) | offpage/quora-answers.md | READY to post |
 

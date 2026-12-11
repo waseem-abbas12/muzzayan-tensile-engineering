@@ -302,6 +302,92 @@ export const GUIDES: Record<string, PageGuideDef> = {
     ],
   },
 
+  '/car-parking-shades-karachi': {
+    sections: [
+      {
+        h2: 'What salt air and humidity do to a parking shed',
+        paras: [
+          'Near the sea the air carries fine salt and a lot of moisture. On a car parking shed the damage starts at the steel: salt settles on the frame, damp keeps it wet overnight, and any scratch or weak spot in the coating becomes the first place rust appears. The fabric itself is not what rusts, so a shed in a coastal city is mostly won or lost on the frame, the coating and the fixings.',
+          'Humidity also lets dirt and mildew sit on the roof, which is why a sloped, tensioned fabric that drains well and can be rinsed is a better choice than a flat or slack one.',
+        ],
+        bullets: [
+          'Frame: a corrosion-resistant coating on every steel member, including cut ends, welds and the inside of tubes.',
+          'Fixings: bolts, base plates and edge fittings chosen for coastal air, not plain plated hardware.',
+          'Water paths: details that let water drain away so it does not sit in joints and corners.',
+          'Washing: a simple routine of rinsing salt off the fabric and frame with fresh water.',
+        ],
+      },
+      {
+        h2: 'Coating and fixing details we specify for a coastal site',
+        paras: [
+          'We write the coating and the fixing material into the quotation so you can compare it line by line with any other offer. Cheaper sheds often differ exactly here: the frame looks the same on day one, but the coating system and the bolts are different.',
+          'Ask for these points in any Karachi quotation, ours included.',
+        ],
+        bullets: [
+          'What coating is applied to the steel, and whether it covers welds and the cut ends.',
+          'What grade of bolts, anchor bolts and cable fittings is used, and where stainless parts are fitted.',
+          'How the base plate is isolated from standing water and tied to the footing.',
+          'Who touches up damaged coating after installation, and how.',
+        ],
+        links: [
+          { label: 'Galvanized vs painted steel frames', href: '/blog/galvanized-vs-painted-steel-frame' },
+          { label: 'Coastal Karachi car shade guide', href: '/blog/car-shade-karachi-coastal-guide' },
+        ],
+      },
+      {
+        h2: 'Wind in Karachi and how the shade is held down',
+        paras: [
+          'Sea winds can be steady and strong, and a roof is pulled upward as well as pushed sideways. The fabric must be tensioned so it does not flap, the edge cables must be sound, and the columns and footings must be sized for uplift as well as weight. We confirm the footing design on site, because the ground and the neighbouring buildings change how the wind reaches your driveway.',
+          'On a rooftop or an open plot the exposure is higher than in a walled lane, and we treat the two differently.',
+        ],
+        links: [{ label: 'Foundation and footing guide', href: '/blog/car-shade-foundation-guide' }],
+      },
+      {
+        h2: 'Quotation checklist for Karachi',
+        bullets: [
+          'Number of cars, and the size of the largest one.',
+          'Ground floor driveway, plot or rooftop, and how close the site is to the sea.',
+          'Wall-mounted or freestanding, and the condition of the wall.',
+          'Photos of the area and of any rust on existing metalwork nearby, which shows how the air treats steel there.',
+          'Any society or building permission that applies; we can describe the structure so you can seek it.',
+        ],
+      },
+      {
+        h2: 'How the free survey works for a Karachi site',
+        paras: [
+          `We do not have a Karachi office or workshop. Frames and fabric are made at our Lahore workshop, and our crew travels to Karachi for the survey and installation. First we talk by phone and look at the photos you send on WhatsApp (${PHONE}), so the survey date and the timeline are confirmed before anyone travels.`,
+          'At the visit we measure, check the wall or ground, note the exposure to wind and sea air and agree the coating and fixing specification with you. The written quotation follows.',
+        ],
+        links: [
+          { label: 'Car parking shades in Lahore', href: '/car-parking-shades-lahore' },
+          { label: 'Car parking shed size calculator', href: '/car-parking-shed-size-calculator' },
+          { label: 'What decides the price', href: '/car-parking-shade-price' },
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: 'Will a car parking shed rust near the sea in Karachi?',
+        answer:
+          'Bare or lightly painted steel can rust quickly in salt air. A properly coated frame with fixings chosen for coastal air resists it far better, and rinsing off the salt now and then helps. The coating and fixing details are written in your quotation.',
+      },
+      {
+        question: 'How is a shade held down in Karachi winds?',
+        answer:
+          'The fabric is tensioned, the edges are fixed with cables and fittings, and the columns sit on footings sized for uplift as well as weight. We check the ground and exposure at the survey before fixing the design.',
+      },
+      {
+        question: 'Do you have an office in Karachi?',
+        answer: `No. We work from our Lahore and Islamabad workshops and travel to Karachi after confirming the visit by phone. Call or WhatsApp ${PHONE}.`,
+      },
+      {
+        question: 'Karachi mein samandar ki hawa se shed ko kya hota hai?',
+        answer:
+          'Namak aur nami se loha jaldi zang pakadta hai, isliye frame par achhi coating aur saltwater ke mutabiq bolts zaroori hain. Hum quotation mein coating aur fixing likh kar dete hain, aur survey se pehle aap ki photos WhatsApp par dekh lete hain.',
+      },
+    ],
+  },
+
   '/car-parking-shades-rawalpindi': {
     sections: [
       {
@@ -317,6 +403,7 @@ export const GUIDES: Record<string, PageGuideDef> = {
         ],
         links: [
           { label: 'Car parking shades in Bahria Town', href: '/car-parking-shades-bahria-town' },
+          { label: 'Car parking shade in Peshawar', href: '/car-parking-shades-peshawar' },
           { label: 'Tensile structures in Rawalpindi', href: '/tensile-structures-rawalpindi' },
           { label: 'Industrial sheds in Rawalpindi', href: '/industrial-sheds-rawalpindi' },
           { label: 'Old shade? Fabric replacement guide', href: '/blog/tensile-fabric-replacement-guide' },

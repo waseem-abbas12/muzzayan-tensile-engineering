@@ -230,6 +230,20 @@ export const TOPICS: TopicDef[] = [
           'Free site survey and written quotation before any work starts.',
         ],
       },
+      {
+        kind: 'section',
+        h2: 'Car parking shed types: fabric, cantilever or sheet roof',
+        paras: [
+          'A PVC tensile fabric shed is light, waterproof and keeps the space underneath cooler than a bare metal roof. A cantilever shed has no posts in front of the car, which suits narrow gates and wide doors. A steel frame with a polycarbonate or metal sheet roof is a common alternative, but it can be louder in rain and hotter underneath. A wall-mounted shed uses the boundary or house wall for one side, so it needs fewer posts if the wall is sound.',
+          'Which one suits you depends on the driveway width, the wall, and how many cars you park. We confirm this at the free site survey.',
+        ],
+        items: [
+          'What we need for your car parking shed quotation: the number of cars and the layout.',
+          'Wall-mounted or freestanding, and whether the wall can carry load.',
+          'Gate and door clearance, and photos of the driveway.',
+          'Then we give a free site survey and a written quotation.',
+        ],
+      },
       { kind: 'solution', slug: 'cantilever', h2: 'Cantilever car parking shades' },
       { kind: 'cityPrices', h2: 'Fabric options', cities: ['lahore'] },
       {
@@ -269,7 +283,7 @@ export const TOPICS: TopicDef[] = [
           'The fabric choice depends on the job: PVC coated polyester for most shades, PVDF top-coated fabric where longer colour life and self-cleaning matter, and PTFE for permanent landmark roofs. Read the full guide in What is a tensile structure?',
         ],
       },
-      { kind: 'links', h2: 'Learn more', links: [['/blog/what-is-a-tensile-structure', 'What is a tensile structure?'], ['/pvc-fabric-shades', 'PVC fabric shades'], ['/blog/pvc-vs-pvdf-lifespan', 'PVC vs PVDF lifespan']] },
+      { kind: 'links', h2: 'Learn more', links: [['/blog/what-is-a-tensile-structure', 'What is a tensile structure?'], ['/pvc-fabric-shades', 'PVC fabric shades'], ['/blog/pvc-tensile-shade-explained', 'PVC tensile shade'], ['/blog/pvc-vs-pvdf-lifespan', 'PVC vs PVDF lifespan']] },
       { kind: 'links', h2: 'Tensile structures by city', links: [...cityLinks('tensile-structures', ['lahore', 'islamabad', 'rawalpindi'], 'Tensile structures')] },
       { kind: 'solution', slug: 'tensile-roofs', h2: 'Tensile membrane roofs and canopies' },
       { kind: 'solution', slug: 'pool-canopies', h2: 'Swimming pool and walkway shades' },
@@ -280,7 +294,14 @@ export const TOPICS: TopicDef[] = [
         items: projectCards((p) => /canopy|membrane|roof|walkway|pool/i.test(p.title)),
       },
     ],
-    faqs: pick([faqByQ(FABRIC_FAQ), faqByQ(AFFECTS_FAQ)]),
+    faqs: [
+      ...pick([faqByQ(FABRIC_FAQ), faqByQ(AFFECTS_FAQ)]),
+      {
+        question: 'Is a tensile shade the same as a tensile structure?',
+        answer:
+          'A tensile shade is the smaller, common form of a tensile structure: the same tensioned fabric on a steel frame, used for car parking, porches and walkways. Larger tensile structures cover entrances, pools and event areas. See our guide to PVC tensile shades for the shade version.',
+      },
+    ],
   },
   {
     key: 'industrial-sheds',

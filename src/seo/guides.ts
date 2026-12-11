@@ -130,6 +130,11 @@ export const GUIDES: Record<string, PageGuideDef> = {
     ],
     faqs: [
       {
+        question: 'Where can the posts go on my Lahore driveway?',
+        answer:
+          'On a narrow driveway a wall-mounted or cantilever shed keeps the entrance clear of posts. A freestanding 4-post shed suits an open lawn or wide frontage. We mark post positions around your gate and door swing at the free survey.',
+      },
+      {
         question: 'Lahore mein car parking shade kitne din mein lag jata hai?',
         answer:
           'Site survey ke baad design final hote hi frame hamari Ferozepur Road workshop mein tayyar hota hai, aur ghar ka aam shade site par aksar ek din mein lag jata hai. Sahi waqt survey ke baad quotation mein likh kar dete hain.',
@@ -533,6 +538,16 @@ export const GUIDES: Record<string, PageGuideDef> = {
     ],
     faqs: [
       {
+        question: 'What is a tensile shed?',
+        answer:
+          'A tensile shed is another name for a tensile shade: PVC coated fabric pulled tight over a steel frame. In Lahore it is used over car parking, porches, lawns, schools and commercial entrances, and it stays cooler and quieter in rain than a sheet roof.',
+      },
+      {
+        question: 'Is a tensile shade the same as a tensile structure?',
+        answer:
+          'A tensile shade is the smaller, common form of a tensile structure, with the same tensioned fabric on a steel frame. Larger tensile structures cover entrances, pools and event areas.',
+      },
+      {
         question: 'Lahore mein ghar ke courtyard ya chhat ke liye kaun si tensile shade shape behtar hai?',
         answer:
           'Chhote courtyard, porch ya chhat ke kone ke liye hyper (twisted) shape aksar behtar rehti hai, kyunke barish ka pani do neeche wale konon se nikal jata hai aur kam columns lagte hain. Bari jagah, jaise school ya masjid ke sahn, ke liye cone shape achhi hai kyunke beech mein oonchai zyada hoti hai aur garam hawa nikal jati hai. Hamare engineer free site survey par aap ki jagah dekh kar shape aur columns ki jagah batate hain.',
@@ -581,6 +596,39 @@ export const GUIDES: Record<string, PageGuideDef> = {
         ],
       },
       {
+        h2: 'What is a tensile shade (or tensile shed) in Islamabad?',
+        paras: [
+          'A tensile shade, also called a tensile shed, is PVC coated fabric pulled tight over a steel frame so it sheds rain, blocks the sun and stays quiet. In Islamabad it is used over car parking, porches, lawns, school courtyards and commercial entrances.',
+        ],
+        links: [
+          { label: 'PVC tensile shade explained', href: '/blog/pvc-tensile-shade-explained' },
+          { label: 'Tensile structures in Pakistan', href: '/tensile-structures' },
+        ],
+      },
+      {
+        h2: 'Planning a tensile shade on an Islamabad plot',
+        bullets: [
+          'Slope: the fabric needs a clear fall towards a drain or gutter so rain and hail run off instead of pooling.',
+          'Tension: tight fabric sheds hail; a loose, sagging shade collects water and stones.',
+          'Size: for a car allow about 2.6 to 2.8 m of width and 5 to 5.5 m of depth; the exact size is fixed at the survey.',
+          'Fixing: we check whether a house or boundary wall can carry load, or whether free-standing posts with footings are needed.',
+          'Approvals: check your society or sector rules before fixing to a boundary wall; we explain what to ask at the survey.',
+        ],
+        links: [
+          { label: 'Hail proof car shades in Islamabad', href: '/blog/hail-proof-car-shade-islamabad' },
+          { label: 'Car parking sheds in Islamabad', href: '/car-parking-shades-islamabad' },
+          { label: 'Parking shed size calculator', href: '/car-parking-shed-size-calculator' },
+        ],
+      },
+      {
+        h2: 'What happens at the free survey in Islamabad',
+        bullets: [
+          'We visit the site (our Islamabad workshop is in G-12/4 near Suzuki Stop) and measure it.',
+          'We check walls, ground and access, and advise shape and fabric.',
+          'You get a written quotation before any work starts.',
+        ],
+      },
+      {
         h2: 'Mosque, school and cafe shades in the capital',
         paras: [
           'Islamabad mosques and schools often need shade that also keeps out rain, so we usually recommend coated PVC with good slope. For cafes and restaurant terraces in F-6, F-7 and the Blue Area, hyper and pyramid shapes give a modern look that suits the city’s architecture.',
@@ -592,6 +640,16 @@ export const GUIDES: Record<string, PageGuideDef> = {
       },
     ],
     faqs: [
+      {
+        question: 'What is a tensile shed?',
+        answer:
+          'A tensile shed is another name for a tensile shade: PVC coated fabric tensioned over a steel frame. It is lighter and quieter in rain than a sheet roof and suits car parking, porches and courtyards in Islamabad.',
+      },
+      {
+        question: 'Can a tensile shade handle Islamabad hail?',
+        answer:
+          'Yes, when the fabric is tight and laid at a clear slope, hail bounces and rolls off. A flat or loose shade is the one that fails, so slope and tension are fixed at the design stage.',
+      },
       {
         question: 'Is tensile fabric suitable for Islamabad winters?',
         answer:

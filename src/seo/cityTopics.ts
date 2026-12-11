@@ -1,0 +1,475 @@
+// One unique car parking shade page per extra city. Each page is written around
+// what that city's conditions and typical buyers need; no local office or
+// project is claimed (workshops: Lahore and Islamabad only). No prices.
+import type { TopicDef } from './topics';
+import { company } from '../data/siteData';
+
+const PHONE = '0302 4001063';
+const IMG = '/images/project_cantilever_parking.jpg';
+
+export const CITY_TOPICS: TopicDef[] = [
+  // ---------------------------------------------------------------- MULTAN
+  {
+    key: 'car-parking-shades-multan',
+    path: '/car-parking-shades-multan',
+    label: 'Multan',
+    title: 'Car Parking Shade Multan | Tensile Shed | MTE',
+    description:
+      'Car parking shade in Multan: heat-reflecting tensile shed design, fabric colour and height advice, free site survey. Call or WhatsApp for a written quotation.',
+    eyebrow: 'Multan · Heat-first parking shades',
+    h1: 'Car Parking Shade in Multan',
+    lead: `A car parking shade in Multan should be designed around the summer sun first and the rain second. ${company.name} builds tensile shade sheds in Multan from a steel frame and heat-reflecting PVC fabric, planned after a free site survey, and you can start by sending photos of your parking area on WhatsApp at ${PHONE}.`,
+    ogImage: IMG,
+    solutionSlug: 'cantilever',
+    breadcrumbParent: ['/car-parking-shades', 'Car Parking Shades'],
+    blocks: [
+      {
+        kind: 'section',
+        h2: 'Why the sun decides the design in Multan',
+        paras: [
+          'Multan summers are very hot and dry, so a parking shade here is mostly about keeping direct sun off the paint, the dashboard and the steering wheel for as many hours of the day as possible. A shade that looks good at noon but leaves the car exposed from three in the afternoon has missed the point.',
+          'That is why we start with the path of the sun over your driveway rather than with a catalogue shape. The same driveway can need the cover pushed further to the west side, a lower edge on the side the afternoon sun comes from, or a deeper projection over the bonnet. We note which wall or neighbouring building already throws shade, and which does not.',
+        ],
+        items: [
+          'Where the sun falls on the car in the morning, at noon and in the late afternoon.',
+          'Which side needs the lowest edge and which side can stay high for ventilation.',
+          'Whether a wall, tree or neighbouring house already gives shade at some hours.',
+          'How far the cover must extend past the bumpers so the sun does not creep under it.',
+        ],
+      },
+      {
+        kind: 'section',
+        h2: 'Fabric colour and sun exposure',
+        paras: [
+          'Colour matters more in a hot dry city than most buyers expect. Lighter fabric reflects more of the sunlight and keeps the space under it cooler, while a dark fabric looks sharp but warms up more. For a shade that sits right over a parked car in Multan we usually talk the customer through lighter and mid-tone choices first and show how the colour sits against the house or the shop front.',
+          'Our fabric is international-grade PVC, waterproof and heat proof, with a surface finish that sheds dust. Two sites with the same fabric can still feel different, because airflow under the shade matters as much as colour. A frame that is open on at least two sides lets hot air move out instead of collecting under the roof.',
+        ],
+        after: [
+          'For a longer look at how colour changes the heat under a shade, read our fabric colour guide and the heat proof shade guide linked below.',
+        ],
+      },
+      {
+        kind: 'section',
+        h2: 'Dust, dry wind and keeping the fabric clean',
+        paras: [
+          'Dry weather brings dust, and dust settles on any roof. On a tensioned, sloped fabric the dust washes off with the next rain, and between rains it can be rinsed with plain water and a soft cloth. We do not recommend harsh cleaners or hard brushes, because they damage the surface finish.',
+          'Dry winds can also lift the edge of a loose roof, so the frame, the footings and the edge fixings are designed with the fabric properly tensioned. Ask us to explain the fixing details in the quotation if you want to see how the shade is held down.',
+        ],
+      },
+      {
+        kind: 'section',
+        h2: 'Homes, shops and offices in Multan',
+        paras: [
+          'Most car parking shade enquiries from a city like Multan fall into three groups, and each one is planned a little differently.',
+        ],
+        items: [
+          'House driveways: a wall-mounted or cantilever shade keeps the front clear so the gate and car doors still open freely.',
+          'Shops, clinics and small plazas: a longer run of shade along the frontage so customers can park under cover, with column positions that do not block the entrance.',
+          'Offices and schools: double-side or multi-bay sheds that cover more cars per column and leave the drive aisle open.',
+        ],
+        after: [
+          'Not sure how much space your cars need? Our free calculator gives a rough size and column count before the survey.',
+        ],
+      },
+      {
+        kind: 'section',
+        h2: 'What to send us for a Multan quotation',
+        paras: ['A short list is enough to get a written quotation moving. The more of it you send, the fewer questions we need to ask.'],
+        items: [
+          'Number of cars and the size of the largest one (SUV, double-cabin pickup).',
+          'Freestanding or fixed to a wall, and whether the wall is sound.',
+          'Gate width, door swing and any spot where you do not want a pole.',
+          'Which direction the driveway faces, with two or three photos from different angles.',
+          'A map pin or address so we can plan the survey.',
+        ],
+      },
+      {
+        kind: 'section',
+        h2: 'How the free site survey works for a Multan site',
+        paras: [
+          `We do not run a workshop or office in Multan. Fabrication and planning are done from our Lahore workshop, and the survey team travels from there to your site. Before anyone travels we confirm the visit and the timeline by phone, and we ask you to send photos of the parking area on WhatsApp at ${PHONE}, so the engineer arrives already knowing the layout.`,
+          'At the visit we measure the space, check the wall or ground, note the sun and the gate, and confirm the design with you. A written quotation follows. The survey is free and carries no obligation.',
+        ],
+      },
+      {
+        kind: 'links',
+        h2: 'Useful next steps',
+        links: [
+          ['/car-parking-shed-size-calculator', 'Parking shed size calculator'],
+          ['/car-parking-shade-price', 'What decides the price'],
+          ['/blog/pvc-fabric-colours-guide', 'Fabric colour and heat'],
+          ['/blog/heat-proof-shade-lahore', 'Heat proof shade guide'],
+          ['/car-parking-shades-lahore', 'Car parking shades in Lahore'],
+          ['/car-parking-shades', 'All car parking shades'],
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: 'Which fabric colour is better for a car parking shade in Multan?',
+        answer:
+          'A lighter or mid-tone fabric suits Multan because it reflects more sunlight than a dark one. We show you the options against your house or shop front at the survey, so you can balance heat and looks.',
+      },
+      {
+        question: 'Do you have a workshop in Multan?',
+        answer: `No. We do not have a Multan office or workshop. Your shade is planned and fabricated from our Lahore workshop and installed by our crew on your site. Call or WhatsApp ${PHONE} to arrange the survey.`,
+      },
+      {
+        question: 'Does the dust in Multan damage a tensile shade?',
+        answer:
+          'No, dust does not damage the fabric. A sloped, tensioned roof lets rain wash most of it off, and a plain-water rinse with a soft cloth clears the rest. Avoid harsh cleaners and hard brushes.',
+      },
+      {
+        question: 'Multan mein car parking shade ke liye survey kaise hota hai?',
+        answer: `Pehle aap WhatsApp par parking ki photos aur car ki tadaad bhejein: ${PHONE}. Phir hum phone par survey ka din tay karte hain, hamari team Lahore workshop se aap ki site par aati hai, naap leti hai aur likhi hui quotation deti hai. Survey free hai.`,
+      },
+      {
+        question: 'Is the shade covered by a warranty?',
+        answer: 'Yes. The steel structure carries a structural warranty of up to 15 years. The exact terms are written in your quotation, so ask for them before you decide.',
+      },
+    ],
+  },
+
+  // ------------------------------------------------------------- PESHAWAR
+  {
+    key: 'car-parking-shades-peshawar',
+    path: '/car-parking-shades-peshawar',
+    label: 'Peshawar',
+    title: 'Car Parking Shade Peshawar | Hail & Wind Proof | MTE',
+    description:
+      'Car parking shade in Peshawar built for hail, strong wind and rain: tensile shed with sloped fabric, drainage and strong footings. Free site survey.',
+    eyebrow: 'Peshawar · Hail, wind and rain',
+    h1: 'Car Parking Shade in Peshawar',
+    lead: `A car parking shade in Peshawar has to cope with more than sun: hail, sudden strong wind and heavy rain are part of the design brief. ${company.name} designs tensile shade sheds with a firm slope, a steel frame and proper rain drainage, and surveys Peshawar sites free of charge after photos and a phone call at ${PHONE}.`,
+    ogImage: IMG,
+    solutionSlug: 'cantilever',
+    breadcrumbParent: ['/car-parking-shades', 'Car Parking Shades'],
+    blocks: [
+      {
+        kind: 'section',
+        h2: 'Planning a shed for hail, wind and rain',
+        paras: [
+          'Storms in Peshawar can arrive quickly, so the shade is judged on the worst afternoon, not the average one. The three things that matter most are how tight the fabric is, how steeply it falls and how well the frame is anchored.',
+          'A tight, sloped fabric sheds water and lets small hail roll off. A slack or flat one holds water in pockets, which adds weight and strains the edges. We therefore set a clear fall in the design and pre-tension the fabric during installation.',
+        ],
+        items: [
+          'Slope: the fabric should fall towards a defined low edge so water and hail leave the roof.',
+          'Tension: a properly tensioned membrane does not flap in gusts and does not hold water.',
+          'Frame: the columns, base plates and footings are sized for wind pushing and lifting on the roof.',
+          'Edges and fixings: the corners and edge cables are where a roof is held, so we check them first.',
+        ],
+      },
+      {
+        kind: 'section',
+        h2: 'Rain drainage: where does the water go?',
+        paras: [
+          'In a rainy spell the question is not only whether the fabric is waterproof, but where the runoff lands. Water falling off the low edge should not run into the neighbour, onto the gate track or across the footpath.',
+          'At the survey we look at the ground level of the driveway, existing drains and the direction the rain will fall off the roof. Sometimes the answer is to turn the slope the other way, move the low edge to the garden side or add a channel along the low edge. We agree this with you before fabrication.',
+        ],
+      },
+      {
+        kind: 'section',
+        h2: 'Winter and wet-season practicalities',
+        paras: [
+          'Winter brings cold mornings, fog and wet days. They do not harm the fabric, but they affect the work: footing concrete needs time to cure properly before the frame is loaded, and wet or damp ground can delay fixing the frame. We plan the installation around that and tell you the realistic schedule by phone before the crew travels, instead of promising a date that the weather would break.',
+          'If you are building before a known wet spell, tell us. Sometimes it is sensible to fix the frame first and tension the fabric once the ground is dry.',
+        ],
+        after: ['A pre-monsoon checklist for existing shades is linked below and applies to any wet season.'],
+      },
+      {
+        kind: 'section',
+        h2: 'Where a Peshawar shade is used',
+        paras: ['Peshawar enquiries usually come from a few places, and the design shifts a little with each.'],
+        items: [
+          'Home driveways and porches: wall-mounted or cantilever cover that leaves the gate and car doors free.',
+          'Offices, clinics and schools: multi-bay sheds with a central column line to cover cars on both sides.',
+          'Shops and plazas: a long run of cover along the frontage so customers park in shade.',
+        ],
+      },
+      {
+        kind: 'section',
+        h2: 'Quotation checklist for Peshawar',
+        paras: ['Send these details on WhatsApp and the quotation moves faster.'],
+        items: [
+          'Number and size of cars, and wall-mounted or freestanding.',
+          'Photos of the driveway from the gate and from the house, and the ground at the proposed column positions.',
+          'Where rain water can safely run off the roof.',
+          'Whether an open or an enclosed side is preferred, and the gate or door swing.',
+          'Your location, so we can plan travel and the survey day.',
+        ],
+      },
+      {
+        kind: 'section',
+        h2: 'How the free survey works if you are in Peshawar',
+        paras: [
+          `We have no office or workshop in Peshawar. The frame and fabric are made in our workshops, and the survey crew travels from our Islamabad or Lahore workshop. The first step is a phone call and WhatsApp photos to ${PHONE}, so we can confirm the visit date, the likely design and the timeline before travelling.`,
+          'On site the engineer measures, checks the ground and the wall, looks at drainage and wind exposure and agrees the design with you. The written quotation follows the visit.',
+        ],
+      },
+      {
+        kind: 'links',
+        h2: 'Related pages',
+        links: [
+          ['/blog/hail-proof-car-shade-islamabad', 'Hail proof car shade guide'],
+          ['/blog/monsoon-shade-checklist', 'Monsoon shade checklist'],
+          ['/car-parking-shed-size-calculator', 'Parking shed size calculator'],
+          ['/car-parking-shades-islamabad', 'Car parking shades in Islamabad'],
+          ['/car-parking-shades-rawalpindi', 'Car parking shades in Rawalpindi'],
+          ['/car-parking-shade-price', 'What decides the price'],
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: 'Can a tensile car parking shade stand up to hail in Peshawar?',
+        answer:
+          'A tight, sloped PVC fabric on a strong steel frame is designed to shed small hail. Very large hail can still damage any roof, so we judge each site and explain the limits openly at the survey.',
+      },
+      {
+        question: 'How do you stop rain water pooling on the shade?',
+        answer:
+          'We design a clear slope and tension the fabric so water runs to a defined low edge. At the survey we also decide where that water will land so it does not flood the gate or the neighbour.',
+      },
+      {
+        question: 'Do you have an office in Peshawar?',
+        answer: `No, we do not have a Peshawar office or workshop. Survey and installation teams travel from our Islamabad or Lahore workshop after the visit is confirmed by phone on ${PHONE}.`,
+      },
+      {
+        question: 'Peshawar mein barish aur hawa ke liye kaun sa shed theek hai?',
+        answer:
+          'Dhalwan wala, achhi tarah tension kiya hua tensile shed aur mazboot footings wala steel frame barish aur tez hawa ke liye munasib hota hai. Aap photos WhatsApp karein, hum survey par site ki dhalwan aur paani ke nikaas ko dekh kar design tay karte hain.',
+      },
+      {
+        question: 'Is there a warranty on a Peshawar installation?',
+        answer: 'The steel structure carries a structural warranty of up to 15 years. Terms are written in your quotation, so you can read them before you confirm.',
+      },
+    ],
+  },
+
+  // ----------------------------------------------------------- FAISALABAD
+  {
+    key: 'car-parking-shades-faisalabad',
+    path: '/car-parking-shades-faisalabad',
+    label: 'Faisalabad',
+    title: 'Car Parking Shade Faisalabad | Factory & Office | MTE',
+    description:
+      'Car parking shade in Faisalabad for mills, factories and offices: tensile shed bays for staff and visitor parking. Free site survey and written quotation.',
+    eyebrow: 'Faisalabad · Mills, factories and offices',
+    h1: 'Car Parking Shade in Faisalabad',
+    lead: `For mills, factories and offices in Faisalabad, a car parking shade is a layout job as much as a roof: staff, visitors, bikes and delivery vehicles all need cover without blocking the yard. ${company.name} builds tensile shade sheds in wide bays for this kind of site, and the survey starts with a call to ${PHONE}.`,
+    ogImage: '/images/project_factory_canopy.jpg',
+    solutionSlug: 'cantilever',
+    breadcrumbParent: ['/car-parking-shades', 'Car Parking Shades'],
+    blocks: [
+      {
+        kind: 'section',
+        h2: 'Parking for mills and factories',
+        paras: [
+          'A textile mill or factory has a different rhythm from a house. Shifts start and end together, so a lot of cars and bikes arrive at once, and trucks and loaders still need clear lanes. The shade has to fit around that movement, not the other way around.',
+          'We therefore ask for the yard plan first: gate positions, truck turning paths, loading areas and where staff currently park. Column lines are then fitted between the lanes, and the roof is drawn to cover the bays and not the traffic.',
+        ],
+        items: [
+          'Staff parking: long multi-bay runs, with the column line chosen so doors can open fully.',
+          'Visitor and buyer parking: a smaller, tidier shed near the gate or reception.',
+          'Motorcycle bays: low-height rows with a separate entry so bikes do not cut through the car area.',
+          'Delivery vehicles: clearance above the highest vehicle that enters the shed, agreed in writing.',
+        ],
+      },
+      {
+        kind: 'section',
+        h2: 'Wide industrial bays',
+        paras: [
+          'On an industrial site the main trade-off is between the number of columns and the width of each bay. Fewer columns leave more room to manoeuvre, but they need heavier members and footings. We show the options on the drawing and explain what each does to the parking lane, so the choice is made with the layout in view.',
+          'For long runs we also discuss expansion. A shed that can be extended bay by bay later, as the mill adds staff or a new gate, is better than one that has to be replaced.',
+        ],
+      },
+      {
+        kind: 'section',
+        h2: 'Offices and showrooms in town',
+        paras: [
+          'Office blocks, banks and clinics need a cleaner look than a mill yard. A double-side shade with one central column line covers two rows of cars and leaves a neat drive aisle. For a showroom or corporate frontage we match the fabric colour and the frame finish to the building, and we keep the front clear for signage.',
+          'Homes in Faisalabad follow the same logic as elsewhere: a wall-mounted or cantilever shade that keeps the gate and car doors free.',
+        ],
+      },
+      {
+        kind: 'section',
+        h2: 'Safety, lighting and keeping the yard working',
+        paras: [
+          'A parking shed in an operating yard must be safe for people on foot as well as for vehicles. We discuss clear walking routes from the bays to the gate and the mill entrance, so staff do not cross a truck lane to reach their bikes.',
+          'Lighting is worth planning at the same time. Fixing light points to the frame during installation is cleaner than adding cables later, and it makes the shed usable for night shifts. We also note where fire lanes, hydrants and emergency exits must stay clear, and the drawing keeps the roof edge and columns away from them.',
+          'If the yard must stay in use during the work, we agree a phased plan, so one section is built while the other stays open.',
+        ],
+      },
+      {
+        kind: 'section',
+        h2: 'Quotation checklist for a Faisalabad site',
+        paras: ['For a commercial or industrial quotation we need a little more than for a house. Send what you can; we will ask for the rest at the survey.'],
+        items: [
+          'A rough sketch or site plan with gates, lanes and building lines.',
+          'Number of cars, bikes and any larger vehicles that will park under the shade.',
+          'Which hours the area is busiest and how traffic moves at shift change.',
+          'Ground type and whether any underground service or drain crosses the area.',
+          'Whether the work must happen while the yard stays open.',
+          'Any approval or sign-off your management or landlord needs before work starts.',
+        ],
+      },
+      {
+        kind: 'section',
+        h2: 'How the free survey works for a Faisalabad site',
+        paras: [
+          `We do not have a Faisalabad office or workshop. Surveys and installation are run from our Lahore workshop, and the survey team travels to your site. The first step is a phone call and some photos or a sketch sent by WhatsApp to ${PHONE}; with that we confirm the survey date and give you a realistic timeline before anyone sets off.`,
+          'At the visit we measure the bays, check the ground, discuss how vehicles move and agree the layout. A written quotation follows, and nothing is fabricated until you approve it.',
+        ],
+      },
+      {
+        kind: 'links',
+        h2: 'Planning guides',
+        links: [
+          ['/blog/car-parking-shades-for-commercial-buildings', 'Commercial parking shade checklist'],
+          ['/blog/motorcycle-parking-shed-guide', 'Motorcycle parking shed guide'],
+          ['/industrial-sheds', 'Industrial sheds'],
+          ['/car-parking-shed-size-calculator', 'Parking shed size calculator'],
+          ['/car-parking-shades-lahore', 'Car parking shades in Lahore'],
+          ['/car-parking-shade-price', 'What decides the price'],
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: 'Can you cover a whole mill or factory parking area in Faisalabad?',
+        answer:
+          'Yes. We design multi-bay tensile sheds for staff, visitor and bike parking, planned around your gates and truck lanes. We confirm the layout at the free survey and send a written quotation.',
+      },
+      {
+        question: 'Will the shed block trucks and loaders?',
+        answer:
+          'No, if it is planned correctly. We agree column positions and clear height against the largest vehicle on the yard before fabrication, and the numbers are written in the quotation.',
+      },
+      {
+        question: 'Do you have an office in Faisalabad?',
+        answer: `No. We have workshops in Lahore and Islamabad only, and we serve Faisalabad from the Lahore workshop. Call or WhatsApp ${PHONE} to book the survey.`,
+      },
+      {
+        question: 'Faisalabad mein factory ya mill ke liye parking shed ka survey kaise hota hai?',
+        answer: `Aap WhatsApp par site ka naqsha ya photos aur gari-bike ki tadaad bhejein: ${PHONE}. Phir hum phone par survey ka din aur waqt tay karte hain, Lahore workshop se team aap ki site par aati hai, naap leti hai aur likhi hui quotation deti hai. Survey free hai.`,
+      },
+      {
+        question: 'Can the shed be extended later?',
+        answer: 'Usually yes. If you tell us at the start that the parking may grow, we design the column line and footings so extra bays can be added later without rebuilding the first ones.',
+      },
+    ],
+  },
+
+  // --------------------------------------------------------------- SIALKOT
+  {
+    key: 'car-parking-shades-sialkot',
+    path: '/car-parking-shades-sialkot',
+    label: 'Sialkot',
+    title: 'Car Parking Shade Sialkot | Factory & Home | MTE',
+    description:
+      'Car parking shade in Sialkot for factories, export units and homes: tensile shed for staff and visitor parking, free site survey and written quotation.',
+    eyebrow: 'Sialkot · Factories, export units and homes',
+    h1: 'Car Parking Shade in Sialkot',
+    lead: `A car parking shade in Sialkot usually serves one of two places: a factory or export unit with staff and visitor parking, or a family home with a narrow driveway. ${company.name} makes tensile shade sheds for both, planned after a free site survey that you can arrange on ${PHONE}.`,
+    ogImage: '/images/project_factory_canopy.jpg',
+    solutionSlug: 'cantilever',
+    breadcrumbParent: ['/car-parking-shades', 'Car Parking Shades'],
+    blocks: [
+      {
+        kind: 'section',
+        h2: 'Factories and export units',
+        paras: [
+          'Many Sialkot workshops are compact units where the yard is small, the gate is narrow and every square metre is in use. Parking is squeezed along the boundary wall or in the corner of the compound. A shade here has to fit the space that is left without blocking the way for goods vehicles.',
+          'An export unit also has visitors. Buyers, auditors and agents arrive in cars, and a tidy shaded visitor bay near the gate gives a good first impression. We often suggest a neat, wall-mounted or cantilever shed for visitors, and a separate, simpler run for staff.',
+        ],
+        items: [
+          'Staff parking along a boundary wall, using the wall as one support where it is sound.',
+          'A separate covered bay for visitors and buyers close to the entrance.',
+          'Bike rows kept apart from car bays so entry stays orderly.',
+          'Lanes for goods vehicles marked and left clear by the column layout.',
+        ],
+      },
+      {
+        kind: 'section',
+        h2: 'Staff parking, step by step',
+        paras: [
+          'In a working unit the parking plan comes before the roof. We start by counting how many staff come by car and how many by bike, and where they stop now. Then we place the column line where it will not trap anyone in a bay, and we agree the roof edge with the factory manager.',
+          'Because work does not stop for construction, we also discuss which days and hours suit the unit, so installation does not clash with dispatch.',
+        ],
+      },
+      {
+        kind: 'section',
+        h2: 'Homes in Sialkot',
+        paras: [
+          'Family houses in Sialkot often have a narrow frontage and a gate that opens inward. A wall-mounted shade keeps the driveway clear because the wall carries one side of the roof. A cantilever shade is the alternative when the wall cannot carry load: the columns stand at the back and nothing sits in front of the car.',
+          'In both cases the roof is sloped so rain drains to a side you agree with us, not onto the neighbour or into the gate track.',
+        ],
+      },
+      {
+        kind: 'section',
+        h2: 'Looking after the shade once it is built',
+        paras: [
+          'A tensile parking shade needs little care, but a short routine keeps it looking right. Rinse the fabric with plain water and a soft cloth when dust or dirt builds up, and avoid hard brushes and harsh cleaners that damage the surface.',
+          'After a storm, look at the corners and the edge fittings, check that no bolt has loosened and that no water sits in a pocket of the roof. If you see a sag or a loose edge, call us on the number above and send a photo; re-tensioning is a normal part of owning a tensile structure.',
+          'In a factory compound, add the shade to the unit\'s routine maintenance list so someone checks it each season.',
+        ],
+      },
+      {
+        kind: 'section',
+        h2: 'Quotation checklist for Sialkot',
+        paras: ['A few details make a quotation faster and more accurate.'],
+        items: [
+          'Factory or home, number of cars and bikes, and any pickups or vans.',
+          'Which wall could carry a side of the roof, and its construction (brick, block, RCC).',
+          'Gate width and swing, and where goods vehicles need to turn.',
+          'Photos of the area from two or three sides, taken in daylight.',
+          'Your preferred weekdays for the survey and installation.',
+        ],
+      },
+      {
+        kind: 'section',
+        h2: 'How the free survey works if your site is in Sialkot',
+        paras: [
+          `We do not have a Sialkot office or workshop. Planning and fabrication happen at our Lahore workshop, and our team travels to your site for the survey and the installation. Before the visit we speak by phone and look at the photos you send on WhatsApp (${PHONE}), so the survey date and the likely timeline are agreed in advance.`,
+          'On the day the engineer measures the space, checks the wall or ground and confirms the layout. You receive a written quotation after the survey. There is no charge for the visit.',
+        ],
+      },
+      {
+        kind: 'links',
+        h2: 'Related guides',
+        links: [
+          ['/blog/wall-mounted-car-shade-guide', 'Wall mounted car shade guide'],
+          ['/blog/car-parking-shades-for-commercial-buildings', 'Commercial parking shade checklist'],
+          ['/car-parking-shed-size-calculator', 'Parking shed size calculator'],
+          ['/car-parking-shade-price', 'What decides the price'],
+          ['/car-parking-shades-lahore', 'Car parking shades in Lahore'],
+          ['/industrial-sheds', 'Industrial sheds'],
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: 'Can you build a parking shade inside a small factory compound in Sialkot?',
+        answer:
+          'Yes. We plan around the gate, the boundary wall and the goods vehicle lanes, and use a wall-mounted or cantilever design when space is tight. The layout is confirmed at the survey.',
+      },
+      {
+        question: 'Can one shed cover both staff and visitor parking?',
+        answer:
+          'It can, but we usually suggest separate bays: a neat one near the entrance for visitors and a simpler run for staff. We show the options on the layout before you decide.',
+      },
+      {
+        question: 'Do you have an office in Sialkot?',
+        answer: `No. We have workshops in Lahore and Islamabad only. Sialkot jobs are handled from the Lahore workshop; call or WhatsApp ${PHONE} to arrange the survey.`,
+      },
+      {
+        question: 'Sialkot mein ghar ya factory ke liye car shed ka survey free hai?',
+        answer: `Ji haan, survey free hai. Pehle parking ki photos WhatsApp karein: ${PHONE}. Hum phone par din tay karte hain, Lahore workshop se team aap ki site par aati hai aur survey ke baad likhi hui quotation deti hai.`,
+      },
+      {
+        question: 'What warranty comes with the shed?',
+        answer: 'The steel structure has a structural warranty of up to 15 years. The terms are written in the quotation, so please read them before you confirm.',
+      },
+    ],
+  },
+];

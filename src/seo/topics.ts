@@ -37,7 +37,7 @@ const faqByQ = (q: string) => faqCategories.flatMap((c) => c.faqs).find((f) => f
 const pick = <T,>(xs: (T | undefined)[]) => xs.filter(Boolean) as T[];
 
 const cityLinks = (prefix: string, keys: string[], noun: string): [string, string][] =>
-  keys.map((k) => [`/${prefix}-${k}`, `${noun} in ${locations[k].name}`]);
+  keys.map((k) => [`/${prefix}-${k}`, `${noun} in ${locations[k]?.name ?? k[0].toUpperCase() + k.slice(1)}`]);
 
 const projectCards = (filter: (p: (typeof projects)[number]) => boolean) =>
   projects.filter(filter).map((p) => ({ title: p.title, image: p.image, place: p.city, area: p.area, description: p.description }));
@@ -216,7 +216,7 @@ export const TOPICS: TopicDef[] = [
     ogImage: '/images/project_cantilever_parking.jpg',
     solutionSlug: 'cantilever',
     blocks: [
-      { kind: 'links', h2: 'Car parking shades by city', links: [...cityLinks('car-parking-shades', ['lahore', 'islamabad', 'rawalpindi', 'karachi'], 'Car parking shades'), ['/car-parking-shades-dha-lahore', 'Car parking shades in DHA Lahore']] },
+      { kind: 'links', h2: 'Car parking shades by city', links: [...cityLinks('car-parking-shades', ['lahore', 'islamabad', 'rawalpindi', 'karachi', 'faisalabad', 'multan', 'sialkot', 'peshawar'], 'Car parking shades'), ['/car-parking-shades-dha-lahore', 'Car parking shades in DHA Lahore']] },
       {
         kind: 'section',
         h2: 'Parking shades for homes, offices and plazas',
@@ -805,7 +805,8 @@ export const MORE_TOPICS: TopicDef[] = [
 ];
 
 import { ARTICLES } from './articles';
-export const ALL_TOPICS: TopicDef[] = [...TOPICS, ...MORE_TOPICS, ...ARTICLES].map((t) =>
+import { CITY_TOPICS } from './cityTopics';
+export const ALL_TOPICS: TopicDef[] = [...TOPICS, ...MORE_TOPICS, ...ARTICLES, ...CITY_TOPICS].map((t) =>
   guideFaqs(t.path).length ? { ...t, faqs: [...t.faqs, ...guideFaqs(t.path)] } : t
 );
 export const findTopic = (key?: string) => ALL_TOPICS.find((t) => t.key === key);

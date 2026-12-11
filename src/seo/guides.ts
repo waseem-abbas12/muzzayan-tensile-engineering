@@ -37,6 +37,7 @@ export const GUIDES: Record<string, PageGuideDef> = {
           { label: 'Cantilever car parking shades', href: '/cantilever-car-parking-shades' },
           { label: 'Car porch and wall mounted shades', href: '/car-porch-shades' },
           { label: 'Design ideas', href: '/blog/car-parking-shade-designs-pakistan' },
+          { label: 'Car parking shed size calculator', href: '/car-parking-shed-size-calculator' },
         ],
       },
       {
@@ -61,6 +62,20 @@ export const GUIDES: Record<string, PageGuideDef> = {
           { label: 'Pre-monsoon car shade checklist', href: '/blog/monsoon-shade-checklist' },
           { label: 'کار پارکنگ شیڈ لاہور (اردو)', href: '/blog/car-parking-shade-lahore-urdu' },
         ],
+      },
+      {
+        h2: 'We start from your car layout',
+        paras: [
+          'Before a quotation we need the layout: how many cars, where the frame can stand and how the doors and gate open. Our online calculator gives a rough idea of the space each design needs, and our engineer confirms it on site.',
+        ],
+        bullets: [
+          'Number and size of cars, with room to open the doors fully.',
+          'Wall mounted or freestanding: whether the boundary or house wall is sound enough to carry one side.',
+          'Gate and driveway width, and any spot where you want no pole.',
+          'Photos of the parking area sent on WhatsApp help us plan before the visit.',
+          'Then we book the free site survey and send a written quotation.',
+        ],
+        links: [{ label: 'Car parking shed size calculator', href: '/car-parking-shed-size-calculator' }],
       },
       {
         h2: 'How a car parking shade project runs in Lahore',

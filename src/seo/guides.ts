@@ -53,7 +53,7 @@ export const GUIDES: Record<string, PageGuideDef> = {
       {
         h2: 'Why fabric, not metal sheet, for Lahore’s summer',
         paras: [
-          'A metal or fiberglass roof absorbs the sun and radiates heat onto the car. Our international-grade tensile fabric reflects most of the sunlight instead, so the space underneath stays noticeably cooler. The fabric is heat proof and waterproof, it is quiet in monsoon rain, and it is designed for up to 20 years of service with basic care.',
+          'A metal or fiberglass roof absorbs the sun and radiates heat onto the car. Our international-grade tensile fabric reflects most of the sunlight instead, so the space underneath stays noticeably cooler. The fabric is heat proof and waterproof, it is quiet in monsoon rain, and it designed for long service with basic care.',
           'Lahore’s smog season also matters: top-lacquered fabric sheds dust in the rain, so it keeps its colour longer than cheap cloth.',
         ],
         links: [
@@ -129,6 +129,11 @@ export const GUIDES: Record<string, PageGuideDef> = {
       },
     ],
     faqs: [
+      {
+        question: 'Car parking shade ki warranty kitni hoti hai?',
+        answer:
+          'Structural warranty up to 15 saal tak hoti hai. Exact shartein written quotation mein likhi jati hain.',
+      },
       {
         question: 'Where can the posts go on my Lahore driveway?',
         answer:
@@ -728,6 +733,11 @@ export const GUIDES: Record<string, PageGuideDef> = {
     ],
     faqs: [
       {
+        question: 'Is tensile shade ka fabric waterproof aur heat proof hai?',
+        answer:
+          'Ji haan. Hum international-grade PVC fabric istemal karte hain jo waterproof aur heat proof hai. Exact fabric type site survey ke baad tay hoti hai.',
+      },
+      {
         question: 'What is a tensile shed?',
         answer:
           'A tensile shed is another name for a tensile shade: PVC coated fabric tensioned over a steel frame. It is lighter and quieter in rain than a sheet roof and suits car parking, porches and courtyards in Islamabad.',
@@ -805,7 +815,7 @@ export const GUIDES: Record<string, PageGuideDef> = {
       {
         h2: 'Heat proof and waterproof: what it really means',
         paras: [
-          'Not every "PVC shade" is waterproof. HDPE shade cloth is a woven net: it blocks most of the sun and lets hot air out, but rain passes through. Coated PVC and PVDF membranes are fully waterproof and reflect heat. Our international-grade fabric is heat proof and waterproof and is designed for up to 20 years of service. Ask any supplier which of these you are actually getting.',
+          'Not every "PVC shade" is waterproof. HDPE shade cloth is a woven net: it blocks most of the sun and lets hot air out, but rain passes through. Coated PVC and PVDF membranes are fully waterproof and reflect heat. Our international-grade fabric is heat proof and waterproof and designed for long service with basic care. Ask any supplier which of these you are actually getting.',
         ],
         links: [
           { label: 'PVC fabric shades', href: '/pvc-fabric-shades' },
@@ -821,7 +831,7 @@ export const GUIDES: Record<string, PageGuideDef> = {
       {
         question: 'Car parking shade ka fabric kitne saal chalta hai?',
         answer:
-          'Hamara international fabric heat proof aur waterproof hai aur theek dekh bhaal ke saath takreeban 20 saal tak chalne ke liye banaya gaya hai.',
+          'Hamara international fabric heat proof aur waterproof hai aur lambi umar ke liye, theek dekh bhaal ke saath banaya gaya hai.',
       },
     ],
   },
@@ -943,7 +953,13 @@ export const GUIDES: Record<string, PageGuideDef> = {
         links: [{ label: 'Approval guide for DHA', href: '/blog/car-shade-approval-dha-lda-cda' }],
       },
     ],
-    faqs: [],
+    faqs: [
+      {
+        question: 'DHA Lahore mein car parking shade ke liye free site survey milta hai?',
+        answer:
+          'Ji haan. MTE DHA Lahore mein free site survey karta hai aur written quotation deta hai. Aap 0302 4001063 par 24 ghante rabta kar sakte hain.',
+      },
+    ],
   },
 
   '/car-parking-shades-bahria-town': {

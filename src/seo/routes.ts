@@ -313,7 +313,7 @@ function businessNode() {
     logo: abs('/favicon-512x512.png'),
     image: [abs('/images/hero.jpg'), abs('/images/commercial.jpg'), abs('/images/project_cantilever_parking.jpg')],
     description:
-      'Muzzayan Tensile Engineering (MTE) designs, fabricates and installs cantilever car parking shades, tensile membrane roofs, swimming pool canopies, marquee structures and industrial steel sheds across Pakistan, using international-grade heat proof and waterproof fabric with a service life of up to 20 years. Workshops in Lahore and Islamabad.',
+      'Muzzayan Tensile Engineering (MTE) designs, fabricates and installs cantilever car parking shades, tensile membrane roofs, swimming pool canopies, marquee structures and industrial steel sheds across Pakistan, using international-grade heat proof and waterproof fabric designed for long service with basic care. Workshops in Lahore and Islamabad.',
     slogan: company.tagline,
     telephone: PHONE_E164,
     email: company.email,
@@ -513,7 +513,7 @@ export function serviceCityFaqs(serviceKey: string, cityKey: string) {
   if (def.key === 'tensile-structures') {
     common.push({
       question: `Which fabric is best for a tensile structure in ${c.name}?`,
-      answer: `For long-life architectural roofs we recommend PVDF membranes such as international grade or French international grade (20–25+ years), or PTFE glass-fibre (30+ years). HDPE shade cloth is a budget option for residential and play areas. ${c.climateChallenge ?? ''}`.trim(),
+      answer: `For long-life architectural roofs we recommend PVDF membranes such as international grade or French international grade (longer-term service), or PTFE glass-fibre. HDPE shade cloth is a budget option for residential and play areas. ${c.climateChallenge ?? ''}`.trim(),
     });
   } else {
     common.push({
@@ -570,14 +570,15 @@ function personNode() {
 
 export function buildJsonLd(route: RouteDef) {
   const graph: Record<string, unknown>[] = [businessNode(), websiteNode(), webPageNode(route), breadcrumbNode(route)];
+  const webPage = () => graph.find((n) => n['@id'] === `${abs(route.path)}#webpage`) as Record<string, unknown>;
   if (route.page === 'solutions' || route.page === 'home') graph.push(...serviceNodes());
   if (route.page === 'city' && route.cityKey) {
     graph.push(cityServiceNode(route.cityKey));
-    Object.assign(graph[2], { mainEntity: faqEntities(cityFaqs(route.cityKey)) });
+    Object.assign(webPage(), { mainEntity: faqEntities(cityFaqs(route.cityKey)) });
   }
   if (route.page === 'serviceCity' && route.cityKey && route.serviceKey) {
     graph.push(serviceCityNode(route));
-    Object.assign(graph[2], { mainEntity: faqEntities(serviceCityFaqs(route.serviceKey, route.cityKey)) });
+    Object.assign(webPage(), { mainEntity: faqEntities(serviceCityFaqs(route.serviceKey, route.cityKey)) });
   }
   if (route.page === 'about') graph.push(personNode());
   if (route.page === 'topic') {
@@ -594,10 +595,10 @@ export function buildJsonLd(route: RouteDef) {
             description: t.lead,
             image: abs(t.ogImage),
             provider: { '@id': BUSINESS_ID },
-            areaServed: { '@type': 'Country', name: 'Pakistan' },
+            areaServed: [{ '@type': 'City', name: 'Lahore' }, { '@type': 'City', name: 'Islamabad' }, { '@type': 'Country', name: 'Pakistan' }],
           });
       }
-      if (t.faqs.length) Object.assign(graph[2], { mainEntity: faqEntities(t.faqs) });
+      if (t.faqs.length) Object.assign(webPage(), { mainEntity: faqEntities(t.faqs) });
       if (t.article)
         graph.push({
           '@type': 'BlogPosting',
@@ -616,7 +617,7 @@ export function buildJsonLd(route: RouteDef) {
   }
   if (route.page === 'faq') {
     // merge FAQ entities into the WebPage/FAQPage node
-    const page = graph[2] as Record<string, unknown>;
+    const page = webPage();
     Object.assign(page, faqNode(route));
   }
   return { '@context': 'https://schema.org', '@graph': graph };
@@ -685,7 +686,7 @@ export function buildLlmsTxt(): string {
   lines.push(`- Working hours: ${company.workingHours}`);
   lines.push(`- Workshops: ${offices.map((o) => `${o.city} — ${o.address}`).join('; ')}`);
   lines.push('- Free site survey and written quotation anywhere in Pakistan (prices are not published; every project is quoted for its site)');
-  lines.push('- Fabric: international-grade, heat proof and waterproof, service life up to 20 years');
+  lines.push('- Fabric: international-grade, heat proof and waterproof, designed for long service with basic care');
   lines.push('');
   lines.push('## Services');
   for (const s of solutions) {

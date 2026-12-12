@@ -92,7 +92,7 @@ export const CantileverComparison: React.FC = () => {
                 <Check className="w-3.5 h-3.5" />
               </div>
               <div>
-                <strong className="text-slate-900 dark:text-white">international grade PVDF Fabric:</strong> 100% waterproof, flame retardant, and 15+ years of UV resistance in 48°C Punjab summer heat.
+                <strong className="text-slate-900 dark:text-white">international grade PVDF Fabric:</strong> 100% waterproof, flame retardant, and long-term UV resistance in 48°C Punjab summer heat.
               </div>
             </li>
             <li className="flex items-start gap-2.5">

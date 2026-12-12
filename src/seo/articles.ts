@@ -536,33 +536,84 @@ export const ARTICLES: TopicDef[] = [
     lead: 'A tensile structure is a roof or shade made of fabric that is stretched tight between steel masts, arches or cables. The fabric carries load only through tension — like a drum skin — which lets it cover large areas with very little material. In Pakistan you see them over car parks, school play areas, pool decks, building entrances, marquees and stadiums.',
     ogImage: '/images/commercial.jpg',
     breadcrumbParent: ['/blog', 'Blog'],
-    article: { published: PUB, updated: PUB, readMins: 5 },
+    article: { published: PUB, updated: '2026-12-12', readMins: 5 },
     blocks: [
       {
         kind: 'section',
         h2: 'How it works',
         paras: [
-          'Flat fabric would sag and flap, so tensile structures use curved shapes. The fabric is curved in two directions at once — like a saddle — and pre-stressed during installation. That double curve keeps it stable in wind and lets rain run off.',
+          'Flat fabric would sag and flap, so tensile structures use curved shapes. The fabric is curved in two directions at once, like a saddle, and pre-stressed during installation. That double curve keeps it stable in wind and lets rain run off.',
+          'The structure does not rely on bulk. A thin membrane, a few steel members and strong anchors share the load, so a large area can be covered with a light and open-looking roof.',
         ],
+      },
+      {
+        kind: 'section',
+        h2: 'Why the fabric is curved',
+        paras: [
+          'A flat sheet pulled tight in one plane still moves in wind and collects water in any low spot. A curved surface, pulled from opposite directions, resists load in both directions at once.',
+          'Pre-tension is what makes this work. Each edge is pulled until the fabric has no slack anywhere, so wind cannot make it flutter and rain cannot sit on it. Without enough pre-tension the fabric sags, water ponds and the roof is overloaded.',
+        ],
+        items: [
+          'Saddle (hypar): two high corners and two low corners, so water runs off toward the low points.',
+          'Cone: fabric pulled up to a mast or ring, with a steep fall on every side.',
+          'Arch or barrel: fabric over arches, with a constant fall along the length.',
+        ],
+        after: ['The common rule is the same for all of them: every part of the fabric needs a fall to a drain point, and no flat or loose area.'],
+      },
+      {
+        kind: 'section',
+        h2: 'Parts of a tensile structure',
+        items: [
+          'Membrane: the PVC-coated fabric that forms the roof.',
+          'Masts, columns or arches: steel members that lift the fabric to its high points.',
+          'Cables and edge fittings: steel cables and plates along the fabric edge that carry the tension into the frame.',
+          'Anchors: steel anchor points that hold the pull from the fabric and cables.',
+          'Foundations: concrete footings that resist uplift in wind as well as the weight of the frame.',
+        ],
+        after: ['If any one of these is under-sized, the others cannot make up for it. That is why the fabric, steel and footings are designed together for each site.'],
       },
       {
         kind: 'section',
         h2: 'Common shapes',
         items: ['Hypar (saddle): four corners, two high and two low.', 'Conical: fabric pulled up to a central ring or mast.', 'Barrel vault: fabric over a series of arches, good for long spans.', 'Cantilever: fabric on arms reaching out from rear columns, used for parking.'],
+        after: ['Our guide to tensile shapes shows where each one fits.'],
       },
       {
         kind: 'section',
         h2: 'Fabrics',
-        paras: ['HDPE shade cloth is breathable and economical; PVC is waterproof; PVDF adds a self-cleaning top coat and a longer life; PTFE glass-fibre is used for landmark roofs that must last decades. See our fabric comparison for lifespans and prices.'],
+        paras: ['HDPE shade cloth is breathable and economical, but it is a shade cloth and does not stop rain. Coated PVC fabric is waterproof, which is why it is the usual choice for car parking and walkways. PVDF adds a self-cleaning top coat, and PTFE glass-fibre is used for landmark roofs. Our fabric comparison explains how the grades differ.'],
+      },
+      {
+        kind: 'section',
+        h2: 'Strengths and limits',
+        paras: ['A tensile roof is light, covers wide spans with few columns and can be made in many shapes. It also lets a soft, even light through. It is not the right answer for every job.'],
+        items: [
+          'Strength: wide open space under a light roof, with few columns.',
+          'Strength: PVC fabric is waterproof and can be fabricated in our workshop before it comes to site.',
+          'Limit: wind design matters. The frame, anchors and footings must be sized for local gusts, and the fabric must be tight.',
+          'Limit: fabric can slacken over time, so a structure should be checked and re-tensioned when needed.',
+          'Limit: a fabric roof is not a heat-insulated slab. It cuts direct sun and heat but is not a substitute for an insulated roof where that is needed.',
+        ],
       },
       {
         kind: 'section',
         h2: 'What decides the cost',
         paras: ['The cost depends on the fabric grade, the area and span, the steel and the foundations. We quote every structure for its own site after a free survey; our cost guide explains what moves the price.'],
       },
-      { kind: 'links', h2: 'Related', links: [['/tensile-structures', 'Tensile structures in Pakistan'], ['/blog/pvc-vs-pvdf-vs-hdpe-tensile-fabric', 'Fabric comparison'], ['/car-parking-shade-price', 'Cost guide']] },
+      {
+        kind: 'section',
+        h2: 'Where we build them',
+        paras: [`Muzzayan Tensile Engineering designs, fabricates and installs tensile structures from workshops on Ferozepur Road in Lahore and in G-12/4 near Suzuki Stop in Islamabad. Engr. Shaukat Rauf leads the engineering. Call or WhatsApp ${phone}, open 24 hours, for a free site survey. Every structure carries a structural warranty up to 15 years.`],
+      },
+      { kind: 'links', h2: 'Related', links: [['/tensile-structures', 'Tensile structures in Pakistan'], ['/blog/tensile-shapes-explained', 'Tensile shapes explained'], ['/blog/pvc-vs-pvdf-vs-hdpe-tensile-fabric', 'Fabric comparison'], ['/car-parking-shade-price', 'Cost guide'], ['/blog/tensile-shade-maintenance-guide', 'Tensile shade maintenance guide']] },
     ],
-    faqs: has([faq('What materials do you use?'), faq('How much does a car parking shade cost in Pakistan?')]),
+    faqs: [
+      { question: 'Is a tensile structure waterproof?', answer: 'Yes, when it is made from coated PVC fabric, which is waterproof, and the fabric is kept tight so water runs off instead of pooling. HDPE shade cloth is breathable and is not waterproof.' },
+      { question: 'How is a tensile structure different from a normal shed?', answer: 'A normal shed carries load through rigid sheets and purlins. A tensile structure carries load through pre-stressed fabric in tension, so it uses less material and can take curved shapes.' },
+      { question: 'What warranty does a tensile structure carry?', answer: 'Our tensile structures carry a structural warranty up to 15 years. We confirm the exact terms in the written quotation after a free site survey.' },
+      { question: 'Tensile structure kya hota hai?', answer: 'Tensile structure ek chhat hoti hai jis mein fabric ko steel ke sathon par kheench kar tight lagaya jata hai. Fabric tension mein load uthata hai, is liye kam material se bara hissa dhak jata hai.' },
+      ...has([faq('What materials do you use?'), faq('How much does a car parking shade cost in Pakistan?')]),
+    ],
   },
 
   // 11 Urdu ───────────────────────────────────────────────────────
@@ -1750,10 +1801,10 @@ export const ARTICLES: TopicDef[] = [
       'Islamabad and Rawalpindi get sudden spring hail. What makes a car shade hail-resistant: fabric, tension, slope and frame, and when a shade needs checking.',
     eyebrow: 'Guide · Islamabad weather',
     h1: 'Hail Proof Car Shade in Islamabad',
-    lead: 'A spring hailstorm in Islamabad or Rawalpindi can dent a car roof and crack a windscreen in minutes. A well-built tensile shade protects the car because the fabric gives slightly and sheds the hail. A poorly built one can tear or collapse under the weight of ice and water. The difference is in the details.',
+    lead: 'A hail proof car shed in Islamabad is a tight, sloped PVC tensile fabric shade on a frame sized for wind: the fabric gives slightly under each stone and sheds the hail. A spring hailstorm in Islamabad or Rawalpindi can dent a car roof and crack a windscreen in minutes, while a loose or flat cover can tear or hold water and ice. The difference is in the details.',
     ogImage: '/images/hero_flagship.jpg',
     breadcrumbParent: ['/blog', 'Blog'],
-    article: { published: '2026-12-01', updated: '2026-12-01', readMins: 5 },
+    article: { published: '2026-12-01', updated: '2026-12-12', readMins: 5 },
     blocks: [
       {
         kind: 'section',
@@ -1772,12 +1823,25 @@ export const ARTICLES: TopicDef[] = [
           'Frame and foundations: sized for wind gusts, which often arrive with hail.',
         ],
       },
+         {
+        kind: 'section',
+        h2: 'Hail net or PVC fabric shed?',
+        paras: [
+          'A hail net slows and catches stones, but it is thin, it lets water through and it is often fitted flat. A flat or loose net can sag under a load of hail and touch the car. It can also stretch or tear in a big storm.',
+          'A PVC fabric shed is different. The coated fabric is stretched tight with a slope, so stones bounce and slide off and water drains away. It also gives shade and rain cover every day, not only in a storm. A net can be a short-term cover, but for a car you park daily a sloped, tight fabric shed on a proper frame is the more dependable choice.',
+        ],
+      },
       {
         kind: 'section',
-        h2: 'After a storm',
-        paras: [
-          'Look for sagging, water pockets or loosened fixings. Clear any built-up ice or debris gently with a soft brush, never a sharp tool. If the fabric has gone slack, call us to re-tension it before the next storm.',
+        h2: 'After a hail storm: what to check',
+        items: [
+          'Fabric tension: it should still be tight, with no slack or ripples.',
+          'Water pockets: look for any spot where water or ice sits.',
+          'Edge fittings: check the cable, plates and edge for tears or slipping.',
+          'Bolts: check that anchor and frame bolts are tight.',
+          'Footings: look for cracks or movement at the base of each column.',
         ],
+        after: ['Clear ice or debris gently with a soft brush, never a sharp tool. If anything looks wrong, call for a free site survey before the next storm.'],
       },
       {
         kind: 'section',
@@ -1791,6 +1855,7 @@ export const ARTICLES: TopicDef[] = [
         h2: 'Related',
         links: [
           ['/car-parking-shades-islamabad', 'Car parking sheds in Islamabad'],
+          ['/blog/pvc-tensile-shade-explained', 'PVC tensile shade explained'],
           ['/blog/can-tensile-shades-survive-storms', 'Can tensile shades survive storms?'],
           ['/blog/tensile-shade-maintenance-guide', 'Tensile shade maintenance guide'],
           ['/car-parking-shades-rawalpindi', 'Car parking shades in Rawalpindi'],
@@ -1799,6 +1864,8 @@ export const ARTICLES: TopicDef[] = [
     ],
     faqs: [
       { question: 'Kya tensile shade ole (hail) mein phat jata hai?', answer: 'Achi tension, sahi slope aur mota coated fabric ho to nahi. Ole takra kar phisal jate hain. Dheela fabric jis mein paani ya baraf jama ho, wahi kharab hota hai.' },
+      { question: 'Is a hail net enough over a car, or do I need a PVC fabric shed?', answer: 'A net can slow hail but is thin, lets water through and sags if fitted flat. A tight, sloped PVC fabric shed sheds hail and rain every day. For a car you park daily, the fabric shed is the more dependable choice. A free site survey will confirm what suits your car porch.' },
+      { question: 'Can I get a hail proof car shed in Islamabad?', answer: 'Yes. Our Islamabad workshop is in G-12/4 near Suzuki Stop. We build tight, sloped PVC fabric sheds sized for wind. Call 0302 4001063, open 24 hours, for a free site survey.' },
       { question: 'Should I check my shade after a hailstorm?', answer: 'Yes. Look for sagging, pockets of water or loose fixings, and call us to re-tension if needed.' },
     ],
   },

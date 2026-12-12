@@ -395,7 +395,7 @@ export const ARTICLES: TopicDef[] = [
         h2: 'What we include in an industrial shed',
         items: solutions.find((s) => s.slug === 'industrial-sheds')!.features,
       },
-      { kind: 'links', h2: 'Related', links: [['/industrial-sheds', 'Industrial sheds in Pakistan'], ['/industrial-sheds-lahore', 'Industrial sheds in Lahore'], ['/industrial-sheds-islamabad', 'Industrial sheds in Islamabad']] },
+      { kind: 'links', h2: 'Related', links: [['/industrial-sheds', 'Industrial sheds in Pakistan'], ['/industrial-sheds-lahore', 'Industrial sheds in Lahore'], ['/blog/dairy-farm-shed-design-guide', 'Dairy farm shed design guide'], ['/industrial-sheds-islamabad', 'Industrial sheds in Islamabad']] },
     ],
     faqs: [],
   },

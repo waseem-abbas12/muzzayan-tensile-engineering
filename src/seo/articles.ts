@@ -67,7 +67,7 @@ export const ARTICLES: TopicDef[] = [
         kind: 'section',
         h2: '7. Traditional 4-post shed',
         paras: [
-          'Four columns, one at each corner. It is the cheapest to build because it needs the least steel, but the front columns get in the way of car doors and turning. It makes sense on wide, open plots where space is not tight.',
+          'Four columns, one at each corner. It is the lower-cost option to build because it needs the least steel, but the front columns get in the way of car doors and turning. It makes sense on wide, open plots where space is not tight.',
         ],
       },
       {
@@ -120,6 +120,7 @@ export const ARTICLES: TopicDef[] = [
         kind: 'links',
         h2: 'Related',
         links: [
+          ['/car-parking-shades', 'car parking shades'],
           ['/cantilever-car-parking-shades', 'Cantilever car parking shades'],
           ['/car-porch-shades', 'Car porch shades'],
           ['/car-parking-shade-price', 'What decides the price'],
@@ -204,7 +205,7 @@ export const ARTICLES: TopicDef[] = [
       'Which car shade is better in Pakistan’s heat: tensile fabric, fiberglass or polycarbonate sheet? Heat, noise, lifespan, looks and cost compared honestly.',
     eyebrow: 'Guide · Materials',
     h1: 'Tensile Fabric vs Fiberglass vs Polycarbonate: Which Car Shade Is Better?',
-    lead: 'For car parking in Lahore and Islamabad, tensile fabric (PVC or PVDF) is usually the better choice: it stays cooler underneath, is quiet in rain, and lasts 15–25 years. Fiberglass and polycarbonate sheets cost less up front and block rain completely, but they trap heat, can turn brittle and discoloured in strong sun, and are noisy in rain and hail.',
+    lead: 'For car parking in Lahore and Islamabad, tensile fabric (PVC or PVDF) is usually the better choice: it stays cooler underneath, is quiet in rain, and is designed for long service. Fiberglass and polycarbonate sheets cost less up front and block rain completely, but they trap heat, can turn brittle and discoloured in strong sun, and are noisy in rain and hail.',
     ogImage: '/images/detail.jpg',
     breadcrumbParent: ['/blog', 'Blog'],
     article: { published: PUB, updated: PUB, readMins: 6 },
@@ -216,7 +217,7 @@ export const ARTICLES: TopicDef[] = [
         rows: [
           ['Heat underneath', 'Cool — reflects much of the sun', 'Hot — traps heat', 'Hot unless tinted'],
           ['Rain noise', 'Quiet', 'Noisy', 'Noisy, loud in hail'],
-          ['Lifespan', '15–20 years (PVC), 20–25+ (PVDF)', 'Fades and turns brittle in strong sun', 'Can yellow and crack over time'],
+          ['Lifespan', 'Longer-term (PVC), longest with PVDF', 'Fades and turns brittle in strong sun', 'Can yellow and crack over time'],
           ['Looks', 'Modern curved shapes', 'Flat, plain', 'Flat or curved, clear or tinted'],
           ['Up-front cost', 'Medium to high', 'Low', 'Low to medium'],
         ],
@@ -482,7 +483,7 @@ export const ARTICLES: TopicDef[] = [
       'A buyer’s checklist for commercial car parking shades: layout, double cantilever bays, fabric grade, lighting, drainage, approvals and a fair tender comparison.',
     eyebrow: 'Guide · Commercial',
     h1: 'Car Parking Shades for Plazas, Hospitals, Schools and Housing Societies',
-    lead: 'For commercial car parks, the best value usually comes from double cantilever shades over two facing rows, PVC or PVDF fabric for full rain cover, and lighting and drainage planned from day one. Ask every bidder to quote the same fabric grade, steel specification and warranty, or the cheapest quote will often be the weakest shade.',
+    lead: 'For commercial car parks, the good value usually comes from double cantilever shades over two facing rows, PVC or PVDF fabric for full rain cover, and lighting and drainage planned from day one. Ask every bidder to quote the same fabric grade, steel specification and warranty, or the lowest quote will often be the weakest shade.',
     ogImage: '/images/project_cantilever_parking.jpg',
     breadcrumbParent: ['/blog', 'Blog'],
     article: { published: PUB, updated: PUB, readMins: 6 },
@@ -705,7 +706,7 @@ export const ARTICLES: TopicDef[] = [
           'Noise: fabric is quiet in rain; metal sheet is loud during monsoon showers, which disturbs prayer and khutbah.',
           'Light: fabric lets soft daylight through, so the sahn does not feel dark.',
           'Look: tensile shapes can be designed to sit respectfully around domes and minarets.',
-          'Life: our international-grade fabric is heat proof and waterproof and designed for up to 20 years of service with basic care.',
+          'Life: our international-grade fabric is heat proof and waterproof and designed for long service with basic care.',
         ],
       },
       {
@@ -1716,6 +1717,7 @@ export const ARTICLES: TopicDef[] = [
         kind: 'links',
         h2: 'Related',
         links: [
+          ['/tensile-marquee-structures', 'Tensile marquee structures'],
           ['/tensile-structures', 'Tensile structures in Pakistan'],
           ['/tensile-structures-lahore', 'Tensile structures in Lahore'],
           ['/tensile-structures-islamabad', 'Tensile structures in Islamabad'],
@@ -1972,7 +1974,7 @@ export const ARTICLES: TopicDef[] = [
         h2: 'Replace: when the fabric has reached the end of its life',
         paras: [
           'Fabric ages fastest in strong sun, dust and polluted air. Cheap HDPE net and thin uncoated sheet wear out much sooner than coated PVC or PVDF membranes. When the fabric is brittle, discoloured right through, leaking in several places or tearing easily, it is time for new fabric.',
-          'Replacing the fabric is also a chance to upgrade. Many older shades in Lahore and Rawalpindi were built with HDPE net, which lets rain through. Changing to a coated PVC or PVDF membrane makes the same shade fully waterproof. Our international-grade fabric is heat proof and waterproof and is designed for up to 20 years of service.',
+          'Replacing the fabric is also a chance to upgrade. Many older shades in Lahore and Rawalpindi were built with HDPE net, which lets rain through. Changing to a coated PVC or PVDF membrane makes the same shade fully waterproof. Our international-grade fabric is heat proof and waterproof and designed for long service with basic care.',
         ],
       },
       {
@@ -3206,7 +3208,7 @@ export const ARTICLES: TopicDef[] = [
       'How long PVC and PVDF tensile fabrics last in Pakistan’s sun, what shortens their life, and how to get the fabric grade and warranty in writing.',
     eyebrow: 'Guide · Fabrics',
     h1: 'PVC vs PVDF Tensile Fabric: Real Lifespan in Pakistan',
-    lead: 'Two shades can look identical on the day they go up and age very differently. The difference is mostly in the fabric coating. PVC-coated polyester typically lasts around 15 to 20 years, while fabric with a PVDF top coat lasts longer and stays cleaner. But the label alone does not decide the lifespan: fabric weight, tension, installation and the local climate all matter. This guide explains what to compare and what to get in writing.',
+    lead: 'Two shades can look identical on the day they go up and age very differently. The difference is mostly in the fabric coating. PVC-coated polyester is built for long service, while fabric with a PVDF top coat lasts longer and stays cleaner. But the label alone does not decide the lifespan: fabric weight, tension, installation and the local climate all matter. This guide explains what to compare and what to get in writing.',
     ogImage: '/images/detail.jpg',
     breadcrumbParent: ['/blog', 'Blog'],
     article: { published: '2026-12-04', updated: '2026-12-04', readMins: 6 },
@@ -3223,12 +3225,12 @@ export const ARTICLES: TopicDef[] = [
         kind: 'section',
         h2: 'Typical lifespan, and why it varies',
         items: [
-          'PVC-coated fabric: typically around 15 to 20 years when properly tensioned.',
+          'PVC-coated fabric: built for long service when properly tensioned.',
           'PVDF top-coated fabric: longer, and it stays cleaner and brighter through those years.',
           'Cheap uncoated or lightly coated fabrics: far shorter, often cracking or turning brittle within a few summers.',
         ],
         paras: [
-          'Our fabrics are international grade, heat proof and waterproof, and designed for up to 20 years of service. In Lahore’s summer sun and Islamabad’s hail and monsoon storms, how well the fabric is installed matters as much as which coating it has.',
+          'Our fabrics are international grade, heat proof and waterproof, and designed for long service. In Lahore’s summer sun and Islamabad’s hail and monsoon storms, how well the fabric is installed matters as much as which coating it has.',
         ],
       },
       {

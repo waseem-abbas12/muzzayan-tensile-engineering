@@ -72,7 +72,7 @@ export const CityPage: React.FC<CityPageProps> = ({ cityKey, setActivePage, open
         </h2>
         <p className="text-sm text-slate-700 dark:text-slate-300 leading-relaxed">
           {company.name} builds car parking shades and tensile structures in {city.name} with international-grade fabric that is
-          heat proof and waterproof, on hot-dip galvanized steel, designed for a service life of up to 20 years. Every project is
+          heat proof and waterproof, on hot-dip galvanized steel, designed for long service with basic care. Every project is
           measured, designed and quoted after a free site survey anywhere in {city.name}, and we work across Pakistan from our
           workshops in Lahore and Islamabad.
         </p>

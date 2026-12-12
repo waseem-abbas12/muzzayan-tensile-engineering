@@ -376,7 +376,7 @@ export const faqCategories = [
       },
       {
         "question": "Which is better for a parking shade: HDPE, PVC or PVDF?",
-        "answer": "HDPE is the most affordable and breathable but not waterproof, lasting about 7–10 years. PVC coated fabric is fully waterproof and lasts 15–20 years. PVDF-coated fabric has a self-cleaning top coat and lasts 25+ years, making it the best long-term value for commercial and premium residential projects."
+        "answer": "HDPE is the most affordable and breathable but not waterproof, with a shorter service life. PVC coated fabric is fully waterproof and built for longer service. PVDF-coated fabric has a self-cleaning top coat and suits the longest-term use, making it good long-term value for commercial and premium residential projects."
       }
     ]
   },
@@ -596,7 +596,7 @@ export const locations: Record<string, LocationData> = {
       },
       {
         "question": "How does tensile fabric compare with fiberglass or corrugated sheets in Lahore?",
-        "answer": "Fiberglass and metal sheets trap heat, rattle loudly in rain, discolor, and become brittle in Lahore's UV sunlight within 2–3 years. Tensile PVDF fabrics reflect radiant heat, reduce temperature underneath by up to 15°C, are virtually silent during rain, and carry a 10–15 year lifespan."
+        "answer": "Fiberglass and metal sheets trap heat, rattle loudly in rain, discolor, and become brittle in Lahore's UV sunlight over time. Tensile PVDF fabrics reflect radiant heat, reduce temperature underneath by up to 15°C, are virtually silent during rain, and are designed for long service with basic care."
       }
     ],
     "email": "info@muzzayantensile.com"
@@ -954,7 +954,7 @@ export const engineeringFabrics = [
     "name": "International grade PVDF-coated fabric",
     "tensile": "2,800 N/5cm",
     "tear": "350 N",
-    "lifespan": "20–25 Years",
+    "lifespan": "Long-term service",
     "weight": "900–1,050 g/m²",
     "fire": "Class B1 (Flame Retardant)",
     "uses": "Cantilever parking bays, commercial tensile roofs, airport canopies",
@@ -965,7 +965,7 @@ export const engineeringFabrics = [
     "name": "Commercial HDPE Shade Cloth",
     "tensile": "480 N/5cm",
     "tear": "110 N",
-    "lifespan": "7–10 Years",
+    "lifespan": "Shorter-term service",
     "weight": "320–340 g/m²",
     "fire": "Class B2",
     "uses": "Residential car porch, swimming pool side, school playgrounds",
@@ -976,7 +976,7 @@ export const engineeringFabrics = [
     "name": "PTFE Glass Fibre Architectural Membrane",
     "tensile": "4,200 N/5cm",
     "tear": "500 N",
-    "lifespan": "30–35+ Years",
+    "lifespan": "Long-term service",
     "weight": "1,150–1,350 g/m²",
     "fire": "Class A1 (Non-Combustible)",
     "uses": "National landmarks, international stadium roofs, mega-terminal canopies",
@@ -987,7 +987,7 @@ export const engineeringFabrics = [
     "name": "ETFE Fluoropolymer Foil Cushions",
     "tensile": "50 N/mm²",
     "tear": "High Elasticity",
-    "lifespan": "25–30 Years",
+    "lifespan": "Long-term service",
     "weight": "175–350 g/m²",
     "fire": "Class B1 (Self-Extinguishing)",
     "uses": "Botanical gardens, skylights, shopping mall domes, sports stadiums",
@@ -998,7 +998,7 @@ export const engineeringFabrics = [
     "name": "Multi-Wall Polycarbonate Structural Sheets",
     "tensile": "High Impact (250x glass)",
     "tear": "Rigid",
-    "lifespan": "12–15 Years",
+    "lifespan": "Medium-term service",
     "weight": "1,800–2,500 g/m²",
     "fire": "Class B1",
     "uses": "Factory daylight monitors, covered overhead bridges, perimeter walkways",

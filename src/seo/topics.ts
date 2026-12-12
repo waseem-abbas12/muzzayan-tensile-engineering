@@ -522,7 +522,7 @@ export const MORE_TOPICS: TopicDef[] = [
         h2: 'What is PVC tensile fabric?',
         paras: [
           'PVC tensile fabric is a strong woven polyester base coated on both sides with PVC. The coating makes it waterproof and protects it from UV; a top lacquer helps it shed dust and keep its colour. Thicker, better-coated grades last longer and stay tight on the frame.',
-          'Our international-grade PVC fabric is heat proof and waterproof and is designed for up to 20 years of service with basic care.',
+          'Our international-grade PVC fabric is heat proof and waterproof and is designed for long service with basic care.',
         ],
       },
       {
@@ -607,7 +607,7 @@ export const MORE_TOPICS: TopicDef[] = [
       {
         question: 'PVC fabric shade kitne saal chalta hai?',
         answer:
-          'Hamara international PVC fabric heat proof aur waterproof hai aur theek dekh bhaal ke saath takreeban 20 saal tak chalne ke liye banaya gaya hai.',
+          'Hamara international PVC fabric heat proof aur waterproof hai aur lambi umar ke liye, theek dekh bhaal ke saath banaya gaya hai.',
       },
       {
         question: 'Do you make PVC tensile sheds in Lahore and Islamabad?',
@@ -694,6 +694,8 @@ export const MORE_TOPICS: TopicDef[] = [
           ['/blog/pvc-tensile-shade-explained', 'PVC Tensile Shade: What to Check'],
           ['/blog/iron-shed-vs-steel-structure', 'Iron Shed or Engineered Steel Shed?'],
           ['/blog/motorcycle-parking-shed-guide', 'Motorcycle Parking Sheds for Staff'],
+          ['/blog/shop-front-awning-shade-guide', 'Shop Front Awning and Shade Guide'],
+          ['/blog/petrol-pump-forecourt-canopy-guide', 'Petrol Pump Forecourt Canopy Guide'],
           ['/blog/car-parking-shade-price-urdu', 'کار پارکنگ شیڈ کی قیمت کیسے طے ہوتی ہے (اردو)'],
         ],
       },
@@ -709,7 +711,7 @@ export const MORE_TOPICS: TopicDef[] = [
     description: 'Compare HDPE, PVC, PVDF and PTFE shade fabrics: lifespan, waterproofing, weight, fire rating and best uses in Pakistan.',
     eyebrow: 'Guide · Fabrics',
     h1: 'PVC vs PVDF vs HDPE: Which Tensile Fabric Should You Choose?',
-    lead: 'HDPE is the cheapest and breathable but not waterproof (7–10 years); PVC is fully waterproof and lasts 15–20 years; PVDF adds a self-cleaning top coat and lasts 20–25+ years; PTFE glass-fibre lasts 30+ years for landmark roofs. For most homes HDPE or PVC is enough; for offices, plazas and premium villas PVDF is the best long-term value.',
+    lead: 'HDPE is the lower-cost option and breathable but not waterproof, with a shorter service life; PVC is fully waterproof and built for longer service; PVDF adds a self-cleaning top coat for longer-term use; PTFE glass-fibre suits landmark roofs. For most homes HDPE or PVC is enough; for offices, plazas and premium villas PVDF is good long-term value.',
     ogImage: '/images/detail.jpg',
     breadcrumbParent: ['/blog', 'Blog'],
     blocks: [
@@ -726,7 +728,7 @@ export const MORE_TOPICS: TopicDef[] = [
         items: [
           'Budget car porch, garden or play area where some rain can pass through: HDPE shade cloth.',
           'Home or office parking that must stay dry: German PVC coated fabric.',
-          'Commercial plazas, premium villas and anything you want to look new for 20+ years: PVDF.',
+          'Commercial plazas, premium villas and anything you want to keep looking new for the long term: PVDF.',
           'Stadiums, airports and landmark roofs: PTFE glass-fibre membrane.',
         ],
       },
@@ -742,7 +744,7 @@ export const MORE_TOPICS: TopicDef[] = [
     description: 'Tensile shade lifespan by fabric — HDPE 7–10 years, PVC 15–20, PVDF 25+, PTFE 30+ — and how heat, UV, dust and monsoon affect it in Lahore and Islamabad.',
     eyebrow: 'Guide · Lifespan',
     h1: 'How Long Does a Tensile Shade Last in Pakistan?',
-    lead: 'A well-built tensile shade lasts 7–10 years with HDPE shade cloth, 15–20 years with PVC, 25+ years with PVDF and 30+ years with PTFE. The steel frame lasts much longer than the fabric when it is hot-dip galvanized and painted, so at the end of the fabric life you usually replace only the membrane.',
+    lead: 'A well-built tensile shade gives the shortest fabric life with HDPE shade cloth, longer with PVC, and longer-term service with PVDF and PTFE. The steel frame lasts much longer than the fabric when it is hot-dip galvanized and painted, so at the end of the fabric life you usually replace only the membrane.',
     ogImage: '/images/detail.jpg',
     breadcrumbParent: ['/blog', 'Blog'],
     blocks: pick<TopicBlock>([
@@ -772,7 +774,7 @@ export const MORE_TOPICS: TopicDef[] = [
     description: 'Ten checks before you hire a car parking shade or tensile structure company in Lahore or Islamabad: fabric brand, steel spec, warranty, site survey and more.',
     eyebrow: 'Guide · Buying checklist',
     h1: 'How to Choose a Tensile Shade Company: 10 Checks',
-    lead: 'Before you pay an advance for a car parking shade or tensile structure, check these ten things. They separate a shade that lasts 20 years from one that sags, leaks or rusts in two.',
+    lead: 'Before you pay an advance for a car parking shade or tensile structure, check these ten things. They separate a shade built for long service from one that sags, leaks or rusts in two.',
     ogImage: '/images/project_cantilever_parking.jpg',
     breadcrumbParent: ['/blog', 'Blog'],
     blocks: [

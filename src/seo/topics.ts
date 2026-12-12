@@ -741,7 +741,7 @@ export const MORE_TOPICS: TopicDef[] = [
     path: '/blog/how-long-does-a-tensile-shade-last',
     label: 'How Long Does a Tensile Shade Last',
     title: 'How Long Does a Tensile Shade Last in Pakistan? | MTE',
-    description: 'Tensile shade lifespan by fabric — HDPE 7–10 years, PVC 15–20, PVDF 25+, PTFE 30+ — and how heat, UV, dust and monsoon affect it in Lahore and Islamabad.',
+    description: 'How long a tensile shade lasts depends on fabric grade, tension, steel finish and upkeep. See how heat, UV, dust and monsoon affect it in Lahore and Islamabad.',
     eyebrow: 'Guide · Lifespan',
     h1: 'How Long Does a Tensile Shade Last in Pakistan?',
     lead: 'A well-built tensile shade gives the shortest fabric life with HDPE shade cloth, longer with PVC, and longer-term service with PVDF and PTFE. The steel frame lasts much longer than the fabric when it is hot-dip galvanized and painted, so at the end of the fabric life you usually replace only the membrane.',

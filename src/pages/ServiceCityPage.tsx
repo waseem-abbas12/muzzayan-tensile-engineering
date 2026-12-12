@@ -162,8 +162,7 @@ export const ServiceCityPage: React.FC<ServiceCityPageProps> = ({ serviceKey, ci
           <>
             <p className="text-sm text-slate-700 dark:text-slate-300 leading-relaxed">
               The cost of a tensile structure in {city.name} depends on the covered area and span, the fabric grade (PVC, PVDF or
-              PTFE), the steel and the foundations. We use international-grade, heat proof and waterproof fabric designed for up
-              to 20 years of service. After a free site survey we send a written quotation with the design. Call or WhatsApp{' '}
+              PTFE), the steel and the foundations. We use international-grade, heat proof and waterproof fabric. After a free site survey we send a written quotation with the design. Call or WhatsApp{' '}
               {company.phoneFormatted}.
             </p>
           </>

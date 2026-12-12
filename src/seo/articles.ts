@@ -17,12 +17,12 @@ export const ARTICLES: TopicDef[] = [
     key: 'blog-designs',
     path: '/blog/car-parking-shade-designs-pakistan',
     label: 'Car Parking Shade Designs',
-    title: 'Car Parking Shade Designs: 7 Types with Photos | MTE',
+    title: 'Car Parking Shed & Shade Designs: 7 Types | MTE',
     description:
-      'Cantilever, double cantilever, butterfly, pyramid, conical, wall-mounted and 4-post car parking shades — how each works, where it fits and what it costs.',
+      'Cantilever, double cantilever, butterfly, pyramid, conical, wall-mounted and 4-post car parking shed designs: how each works, how many posts it needs and where it fits.',
     eyebrow: 'Guide · Designs',
-    h1: 'Car Parking Shade Designs in Pakistan: 7 Types Explained',
-    lead: 'There are seven common car parking shade designs in Pakistan: single cantilever, double cantilever, butterfly, pyramid, conical, wall-mounted and the traditional 4-post shed. For a house in DHA or Bahria Town the single cantilever is usually the best fit, because it leaves the front completely open; for large car parks the double cantilever or butterfly covers two rows of cars from one line of columns.',
+    h1: 'Car Parking Shed and Shade Designs in Pakistan: 7 Types Explained',
+    lead: 'There are seven common car parking shed and shade designs in Pakistan: single cantilever, double cantilever, butterfly, pyramid, conical, wall-mounted and the traditional 4-post shed. For a house in DHA or Bahria Town the single cantilever is usually the best fit, because it leaves the front completely open; for large car parks the double cantilever or butterfly covers two rows of cars from one line of columns.',
     ogImage: '/images/project_cantilever_parking.jpg',
     breadcrumbParent: ['/blog', 'Blog'],
     article: { published: PUB, updated: PUB, readMins: 7 },
@@ -71,6 +71,28 @@ export const ARTICLES: TopicDef[] = [
         ],
       },
       {
+        kind: 'section',
+        h2: 'Roof options for each design',
+        paras: [
+          'Any of these frames can carry different roofs. PVC tensile fabric is waterproof and light, polycarbonate lets light through but can feel hot underneath, fiberglass and metal sheet are rigid but noisier in rain. The frame design decides the posts and the look; the roof decides heat, noise and light.',
+          'We compare the roofs in detail in our guide to tensile, fiberglass and polycarbonate shades.',
+        ],
+      },
+      {
+        kind: 'section',
+        h2: 'How much space each design needs',
+        paras: [
+          'Plan about 3 m of width and 5.5 m of depth per car. A cantilever needs a solid footing line at the back, a wall-mounted shade needs a sound wall, and a 4-post shed needs room for four footings. Use the calculator to try your own driveway.',
+        ],
+      },
+      {
+        kind: 'section',
+        h2: 'Designs for offices, plazas and societies',
+        paras: [
+          'For many cars, the double cantilever or multi-bay rows on one post line cover two rows of cars with the fewest columns in the way of traffic.',
+        ],
+      },
+      {
         kind: 'compare',
         h2: 'Which design fits your site',
         headers: ['Design', 'Columns', 'Best for', 'Relative steel cost'],
@@ -101,6 +123,11 @@ export const ARTICLES: TopicDef[] = [
           ['/cantilever-car-parking-shades', 'Cantilever car parking shades'],
           ['/car-porch-shades', 'Car porch shades'],
           ['/car-parking-shade-price', 'What decides the price'],
+          ['/car-parking-shed-size-calculator', 'Parking shed size calculator'],
+          ['/blog/car-parking-shade-size-guide', 'Car parking shade size guide'],
+          ['/blog/tensile-vs-fiberglass-vs-polycarbonate-shades', 'Tensile vs fiberglass vs polycarbonate shades'],
+          ['/blog/car-parking-shades-for-commercial-buildings', 'Car parking shades for commercial buildings'],
+          ['/blog/apartment-society-parking-shade-guide', 'Apartment and society parking shade guide'],
         ],
       },
     ],

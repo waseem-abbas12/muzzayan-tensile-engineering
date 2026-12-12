@@ -77,3 +77,5 @@ Ready-to-paste articles are in seo/offpage/. Each is unique: do not paste the we
 | Pinterest | 3 pins live (12-08) |
 | Hotfrog | owner says listed; unverified, low value (no PK domain) |
 | Bizpages, Pakistani Yellow Pages | not loading from automation browser; skipped |
+
+Run 2026-12-12 (daily off-page task): built-in browser aur Chrome dono unreachable (Waseem ka computer offline/sleep). Koi listing, pin ya article submit nahi hua; next rows wohi rahengi (lookup.pk, pakbd.com).

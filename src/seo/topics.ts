@@ -317,6 +317,7 @@ export const TOPICS: TopicDef[] = [
     solutionSlug: 'industrial-sheds',
     blocks: [
       { kind: 'links', h2: 'Industrial sheds by city', links: cityLinks('industrial-sheds', ['lahore', 'islamabad', 'rawalpindi'], 'Industrial sheds') },
+      { kind: 'links', h2: 'Dairy and farm sheds', links: [['/blog/dairy-farm-shed-design-guide', 'Dairy farm shed design guide']] },
       { kind: 'solution', slug: 'industrial-sheds', h2: 'Specifications and scope' },
       {
         kind: 'bullets',

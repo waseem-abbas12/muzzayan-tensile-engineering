@@ -24,7 +24,7 @@ const SHOWCASES: ShowcaseItem[] = [
     specs: [
       { label: 'Wind Load Rating', value: '144 km/h (BS 6399)' },
       { label: 'Front Clearance', value: '100% Column-Free' },
-      { label: 'Warranty', value: '15 Years Turnkey' }
+      { label: 'Warranty', value: 'Structural, up to 15 years' }
     ]
   },
   {
@@ -38,7 +38,7 @@ const SHOWCASES: ShowcaseItem[] = [
     specs: [
       { label: 'EOT Crane Ready', value: '5 to 25 Ton Ready' },
       { label: 'Corrosion Shield', value: '85+ Microns Galvanized' },
-      { label: 'Structure Life', value: '35+ Years' }
+      { label: 'Structure Finish', value: 'Hot-dip galvanized' }
     ]
   },
   {

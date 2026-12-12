@@ -1,5 +1,6 @@
 import React from 'react';
 import { ProjectGallery } from '../components/ProjectGallery';
+import { TrustStrip } from '../components/TrustStrip';
 import { company } from '../data/siteData';
 import { Award, ShieldCheck, MessageCircle, Calendar } from 'lucide-react';
 
@@ -36,6 +37,8 @@ export const ProjectsPage: React.FC<ProjectsPageProps> = ({ openSurveyModal }) =
           </button>
         </div>
       </div>
+
+      <TrustStrip />
 
       {/* Main Gallery with filters */}
       <ProjectGallery />

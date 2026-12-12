@@ -1,7 +1,8 @@
 import React from 'react';
 import { FaqSection } from '../components/FaqSection';
 import { HelpCircle, MessageCircle, Phone, Calendar } from 'lucide-react';
-import { company } from '../data/siteData';
+import { company, ceo } from '../data/siteData';
+import { TrustStrip } from '../components/TrustStrip';
 
 interface FaqPageProps {
   openSurveyModal: () => void;
@@ -21,7 +22,12 @@ export const FaqPage: React.FC<FaqPageProps> = ({ openSurveyModal }) => {
         <p className="text-base text-slate-600 dark:text-slate-300 mt-3 leading-relaxed">
           Get clear answers on quotes and site surveys, society approvals in DHA and Bahria Town, European PVDF warranty terms, and project installation timelines.
         </p>
+        <p className="text-xs text-slate-500 dark:text-slate-400 mt-3">
+          By <strong>{ceo.name}</strong>, {ceo.title}, Muzzayan Tensile Engineering. Call {ceo.name} on 0302 4001063.
+        </p>
       </div>
+
+      <TrustStrip />
 
       {/* Main FAQ Accordion */}
       <FaqSection />

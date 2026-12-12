@@ -505,25 +505,25 @@ export const locations: Record<string, LocationData> = {
     "pricingGuide": [
       {
         "material": "Commercial HDPE Shade Cloth",
-        "durability": "7–10 Years",
+        "durability": "Shorter-term service",
         "warranty": "5 Years",
         "bestFor": "Residential car porch, swimming pool side, garden sunshade"
       },
       {
         "material": "International grade PVC Fabric (900 GSM)",
-        "durability": "15–20 Years",
+        "durability": "Long-term service",
         "warranty": "10 Years",
         "bestFor": "Cantilever parking bays, DHA residences, commercial drop-offs"
       },
       {
         "material": "PVDF-coated Membrane (self-cleaning top coat)",
-        "durability": "25+ Years",
+        "durability": "Long-term service",
         "warranty": "15 Years",
         "bestFor": "Executive plazas, sports arenas, architectural conic canopies"
       },
       {
         "material": "PTFE Glass Fibre Architectural Membrane",
-        "durability": "30+ Years",
+        "durability": "Long-term service",
         "warranty": "20 Years",
         "bestFor": "Institutional landmarks, stadiums, airport-grade terminals"
       }
@@ -634,25 +634,25 @@ export const locations: Record<string, LocationData> = {
     "pricingGuide": [
       {
         "material": "Commercial HDPE Shade Cloth",
-        "durability": "7–10 Years",
+        "durability": "Shorter-term service",
         "warranty": "5 Years",
         "bestFor": "Residential driveway shade, garden canopy, school play zones"
       },
       {
         "material": "International grade PVC Fabric (900 GSM)",
-        "durability": "15–20 Years",
+        "durability": "Long-term service",
         "warranty": "10 Years",
         "bestFor": "Cantilever parking bays, embassy villas, corporate plazas"
       },
       {
         "material": "PVDF-coated Membrane (self-cleaning top coat)",
-        "durability": "25+ Years",
+        "durability": "Long-term service",
         "warranty": "15 Years",
         "bestFor": "Luxury villas in F-sectors & Chak Shahzad, institutional buildings"
       },
       {
         "material": "Architectural Polycarbonate Canopies",
-        "durability": "12–15 Years",
+        "durability": "Medium-term service",
         "warranty": "8 Years",
         "bestFor": "Waterproof walkways, security check posts, modern car porches"
       }
@@ -759,19 +759,19 @@ export const locations: Record<string, LocationData> = {
     "pricingGuide": [
       {
         "material": "Heavy Commercial HDPE Shade Net",
-        "durability": "7–10 Years",
+        "durability": "Shorter-term service",
         "warranty": "5 Years",
         "bestFor": "Home car porch, school playground, commercial parking lot"
       },
       {
         "material": "Waterproof PVC Tensile Fabric (850 GSM)",
-        "durability": "15–20 Years",
+        "durability": "Long-term service",
         "warranty": "10 Years",
         "bestFor": "Cantilever parking bays, Bahria Town & DHA porches"
       },
       {
         "material": "Architectural Curved PVDF Membrane",
-        "durability": "25+ Years",
+        "durability": "Long-term service",
         "warranty": "15 Years",
         "bestFor": "Commercial plazas, luxury villas, car showrooms"
       }
@@ -870,19 +870,19 @@ export const locations: Record<string, LocationData> = {
     "pricingGuide": [
       {
         "material": "international grade Marine PVDF (Anti-Fungal)",
-        "durability": "15–20 Years",
+        "durability": "Long-term service",
         "warranty": "10 Years",
         "bestFor": "DHA & Clifton coastal villas, commercial parking, hotel drops"
       },
       {
         "material": "French international grade Marine Grade Fabric",
-        "durability": "25+ Years",
+        "durability": "Long-term service",
         "warranty": "15 Years",
         "bestFor": "Luxury beachfront residences, yacht clubs, corporate towers"
       },
       {
         "material": "Australian UV Commercial HDPE Cloth",
-        "durability": "7–10 Years",
+        "durability": "Shorter-term service",
         "warranty": "5 Years",
         "bestFor": "Air-permeable rooftop shades, schools, sports courts"
       }

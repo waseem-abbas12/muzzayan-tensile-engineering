@@ -1,5 +1,6 @@
 import React from 'react';
 import { processSteps, company } from '../data/siteData';
+import { TrustStrip } from '../components/TrustStrip';
 import { CheckCircle2, Clock, Calendar, ArrowRight, ShieldCheck, Compass, Ruler, Hammer } from 'lucide-react';
 
 interface ProcessPageProps {
@@ -20,6 +21,23 @@ export const ProcessPage: React.FC<ProcessPageProps> = ({ openSurveyModal }) => 
         <p className="text-base text-slate-600 dark:text-slate-300 mt-3 leading-relaxed">
           Every shade and tensile membrane structure is custom designed, computer patterned, and professionally tensioned. We manage the complete lifecycle so you never deal with fragmented contractors.
         </p>
+      </div>
+
+      <TrustStrip />
+
+      <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
+        <img
+          src="/images/detail.jpg"
+          alt="Close-up of a stainless steel turnbuckle, cable and fabric corner plate on a white tensile membrane canopy"
+          loading="lazy"
+          className="rounded-2xl w-full h-64 object-cover border border-slate-200 dark:border-slate-800"
+        />
+        <img
+          src="/images/project_cantilever_parking.jpg"
+          alt="White tensile fabric cantilever car parking shade over two cars at a modern house"
+          loading="lazy"
+          className="rounded-2xl w-full h-64 object-cover border border-slate-200 dark:border-slate-800"
+        />
       </div>
 
       {/* Stepped Breakdown */}

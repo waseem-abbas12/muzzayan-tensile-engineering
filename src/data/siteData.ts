@@ -81,6 +81,8 @@ export interface LocationData {
   climateChallenge?: string;
   whyChoosePoints?: { title: string; desc: string }[];
   faqs?: { question: string; answer: string }[];
+  checks?: { title: string; items: string[] };
+  related?: [string, string][];
 }
 
 export const company = {
@@ -751,88 +753,94 @@ export const locations: Record<string, LocationData> = {
       "Rawat Industrial Zone"
     ],
     "stats": {
-      "projects": "50+",
+      "projects": "100+ across Pakistan",
       "experience": "18+ Years",
       "warranty": "15 Years",
       "rating": "4.9 / 5.0"
     },
     "pricingGuide": [
       {
-        "material": "Heavy Commercial HDPE Shade Net",
+        "material": "International grade PVDF-coated fabric",
+        "durability": "Long-term service",
+        "warranty": "Structure: up to 15 years",
+        "bestFor": "Cantilever parking bays and commercial roofs"
+      },
+      {
+        "material": "International grade PVC fabric (waterproof, heat proof)",
+        "durability": "Long-term service",
+        "warranty": "Structure: up to 15 years",
+        "bestFor": "Home car porches and driveways"
+      },
+      {
+        "material": "HDPE shade cloth",
         "durability": "Shorter-term service",
-        "warranty": "5 Years",
-        "bestFor": "Home car porch, school playground, commercial parking lot"
-      },
-      {
-        "material": "Waterproof PVC Tensile Fabric (850 GSM)",
-        "durability": "Long-term service",
-        "warranty": "10 Years",
-        "bestFor": "Cantilever parking bays, Bahria Town & DHA porches"
-      },
-      {
-        "material": "Architectural Curved PVDF Membrane",
-        "durability": "Long-term service",
-        "warranty": "15 Years",
-        "bestFor": "Commercial plazas, luxury villas, car showrooms"
+        "warranty": "Structure: up to 15 years",
+        "bestFor": "Air-permeable shades for schools and sports areas"
       }
     ],
-    "localProjects": [
-      {
-        "title": "Bahria Town Phase 7 Villa Cantilever Shade",
-        "type": "Residential Porch",
-        "area": "180 m²",
-        "location": "Bahria Town Phase 7, Rawalpindi",
-        "image": "/images/project_residence_porch.jpg",
-        "description": "Cantilever double-car shade with zero front pillars allowing easy parking of luxury SUVs with maximum driveway clearance."
-      },
-      {
-        "title": "Askari Residential Gate Tensile Canopy",
-        "type": "Community Security Gate",
-        "area": "260 m²",
-        "location": "Chaklala, Rawalpindi",
-        "image": "/images/project_residential_gate.jpg",
-        "description": "Architectural tensile entrance canopy sheltering security barriers and visiting vehicles with 100% monsoon weatherproofing."
-      },
-      {
-        "title": "Rawat Industrial Warehouse Canopy",
-        "type": "Industrial Logistics",
-        "area": "750 m²",
-        "location": "Rawat Industrial Estate, Rawalpindi",
-        "image": "/images/project_industrial_warehouse.jpg",
-        "description": "High-clearance tensile canopy for freight loading bays with heavy wind-load structural steel framework."
-      }
-    ],
-    "climateChallenge": "Rawalpindi faces harsh monsoon showers, sudden summer dust squalls, and severe sun intensity that damages vehicle paint and upholstery. Our heavy-gauge steel structures are powder-coated or hot-dip galvanized to resist rust and give many years of reliable shade.",
+    "climateChallenge": "Rawalpindi has hot summers, monsoon downpours, sudden dust-and-wind squalls and, at times, hail. A shade here has to keep sun off the car, shed rain quickly and stay firm in gusty wind. We tension the PVC with enough slope for rain and hail to slide off, and the steel frame is galvanised or painted against rust.",
     "whyChoosePoints": [
       {
-        "title": "Workshop Next Door in Islamabad",
+        "title": "Workshop next door in Islamabad",
         "desc": "Rawalpindi is served from our G-12/4 Islamabad workshop, close enough for quick surveys, delivery and installation by our own crew."
       },
       {
-        "title": "Specialized Bahria Town & Askari Designs",
-        "desc": "Designs that suit the rules and house layouts of Bahria Town, DHA Rawalpindi and Askari housing schemes."
+        "title": "Designs for society layouts",
+        "desc": "Designs planned around house layouts and the rules of Bahria Town, DHA Rawalpindi and Cantonment areas, with drawings for the owner's application where needed."
       },
       {
-        "title": "Direct From the Manufacturer",
-        "desc": "You deal with the people who design, fabricate and install the shade, with no middlemen or agents."
+        "title": "Slope for rain and hail",
+        "desc": "Fabric is tensioned with enough slope so heavy rain and hail slide off instead of pooling."
       },
       {
-        "title": "Corrosion-Resistant Steel Framing",
-        "desc": "All hollow structural sections (HSS) sandblasted and coated with epoxy primer and polyurethane automotive finish."
+        "title": "Rust-protected steel framing",
+        "desc": "Steel sections are galvanised or painted, with the finish written in your quotation."
       }
+    ],
+    "checks": {
+      "title": "What to check before building a car parking shade in Rawalpindi",
+      "items": [
+        "Approvals: Cantonment Board areas, Bahria Town and DHA Rawalpindi each have their own rules for permanent structures; confirm with your society or board before fabrication.",
+        "Roof slope and drainage: ask where rain and hail will run off so water does not end up on a neighbour's wall or your gate.",
+        "Gate and street access: narrow lanes and tight gates affect how steel is delivered and lifted, so send the gate width and a photo of the street.",
+        "Column positions: mark any spot where you do not want a pole, such as door swing, gate path or a drain cover.",
+        "Site visit: our Islamabad workshop is close, so call 0302 4001063 for a site visit arrangement and a written quotation."
+      ]
+    },
+    "related": [
+      [
+        "/car-parking-shades",
+        "All car parking shades"
+      ],
+      [
+        "/blog/hail-proof-car-shade-islamabad",
+        "Hail proof car shade guide"
+      ],
+      [
+        "/blog/bahria-town-car-shade-guide",
+        "Bahria Town car shade guide"
+      ],
+      [
+        "/car-parking-shades-islamabad",
+        "Car parking shades in Islamabad"
+      ]
     ],
     "faqs": [
       {
         "question": "Can you install car parking shades in Bahria Town Phase 8 Rawalpindi?",
-        "answer": "Yes. We install across Bahria Town Phase 1 to 8, Safari Valley and DHA Rawalpindi from our nearby Islamabad workshop (G-12/4), and the site measurement visit is free anywhere in Rawalpindi."
+        "answer": "We take enquiries across Bahria Town Rawalpindi and DHA Rawalpindi from our nearby Islamabad workshop (G-12/4). Society rules differ, so check yours first. The site visit and written quotation are free; call 0302 4001063 for a site visit arrangement."
       },
       {
-        "question": "How much does a 2-car parking shade cost in Rawalpindi?",
-        "answer": "A 2-car cantilever shade usually covers about 360 to 400 sq ft. The final cost depends on the fabric grade, steel and foundation, so we quote after a free site visit anywhere in Rawalpindi, with the design and a written price."
+        "question": "How big is a 2-car parking shade in Rawalpindi?",
+        "answer": "A 2-car cantilever shade usually covers about 360 to 400 sq ft. The final design depends on the fabric, steel and foundation, so we quote in writing after a free site visit."
       },
       {
-        "question": "Do you provide repair and fabric replacement for existing shades in Rawalpindi?",
-        "answer": "Yes! If you have an existing steel frame with damaged, torn, or faded cloth, we can inspect, re-tension, and install brand-new PVC or HDPE fabric at very economical rates."
+        "question": "Rawalpindi mein baarish aur ola-bari ke liye shade kaisa ho?",
+        "answer": "Rawalpindi mein monsoon ki tez baarish aur kabhi kabhi ola-bari hoti hai, is liye fabric ko zyada slope ke saath tension kiya jata hai taake paani aur ola neeche phisal jaye. Islamabad workshop se survey free hai; 0302 4001063 par call karein."
+      },
+      {
+        "question": "Do you repair or replace fabric on existing shades in Rawalpindi?",
+        "answer": "Yes. If your steel frame is sound but the fabric is torn or faded, we can inspect it, re-tension it and fit new PVC or HDPE fabric. Call 0302 4001063 for a site visit arrangement."
       }
     ],
     "email": "info@muzzayantensile.com"
@@ -862,88 +870,98 @@ export const locations: Record<string, LocationData> = {
       "Hawkesbay & Beach Resorts"
     ],
     "stats": {
-      "projects": "30+",
+      "projects": "100+ across Pakistan",
       "experience": "18+ Years",
       "warranty": "15 Years",
       "rating": "4.9 / 5.0"
     },
     "pricingGuide": [
       {
-        "material": "international grade Marine PVDF (Anti-Fungal)",
+        "material": "International grade PVDF-coated fabric",
         "durability": "Long-term service",
-        "warranty": "10 Years",
-        "bestFor": "DHA & Clifton coastal villas, commercial parking, hotel drops"
+        "warranty": "Structure: up to 15 years",
+        "bestFor": "Cantilever parking bays and commercial roofs"
       },
       {
-        "material": "French international grade Marine Grade Fabric",
+        "material": "International grade PVC fabric (waterproof, heat proof)",
         "durability": "Long-term service",
-        "warranty": "15 Years",
-        "bestFor": "Luxury beachfront residences, yacht clubs, corporate towers"
+        "warranty": "Structure: up to 15 years",
+        "bestFor": "Home car porches and driveways"
       },
       {
-        "material": "Australian UV Commercial HDPE Cloth",
+        "material": "HDPE shade cloth",
         "durability": "Shorter-term service",
-        "warranty": "5 Years",
-        "bestFor": "Air-permeable rooftop shades, schools, sports courts"
+        "warranty": "Structure: up to 15 years",
+        "bestFor": "Air-permeable shades for schools and sports areas"
       }
     ],
-    "localProjects": [
-      {
-        "title": "Clifton Beachfront Residence Tensile Roof",
-        "type": "Coastal Residence",
-        "area": "380 m²",
-        "location": "Clifton Block 2, Karachi",
-        "image": "/images/hero_luxury.jpg",
-        "description": "Marine-grade 316 stainless steel rigging and PVDF anti-fungal membrane engineered to resist saline sea breeze and tropical heat."
-      },
-      {
-        "title": "Korangi Industrial Factory Loading Canopy",
-        "type": "Industrial Logistics",
-        "area": "1,150 m²",
-        "location": "Korangi Industrial Area, Karachi",
-        "image": "/images/project_factory_canopy.jpg",
-        "description": "Heavy-duty commercial tensile canopy protecting transport loading bays from extreme coastal monsoon rains and heat."
-      },
-      {
-        "title": "Bahria Town Karachi Villa Car Canopy",
-        "type": "Residential Driveway",
-        "area": "240 m²",
-        "location": "Bahria Town Karachi, Precinct 1",
-        "image": "/images/project_cantilever_parking.jpg",
-        "description": "Double cantilever car parking canopy keeping luxury vehicles sheltered with 100% UV block and zero front columns."
-      }
-    ],
-    "climateChallenge": "Karachi's coastal environment is notoriously corrosive: high humidity, salt spray from the Arabian Sea, and year-round UV exposure destroy mild steel and ordinary paint within 18 months. We exclusively use marine-grade stainless steel cables (AISI 316), hot-dip galvanizing, and anti-microbial PVDF fabrics that resist mold, salt crust, and discoloration.",
+    "climateChallenge": "Karachi is a coastal city, so the air carries humidity and salt and sea winds can be strong, especially around the monsoon. Bare or thinly painted steel corrodes faster near the sea, so we plan hot-dip galvanised steel with a protective paint finish and corrosion-resistant bolts, base plates and fixings. Wind loading is part of the design: frame size, footings and fabric tensioning are set for gusty conditions, and the shade is kept open at the sides where possible so wind can pass through. Summer sun is strong too, which is why our fabric is heat proof and waterproof.",
     "whyChoosePoints": [
       {
-        "title": "Marine-Grade 316 Hardware",
-        "desc": "All turnbuckles, shackles, cable clamps and perimeter fittings crafted from 316 stainless steel to eliminate coastal rust."
+        "title": "Planned for salt air and humidity",
+        "desc": "Galvanised steel with a protective paint finish, and fixings chosen to resist corrosion. Ask us for the coating details in your quotation."
       },
       {
-        "title": "Anti-Fungal PVDF Membrane Coating",
-        "desc": "Specialized biocides in the fabric prevent mildew and algae growth in Karachi's humid marine climate."
+        "title": "Wind-aware design",
+        "desc": "Frame, footings and fabric tension are planned for gusty sea winds, with open sides left where the site allows."
       },
       {
-        "title": "High Wind Gust Rating",
-        "desc": "Engineered to withstand coastal storm squalls and Arabian Sea tropical cyclone wind speeds up to 150 km/h."
+        "title": "Heat proof, waterproof fabric",
+        "desc": "International grade PVC fabric that keeps direct sun off the car and sheds monsoon rain."
       },
       {
-        "title": "Nationwide Turnkey Execution",
-        "desc": "Fabricated at our Lahore workshop and installed on site in Karachi by our own crew."
+        "title": "Lahore workshop, installed on site",
+        "desc": "We have no Karachi office. Your shade is planned and fabricated at our Lahore workshop and installed by our crew at your site."
       }
+    ],
+    "checks": {
+      "title": "What to check before building a car parking shade in Karachi",
+      "items": [
+        "Coating and fixings: ask what coating the steel gets (galvanising plus paint) and what the bolts, base plates and fixings are made of, because salt air attacks weak points first.",
+        "Wind: tell us which sides of the parking area are open and how high the surrounding walls are, so the footings and tensioning are planned for gusts.",
+        "Cleaning: salt dust settles on fabric, so plan an occasional rinse with plain water and a soft cloth; avoid harsh cleaners.",
+        "Society rules: DHA, Clifton, Bahria Town and other societies have their own rules for permanent structures, so confirm with your society before fabrication.",
+        "Site visit: since we serve Karachi from Lahore, send photos of the parking area on WhatsApp first and call 0302 4001063 for a site visit arrangement."
+      ]
+    },
+    "related": [
+      [
+        "/car-parking-shades",
+        "All car parking shades"
+      ],
+      [
+        "/blog/car-shade-karachi-coastal-guide",
+        "Car parking shades in coastal Karachi: guide"
+      ],
+      [
+        "/blog/galvanized-vs-painted-steel-frame",
+        "Galvanised vs painted steel frame"
+      ],
+      [
+        "/car-parking-shades-multan",
+        "Car parking shades in Multan"
+      ]
     ],
     "faqs": [
       {
-        "question": "Why do regular parking sheds rust so quickly in Karachi?",
-        "answer": "Standard mild steel and electro-plated bolts react aggressively with Karachi's airborne sea salts. MTE solves this with certified hot-dip galvanizing (minimum 85 microns zinc coating) and 316 marine-grade stainless steel rigging to keep rust away for many years."
+        "question": "Why do parking sheds rust quickly in Karachi?",
+        "answer": "Karachi's humid, salty air attacks steel that is bare or thinly painted, and bolts and base plates often corrode first. We plan galvanised steel with a protective paint finish and corrosion-resistant fixings, and the coating details are written in your quotation."
       },
       {
-        "question": "Do you install tensile shades in Bahria Town Karachi and DHA Phase 8?",
-        "answer": "Yes, we regularly execute projects in DHA Phase 1 through 8, Clifton, Bahria Town Karachi, and industrial areas like Korangi and SITE. We dispatch our installation team directly for turnkey execution."
+        "question": "Do you have an office or workshop in Karachi?",
+        "answer": "No. Our workshops are in Lahore and Islamabad. Karachi shades are planned and fabricated from Lahore and installed on site by our crew. Call 0302 4001063 for a site visit arrangement; the survey and written quotation are free."
+      },
+      {
+        "question": "Karachi mein tez hawa aur nami ke liye parking shade kaisa hona chahiye?",
+        "answer": "Karachi mein samandari hawa mein nami aur namak hota hai, is liye galvanised steel, achi paint aur corrosion-resistant bolt zaroori hain. Tez hawa ke liye frame aur footing site ke hisab se design hoti hain. Parking ki photos WhatsApp par bhejein aur 0302 4001063 par call karke site visit tay karein."
+      },
+      {
+        "question": "Can you build in DHA, Clifton or Bahria Town Karachi?",
+        "answer": "We take enquiries from across Karachi. Societies like DHA, Clifton and Bahria Town have their own rules for permanent structures, so check with your society first. Call 0302 4001063 for a site visit arrangement."
       },
       {
         "question": "Can tensile structures be installed on rooftops in Karachi?",
-        "answer": "Yes! Lightweight tensile structures are ideal for rooftops and terraces of restaurants, penthouses, and corporate offices because they add minimal dead weight to the building while providing dramatic shade and wind protection."
+        "answer": "Yes. Lightweight tensile structures suit rooftops and terraces because they add little weight to the building. The roof slab and anchor points are checked at the site visit, and wind exposure is part of the design."
       }
     ],
     "email": "info@muzzayantensile.com"

@@ -23,7 +23,7 @@ Branch → commit (git -c user.name="Waseem Abbas" -c user.email="waseem-abbas12
 - No narration; final message ≤8 lines Roman Urdu.
 
 ## Status (update when it changes)
-- 2026-12-06 SEO Rank Fixer scan (site id ef808026-a911-4c66-9654-28f928e05e5f): SEO 83 / AEO 87 / GEO 97; only medium issue (titles >60) fixed. AI crawlers allowed, llms.txt OK.
+- 2026-12-13 weekly (GSC 14 Nov-11 Dec vs 17 Oct-13 Nov): clicks 13 (prev 5), impressions 1,124 (prev 27), avg position 11.7 (prev 4.3, tiny base). Top quick wins: 'car parking shade' (20 impr, pos 10.9), 'car parking shades price in pakistan' (26 impr, pos 11.6), 'car porch shade' (6 impr, pos 6.2). Competitor aiksow.pk: real project photos at scale, no FAQ or size tables.
 - 2026-12-05 live check: not in top 10 for 8 tracked Lahore/Islamabad keywords; GSC avg position ~15.9. Referring domains: 0 (main gap). Plan: citations, profiles, reviews, earned links (calculator).
 - Off-page tracker: seo/OFFPAGE.md (statuses NEEDS WASEEM = owner action).
 

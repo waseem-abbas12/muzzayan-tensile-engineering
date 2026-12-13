@@ -110,6 +110,30 @@ export const CityPage: React.FC<CityPageProps> = ({ cityKey, setActivePage, open
         </section>
       )}
 
+      {city.checks && (
+        <section className="glass-panel rounded-2xl p-6 md:p-8 border border-slate-200 dark:border-slate-800 space-y-3">
+          <h2 className="text-xl sm:text-2xl font-heading font-bold text-slate-900 dark:text-white">{city.checks.title}</h2>
+          <ul className="list-disc pl-5 space-y-2 text-sm text-slate-700 dark:text-slate-300 leading-relaxed">
+            {city.checks.items.map((i) => (
+              <li key={i}>{i}</li>
+            ))}
+          </ul>
+          {city.related && (
+            <p className="text-sm text-slate-700 dark:text-slate-300">
+              Read next:{' '}
+              {city.related.map(([href, label], i) => (
+                <React.Fragment key={href}>
+                  {i > 0 && ' · '}
+                  <a href={href} onClick={(e) => go(e, href)} className="text-gold-600 dark:text-gold-400 font-semibold hover:underline">
+                    {label}
+                  </a>
+                </React.Fragment>
+              ))}
+            </p>
+          )}
+        </section>
+      )}
+
       {/* Pricing table */}
       <section className="glass-panel rounded-2xl p-6 md:p-8 border border-slate-200 dark:border-slate-800 space-y-6">
         <div>

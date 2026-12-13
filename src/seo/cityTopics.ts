@@ -92,6 +92,17 @@ export const CITY_TOPICS: TopicDef[] = [
         ],
       },
       {
+        kind: 'section',
+        h2: 'What to check before building a parking shade in Multan',
+        paras: ['Four practical points before you order, specific to this city.'],
+        items: [
+          'Fabric colour: choose a lighter or mid-tone fabric for the roof over the car, because it reflects more summer heat than a dark one.',
+          'Airflow: keep at least two sides open, or leave a gap at the ridge, so hot air can leave instead of collecting under the roof.',
+          'Sun path: note where the afternoon sun comes from, because a low west-side edge or a deeper projection may be needed.',
+          'Dust: plan an easy way to rinse the fabric with plain water, since dry weather leaves dust on any roof.',
+        ],
+      },
+      {
         kind: 'links',
         h2: 'Useful next steps',
         links: [
@@ -105,6 +116,10 @@ export const CITY_TOPICS: TopicDef[] = [
       },
     ],
     faqs: [
+      {
+        question: "Does a lighter fabric really make a difference in Multan's heat?",
+        answer: 'A lighter fabric reflects more sunlight than a dark one, so the space under it stays cooler. Airflow matters as much as colour, so we also keep the sides open where the site allows. We show the options at the survey; call 0302 4001063 to arrange it.',
+      },
       {
         question: 'Which fabric colour is better for a car parking shade in Multan?',
         answer:
@@ -207,9 +222,21 @@ export const CITY_TOPICS: TopicDef[] = [
         ],
       },
       {
+        kind: 'section',
+        h2: 'What to check before building a parking shade in Peshawar',
+        paras: ['Four practical points before you order, specific to this city.'],
+        items: [
+          'Hail and rain: ask for a firm slope and a clear low edge so rain and small hail run off, and decide where that water will land.',
+          'Wind: footings and edge fixings must be sized for sudden strong wind, so tell us how open the site is.',
+          'Summer heat and dust: Peshawar summers are hot and dry, so a lighter fabric and a plain-water rinse for dust help.',
+          'Access: we have no office in Peshawar, so send photos on WhatsApp and call 0302 4001063 for a site visit arrangement.',
+        ],
+      },
+      {
         kind: 'links',
         h2: 'Related pages',
         links: [
+          ['/car-parking-shades', 'All car parking shades'],
           ['/blog/hail-proof-car-shade-islamabad', 'Hail proof car shade guide'],
           ['/blog/monsoon-shade-checklist', 'Monsoon shade checklist'],
           ['/car-parking-shed-size-calculator', 'Parking shed size calculator'],
@@ -220,6 +247,10 @@ export const CITY_TOPICS: TopicDef[] = [
       },
     ],
     faqs: [
+      {
+        question: 'Is a lighter fabric a good idea for Peshawar summers?',
+        answer: 'Yes. Summers are hot and dry, and a lighter or mid-tone fabric reflects more sunlight than a dark one. Slope for rain and hail still comes first, and we explain the trade-off at the survey. Call 0302 4001063 for a site visit arrangement.',
+      },
       {
         question: 'Can a tensile car parking shade stand up to hail in Peshawar?',
         answer:
@@ -322,9 +353,21 @@ export const CITY_TOPICS: TopicDef[] = [
         ],
       },
       {
+        kind: 'section',
+        h2: 'What to check before building a parking shed in Faisalabad',
+        paras: ['Four practical points before you order, specific to this city.'],
+        items: [
+          'Yard plan: mark gates, truck turning paths and loading areas so columns sit between the lanes.',
+          'Clear height: agree the clearance above the tallest vehicle that enters the shed, in writing.',
+          'Shifts: staff arrive and leave together, so check that bay width lets doors open and bikes have their own entry.',
+          'Future growth: tell us if the factory may expand, so footings allow extra bays later.',
+        ],
+      },
+      {
         kind: 'links',
         h2: 'Planning guides',
         links: [
+          ['/car-parking-shades', 'All car parking shades'],
           ['/blog/car-parking-shades-for-commercial-buildings', 'Commercial parking shade checklist'],
           ['/blog/motorcycle-parking-shed-guide', 'Motorcycle parking shed guide'],
           ['/industrial-sheds', 'Industrial sheds'],
@@ -335,6 +378,10 @@ export const CITY_TOPICS: TopicDef[] = [
       },
     ],
     faqs: [
+      {
+        question: 'Can you build a parking shed for a textile mill with several gates?',
+        answer: 'Yes. We plan the column lines around each gate and truck lane, so the roof covers the bays and not the traffic. Call 0302 4001063 for a site visit arrangement and a written quotation.',
+      },
       {
         question: 'Can you cover a whole mill or factory parking area in Faisalabad?',
         answer:
@@ -435,9 +482,22 @@ export const CITY_TOPICS: TopicDef[] = [
         ],
       },
       {
+        kind: 'section',
+        h2: 'What to check before building a parking shed in Sialkot',
+        paras: ['Four practical points before you order, specific to this city.'],
+        items: [
+          'Compound space: measure the gate, boundary wall and goods-vehicle lanes; a wall-mounted or cantilever design suits tight space.',
+          'Staff and visitor bays: decide whether to keep them separate so visitors get a neat bay near the entrance.',
+          'House driveways: check the wall is sound if the shade will be fixed to it, and where the gate swings.',
+          'Site visit: we handle Sialkot from Lahore, so send photos on WhatsApp and call 0302 4001063 for a site visit arrangement.',
+        ],
+      },
+      {
         kind: 'links',
         h2: 'Related guides',
         links: [
+          ['/car-parking-shades-faisalabad', 'Car parking shades in Faisalabad'],
+          ['/car-parking-shades', 'All car parking shades'],
           ['/blog/wall-mounted-car-shade-guide', 'Wall mounted car shade guide'],
           ['/blog/car-parking-shades-for-commercial-buildings', 'Commercial parking shade checklist'],
           ['/car-parking-shed-size-calculator', 'Parking shed size calculator'],
@@ -448,6 +508,10 @@ export const CITY_TOPICS: TopicDef[] = [
       },
     ],
     faqs: [
+      {
+        question: 'Can you build shades for an export factory and for a home in Sialkot?',
+        answer: 'Yes. Factory yards and house driveways are planned differently: lanes and shifts for a factory, gate and wall for a home. Call 0302 4001063 for a site visit arrangement.',
+      },
       {
         question: 'Can you build a parking shade inside a small factory compound in Sialkot?',
         answer:

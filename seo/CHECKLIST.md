@@ -27,6 +27,6 @@ Prices (until the owner approves), invented projects/reviews/numbers, "#1"/guara
 
 ## Stability rule (added 2026-12-07)
 - If a page is in the top 5 for its main keyword (check GSC avg position, 7+ days), do NOT change its title, H1 or description and do not rewrite its lead. Only ADD a section, FAQ or internal link.
-- REFRESH only pages at position 6 or worse, or not in the top 10. One change batch per page per 7 days.
+- REFRESH only pages at position 6 or worse, or not in the top 10. The 7-day-per-page rule applies ONLY to title, H1 and meta description changes (one such change per page per 7 days). Adding FAQs, sections and internal links is allowed any day. Hold the /pvc-fabric-shades title/H1 until the Dec 2026 core update has ended.
 - Do not add a new page whose main phrase is already the main phrase of an existing page (cannibalization).
 - Weekly: note which pages moved up/down in GSC and what we changed on them; revert changes that preceded a drop.

@@ -1121,6 +1121,15 @@ export const ARTICLES: TopicDef[] = [
       },
       {
         kind: 'section',
+        h2: 'Simple car shed designs for a home',
+        paras: [
+          'For a plain house, three simple car shed designs cover most driveways: a wall-mounted lean-to, a single-slope cantilever and a 4-post shed.',
+          'A wall-mounted lean-to is fixed to a sound wall that carries one side, so it needs the fewest posts. A single-slope cantilever stands on posts on one side only, leaving the other side open. A 4-post shed stands on its own and does not depend on the house wall.',
+          'What keeps a design simple: fewer posts, a sound wall to fix to and a plain span. The wall and the span are checked at the free site survey.',
+        ],
+      },
+      {
+        kind: 'section',
         h2: 'Match the house elevation',
         paras: [
           'Modern box-style houses look best with clean straight lines or sails in white or grey. Spanish and classic elevations often suit an arch or pyramid shade in beige or off-white. We prepare the design with the elevation in mind before fabrication starts.',

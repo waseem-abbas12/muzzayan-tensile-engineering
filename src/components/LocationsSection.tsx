@@ -28,9 +28,9 @@ export const LocationsSection: React.FC<LocationsSectionProps> = ({ initialCity 
           <span className="text-xs uppercase font-bold tracking-widest text-gold-600 dark:text-gold-400">
             Nationwide Footprint & Local Offices
           </span>
-          <h3 className="text-2xl sm:text-3xl font-heading font-bold text-slate-900 dark:text-white mt-1">
+          <h2 className="text-2xl sm:text-3xl font-heading font-bold text-slate-900 dark:text-white mt-1">
             Engineered Across Pakistan's Key Metropolitans
-          </h3>
+          </h2>
           <p className="text-sm text-slate-600 dark:text-slate-400 mt-1">
             Free on-site measurements and custom 3D surveys across Lahore, Islamabad, Rawalpindi & Karachi.
           </p>
@@ -77,9 +77,9 @@ export const LocationsSection: React.FC<LocationsSectionProps> = ({ initialCity 
             <span className="text-[11px] font-bold text-gold-600 dark:text-gold-400 uppercase tracking-widest block mb-1">
               {city.tagline}
             </span>
-            <h4 className="text-xl sm:text-2xl font-heading font-bold text-slate-900 dark:text-white">
+            <h3 className="text-xl sm:text-2xl font-heading font-bold text-slate-900 dark:text-white">
               {city.h1}
-            </h4>
+            </h3>
             <p className="text-xs sm:text-sm text-slate-600 dark:text-slate-300 mt-2.5 leading-relaxed">
               {city.heroSub}
             </p>

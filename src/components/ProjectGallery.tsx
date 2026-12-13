@@ -97,9 +97,9 @@ export const ProjectGallery: React.FC = () => {
             {/* Content Details */}
             <div className="p-5 flex-1 flex flex-col justify-between bg-white dark:bg-transparent">
               <div>
-                <h4 className="font-heading font-bold text-slate-900 dark:text-white text-base group-hover:text-gold-600 dark:group-hover:text-gold-400 transition-colors line-clamp-1">
+                <h3 className="font-heading font-bold text-slate-900 dark:text-white text-base group-hover:text-gold-600 dark:group-hover:text-gold-400 transition-colors line-clamp-1">
                   {p.title}
-                </h4>
+                </h3>
                 <div className="text-[11px] text-slate-500 dark:text-slate-400 mt-1 line-clamp-2">
                   {p.description}
                 </div>

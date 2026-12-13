@@ -10,9 +10,9 @@ export const CantileverComparison: React.FC = () => {
         <span className="text-xs uppercase font-bold tracking-widest text-gold-600 dark:text-gold-400">
           Engineering Distinction
         </span>
-        <h3 className="text-2xl sm:text-3xl font-heading font-bold text-slate-900 dark:text-white mt-1">
+        <h2 className="text-2xl sm:text-3xl font-heading font-bold text-slate-900 dark:text-white mt-1">
           Why MTE Cantilever Shading vs Traditional 4-Post Sheds
-        </h3>
+        </h2>
         <p className="text-sm text-slate-600 dark:text-slate-400 mt-2">
           Compare everyday practicality and structural safety for luxury homes and executive parking bays.
         </p>
@@ -60,10 +60,10 @@ export const CantileverComparison: React.FC = () => {
           <div className="flex items-center justify-between pb-4 border-b border-slate-100 dark:border-slate-800">
             <div>
               <span className="text-[11px] font-bold tracking-widest text-gold-600 dark:text-gold-400 uppercase">MTE Architecture</span>
-              <h4 className="text-lg font-bold text-slate-900 dark:text-white flex items-center gap-2">
+              <h3 className="text-lg font-bold text-slate-900 dark:text-white flex items-center gap-2">
                 <Car className="w-5 h-5 text-gold-500" />
                 Cantilever Tensile Canopy
-              </h4>
+              </h3>
             </div>
             <span className="px-2.5 py-1 rounded bg-emerald-500/10 text-emerald-600 dark:text-emerald-400 text-xs font-bold border border-emerald-500/30">
               Recommended
@@ -117,7 +117,7 @@ export const CantileverComparison: React.FC = () => {
           <div className="flex items-center justify-between pb-4 border-b border-slate-100 dark:border-slate-800">
             <div>
               <span className="text-[11px] font-bold tracking-widest text-slate-500 uppercase">Legacy System</span>
-              <h4 className="text-lg font-bold text-slate-700 dark:text-slate-300">Traditional 4-Post Metal Shed</h4>
+              <h3 className="text-lg font-bold text-slate-700 dark:text-slate-300">Traditional 4-Post Metal Shed</h3>
             </div>
             <span className="px-2.5 py-1 rounded bg-rose-500/10 text-rose-500 text-xs font-bold border border-rose-500/30">
               Outdated

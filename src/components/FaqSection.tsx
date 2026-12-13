@@ -29,9 +29,9 @@ export const FaqSection: React.FC = () => {
         <span className="text-xs uppercase font-bold tracking-widest text-gold-600 dark:text-gold-400">
           Knowledge Base & Technical Clarifications
         </span>
-        <h3 className="text-2xl sm:text-3xl font-heading font-bold text-slate-900 dark:text-white mt-1">
+        <h2 className="text-2xl sm:text-3xl font-heading font-bold text-slate-900 dark:text-white mt-1">
           Frequently Asked Questions & Pricing Guide
-        </h3>
+        </h2>
         <p className="text-sm text-slate-600 dark:text-slate-400 mt-2">
           Everything you need to know about getting a quote, PVDF vs HDPE lifespan, and society approvals in Pakistan.
         </p>
@@ -91,7 +91,7 @@ export const FaqSection: React.FC = () => {
                       : 'bg-white dark:bg-navy-900/40 border-slate-200 dark:border-slate-800 hover:border-slate-300 dark:hover:border-slate-700'
                   }`}
                 >
-                  <h4>
+                  <h3>
                     <button
                       type="button"
                       onClick={() => toggleFaq(idx)}
@@ -107,7 +107,7 @@ export const FaqSection: React.FC = () => {
                         {isOpen ? <Minus className="w-4 h-4 text-gold-500" /> : <Plus className="w-4 h-4" />}
                       </span>
                     </button>
-                  </h4>
+                  </h3>
                   <div
                     id={panelId}
                     hidden={!isOpen}

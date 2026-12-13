@@ -1,6 +1,6 @@
 Quora answers. Post each only under a matching question (search the question text on Quora). Answer from the Engr. Shaukat Rauf profile and add the website link once at the end. Do not paste the same answer twice.
 
-Q1: What is the best material for car parking shade in Pakistan?
+Q1: What is the best material for car parking shade in Pakistan? [LIVE 2026-12-13: https://www.quora.com/How-can-I-choose-a-car-parking-shade/answer/Waseem-Abbas-791]
 A: For most homes and plazas in Pakistan, a tensile shade with international grade PVC-coated fabric on a painted or galvanized steel frame is the most practical choice. The fabric is waterproof, heat proof and UV stabilised, so it handles 45°C summers and monsoon rain. Metal sheet is cheaper but gets very hot underneath and is noisy in rain. Polycarbonate looks nice at first but yellows and scratches. Whatever you choose, ask for the fabric grade, steel sizes and warranty in writing.
 (Engr. Shaukat Rauf, Muzzayan Tensile Engineering - muzzayantensileengineering.com)
 

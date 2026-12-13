@@ -13,9 +13,9 @@ export const FabricInspector: React.FC = () => {
           <span className="text-xs uppercase font-bold tracking-widest text-gold-600 dark:text-gold-400">
             Certified Membrane Engineering
           </span>
-          <h3 className="text-2xl sm:text-3xl font-heading font-bold text-slate-900 dark:text-white mt-1">
+          <h2 className="text-2xl sm:text-3xl font-heading font-bold text-slate-900 dark:text-white mt-1">
             Architectural Fabric & Material Specifications
-          </h3>
+          </h2>
           <p className="text-sm text-slate-600 dark:text-slate-400 mt-1">
             Compare German PVDF, French international grade, Australian HDPE, and PTFE glass fibre membranes.
           </p>
@@ -48,10 +48,10 @@ export const FabricInspector: React.FC = () => {
       <div className="bg-slate-50 dark:bg-navy-900/80 rounded-2xl p-6 border border-slate-200 dark:border-slate-800">
         <div className="flex flex-col sm:flex-row justify-between sm:items-center gap-2 mb-6 pb-4 border-b border-slate-200 dark:border-slate-800/80">
           <div>
-            <h4 className="text-xl font-bold text-slate-900 dark:text-white flex items-center gap-2">
+            <h3 className="text-xl font-bold text-slate-900 dark:text-white flex items-center gap-2">
               <Shield className="w-5 h-5 text-gold-500" />
               {fabric.name}
-            </h4>
+            </h3>
             <span className="text-xs text-slate-500 dark:text-slate-400">Origin: <strong className="text-slate-800 dark:text-slate-200">{fabric.origin}</strong></span>
           </div>
           <span className="px-3 py-1 rounded-full bg-emerald-500/10 text-emerald-600 dark:text-emerald-400 text-xs font-bold border border-emerald-500/20 self-start sm:self-auto">

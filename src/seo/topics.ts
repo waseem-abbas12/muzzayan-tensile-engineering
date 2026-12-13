@@ -260,6 +260,11 @@ export const TOPICS: TopicDef[] = [
         answer:
           'Allow about 2.6 to 2.8 m of width per car and 5 to 5.5 m of depth, so one car needs roughly 2.8 x 5.5 m and two cars about 5.5 x 5.5 m. The free size calculator gives a quick estimate; the final size is fixed at the site survey.',
       },
+      {
+        question: 'How many cars can one car parking shade cover?',
+        answer:
+          'One shade can cover one car or several in a row. For planning, allow about 2.6 x 5.5 m per sedan bay and 2.8 x 5.8 m per SUV bay, so two cars need about 5.2 x 5.5 m (sedans) and three cars about 7.8 x 5.5 m. Try the free car parking shed size calculator; the final layout is fixed at the free site survey.',
+      },
     ],
   },
   {
@@ -283,7 +288,16 @@ export const TOPICS: TopicDef[] = [
           'The fabric choice depends on the job: PVC coated polyester for most shades, PVDF top-coated fabric where longer colour life and self-cleaning matter, and PTFE for permanent landmark roofs. Read the full guide in What is a tensile structure?',
         ],
       },
-      { kind: 'links', h2: 'Learn more', links: [['/blog/what-is-a-tensile-structure', 'What is a tensile structure?'], ['/pvc-fabric-shades', 'PVC fabric shades'], ['/blog/pvc-tensile-shade-explained', 'PVC tensile shade'], ['/blog/pvc-vs-pvdf-lifespan', 'PVC vs PVDF lifespan']] },
+      { kind: 'links', h2: 'Learn more', links: [['/blog/what-is-a-tensile-structure', 'What is a tensile structure?'], ['/pvc-fabric-shades', 'PVC fabric shades'], ['/blog/pvc-tensile-shade-explained', 'PVC tensile shade'], ['/blog/pvc-vs-pvdf-lifespan', 'PVC vs PVDF lifespan'], ['/blog/tensile-shed-kya-hai-urdu', 'tensile shed kya hai']] },
+      {
+        kind: 'section',
+        h2: 'Tensile shades for car parking and porches',
+        paras: [
+          'A tensile shade is the smaller, common form of a tensile structure: tensioned fabric on a steel frame, built for cars, porches and walkways. It uses the same fabric and steel principles as a large membrane roof, scaled to a driveway or an entrance.',
+          'See our car parking shades and car porch shades for the common layouts, or ask for a free site survey.',
+        ],
+      },
+      { kind: 'links', h2: 'Tensile shades for homes and offices', links: [['/car-parking-shades', 'Car parking shades'], ['/car-porch-shades', 'Car porch shades']] },
       { kind: 'links', h2: 'Tensile structures by city', links: [...cityLinks('tensile-structures', ['lahore', 'islamabad', 'rawalpindi'], 'Tensile structures')] },
       { kind: 'solution', slug: 'tensile-roofs', h2: 'Tensile membrane roofs and canopies' },
       { kind: 'solution', slug: 'pool-canopies', h2: 'Swimming pool and walkway shades' },
@@ -589,7 +603,7 @@ export const MORE_TOPICS: TopicDef[] = [
           ['/blog/pvc-vs-pvdf-vs-hdpe-tensile-fabric', 'PVC vs PVDF vs HDPE fabric'],
           ['/blog/tensile-shade-maintenance-guide', 'How to clean PVC fabric'],
           ['/blog/pvc-tensile-shade-explained', 'What a PVC tensile shade should include'],
-          ['/blog/tensile-shed-kya-hai-urdu', 'Tensile shed kya hai (Urdu)'],
+          ['/blog/tensile-shed-kya-hai-urdu', 'tensile shed kya hai'],
           ['/blog/apartment-society-parking-shade-guide', 'PVC shades for apartment and society parking'],
           ['/blog/rooftop-water-tank-solar-inverter-shade', 'Rooftop water tank and inverter shade'],
         ],
@@ -618,6 +632,11 @@ export const MORE_TOPICS: TopicDef[] = [
         question: 'Is PVC tensile sheet the same as PVC fabric?',
         answer:
           'Usually yes. What people call a “PVC sheet” in shades is PVC tensile fabric: a coated polyester fabric that is welded and stretched tight on a steel frame, not a rigid plastic sheet or loose tarpaulin.',
+      },
+      {
+        question: 'What decides PVC tensile fabric price in Pakistan?',
+        answer:
+          'Four things: the fabric grade and coating, the size of the shade, the steel frame, and the installation on your site. We do not quote by phone. A free site survey comes first, then a written quotation.',
       },
       {
         question: 'PVC fabric aur HDPE mein kya farq hai?',

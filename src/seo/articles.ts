@@ -192,7 +192,7 @@ export const ARTICLES: TopicDef[] = [
       },
       { kind: 'links', h2: 'Related', links: [['/car-parking-shade-price', 'What decides the price'], ['/blog/car-parking-shade-designs-pakistan', '7 car parking shade designs']] },
     ],
-    faqs: has([faq('What information do I need to provide?'), faq('Do you visit the site before quoting?')]),
+    faqs: has([faq('What information do I need to provide?'), faq('Do you visit the site before quoting?'), { question: 'How many cars fit under one car parking shade?', answer: 'One shade bay of about 3 m × 5.5 m fits 1 car, a 5.5 m × 5.5 m shade fits 2 cars, an 11 m × 5.5 m shade with 2 bays fits 4 cars, and a 15 m × 11 m double-row shade fits 10 cars. These are the typical sizes in the table above, and the final size depends on your vehicles and space.' }]),
   },
 
   // 3 ─────────────────────────────────────────────────────────────
@@ -627,7 +627,7 @@ export const ARTICLES: TopicDef[] = [
       'لاہور، اسلام آباد اور راولپنڈی میں کار پارکنگ شیڈ کی قیمت کن چیزوں پر منحصر ہے — کپڑا، سائز، سٹیل اور جگہ — اور مفت تحریری قیمت کیسے لیں۔',
     eyebrow: 'رہنمائی · قیمت',
     h1: 'کار پارکنگ شیڈ کی قیمت کیسے طے ہوتی ہے؟',
-    lead: 'کار پارکنگ شیڈ کی قیمت پانچ چیزوں پر منحصر ہوتی ہے: کپڑے کی قسم، شیڈ کا سائز اور بازو کی لمبائی، گاڑیوں کی تعداد، سٹیل کی موٹائی اور آپ کی جگہ کی حالت۔ ہر جگہ مختلف ہوتی ہے، اس لیے ہم کوئی مقررہ ریٹ نہیں لکھتے۔ ہمارے انجینئر مفت آ کر پیمائش کرتے ہیں اور ڈیزائن کے ساتھ تحریری قیمت دیتے ہیں۔',
+    lead: 'کار پارکنگ شیڈ کی لاگت سب سے پہلے کپڑے کے گریڈ، شیڈ کے سپین (بازو کی لمبائی) اور گاڑیوں کے بے کی تعداد سے طے ہوتی ہے۔ اس کے بعد سٹیل کی موٹائی اور آپ کی جگہ پر انسٹالیشن کی حالت لاگت بدلتی ہے۔ ہر جگہ مختلف ہوتی ہے، اس لیے ہم کوئی مقررہ ریٹ نہیں لکھتے۔ ہمارے انجینئر مفت سائٹ سروے کے لیے آ کر پیمائش کرتے ہیں اور ڈیزائن کے ساتھ تحریری قیمت (written quotation) دیتے ہیں۔',
     ogImage: '/images/project_cantilever_parking.jpg',
     breadcrumbParent: ['/blog', 'Blog'],
     article: { published: PUB, updated: PUB, readMins: 4 },

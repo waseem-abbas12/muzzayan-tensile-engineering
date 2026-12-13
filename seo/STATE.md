@@ -23,6 +23,7 @@ Branch → commit (git -c user.name="Waseem Abbas" -c user.email="waseem-abbas12
 - No narration; final message ≤8 lines Roman Urdu.
 
 ## Status (update when it changes)
+- 2026-12-13 live (gl=pk) + GSC index: #1 pvc fabric shade (kept); entered top 10: parking sheds in Lahore #6, car porch shade Lahore #7; not top 10 for the other 10 tracked words. GBP not in any local pack checked. Index: 80 indexed / 3 not (/blog/dairy-farm-shed-design-guide and /process discovered-not-indexed, 1 redirect). Request-indexing quota exceeded on 13 Dec.
 - 2026-12-13 weekly (GSC 14 Nov-11 Dec vs 17 Oct-13 Nov): clicks 13 (prev 5), impressions 1,124 (prev 27), avg position 11.7 (prev 4.3, tiny base). Top quick wins: 'car parking shade' (20 impr, pos 10.9), 'car parking shades price in pakistan' (26 impr, pos 11.6), 'car porch shade' (6 impr, pos 6.2). Competitor aiksow.pk: real project photos at scale, no FAQ or size tables.
 - 2026-12-05 live check: not in top 10 for 8 tracked Lahore/Islamabad keywords; GSC avg position ~15.9. Referring domains: 0 (main gap). Plan: citations, profiles, reviews, earned links (calculator).
 - Off-page tracker: seo/OFFPAGE.md (statuses NEEDS WASEEM = owner action).

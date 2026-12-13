@@ -61,6 +61,10 @@ export const AboutPage: React.FC<AboutPageProps> = ({ openSurveyModal }) => {
               {ceo.intro}
             </p>
 
+            <p className="text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
+              Engr. Shaukat Rauf leads our two workshops: Lahore at House 10, Street No. 1, Salman Park, Ashiana Road, Bank Stop, Ferozepur Road, and Islamabad at G-12/4, near Suzuki Stop.
+            </p>
+
             <div className="p-5 rounded-2xl bg-slate-100/90 dark:bg-navy-900/90 border border-slate-200 dark:border-slate-800 relative">
               <Quote className="w-8 h-8 text-gold-500/20 mb-2" />
               <p className="text-xs sm:text-sm text-slate-700 dark:text-slate-200 italic leading-relaxed">

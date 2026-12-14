@@ -627,6 +627,32 @@ export const GUIDES: Record<string, PageGuideDef> = {
           { label: 'Apartment and society parking shades', href: '/blog/apartment-society-parking-shade-guide' },
         ],
       },
+      {
+        h2: 'Tensile shade care in Lahore: storms, hail, smog and repairs',
+        paras: [
+          'A tensile shade stays reliable when it stays tight. In a June dust storm a loose panel flutters and chafes at corners and edges, while a correctly tensioned one holds its curve. In monsoon rain or hail the slope clears water and ice from the fabric; if a puddle forms, the tension or the shape needs attention.',
+        ],
+        bullets: [
+          'Before summer and before monsoon: check corner plates, cables, bolts and base plates, and clear leaves from drain points.',
+          'After a dust storm or hail: look for new sagging, a torn seam, a shifted column or water standing in the fabric.',
+          'Smog season: rinse with plain water and a soft brush; avoid sharp tools and harsh chemicals on the coating.',
+          'Repairs: a small tear should be seen early, because wind can widen it. Re-tensioning, patching or replacing the fabric on a sound frame is decided after inspection.',
+        ],
+        links: [
+          { label: 'Tensile shade maintenance guide', href: '/blog/tensile-shade-maintenance-guide' },
+          { label: 'Tensile fabric replacement guide', href: '/blog/tensile-fabric-replacement-guide' },
+        ],
+      },
+      {
+        h2: 'Questions to settle before you order a tensile shade',
+        bullets: [
+          'What must fit underneath, and how high is the tallest vehicle or doorway?',
+          'Must the area stay dry (coated PVC or PVDF), or is airflow and shade enough (HDPE cloth)?',
+          'Where can columns or wall fixings go without blocking a gate, drain or underground line?',
+          'Does your housing society or building owner need a drawing before work starts?',
+          'Does the written quotation list fabric, steel, finish, foundations, drainage, warranty terms and exclusions?',
+        ],
+      },
     ],
     faqs: [
       {
@@ -653,6 +679,21 @@ export const GUIDES: Record<string, PageGuideDef> = {
         question: 'Tensile shed aur tensile structure mein kya farq hai?',
         answer:
           'Dono ek hi cheez ke naam hain: steel frame par khinch kar lagaya gaya fabric. Log chhoti cheez (car shade, porch) ko aksar \"tensile shed\" kehte hain aur bare roof ya canopy ko \"tensile structure\".',
+      },
+      {
+        question: 'Does a tensile shade hold up in Lahore dust storms and hail?',
+        answer:
+          'A tensile shade designed for its site, with sound footings and correct tension, is built to take wind and to let rain and hail run off. No roof is immune to very large hail or flying debris, so inspect it after a severe storm.',
+      },
+      {
+        question: 'Can a torn tensile shade be repaired without replacing the frame?',
+        answer:
+          'Often yes: if the steel frame and foundations are sound, the fabric can be patched, re-tensioned or replaced on its own. An inspection decides which is sensible.',
+      },
+      {
+        question: 'Tensile shade ki safai aur dekh bhaal kaise karein?',
+        answer:
+          'Saada pani aur naram brush se saal mein chand dafa dhoyein, monsoon se pehle nikasi saaf karein, aur fabric dheela lage to tension check karwayein.',
       },
     ],
   },

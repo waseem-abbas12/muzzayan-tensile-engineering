@@ -4273,4 +4273,252 @@ export const ARTICLES: TopicDef[] = [
       },
     ],
   },
+
+  // ─────────────────────────────────────────────────────────────
+  {
+    key: 'blog-sundar-shed',
+    path: '/blog/industrial-shed-sundar-estate',
+    label: 'Industrial Shed Sundar Estate',
+    title: 'Industrial Shed in Sundar Industrial Estate Lahore | MTE',
+    description:
+      'Industrial shed planning for Sundar Industrial Estate Lahore: drawing approval, span and columns, crane loads, roof and drainage. Free survey, written quote.',
+    eyebrow: 'Guide · Industrial',
+    h1: 'Industrial Shed in Sundar Industrial Estate, Lahore: What to Plan',
+    lead: 'A shed in Sundar Industrial Estate is normally a steel portal frame with a sheeted roof and walls, sized around your machines, truck access and any crane. Before you fix the size, confirm the drawing and setback rules with the estate office, then set the span and column spacing around how the floor will really be used. Most owners get the layout right when they decide the floor plan first and the steel second.',
+    ogImage: '/images/hero.jpg',
+    breadcrumbParent: ['/blog', 'Blog'],
+    article: { published: '2026-12-14', updated: '2026-12-14', readMins: 5 },
+    blocks: [
+      {
+        kind: 'section',
+        h2: 'Drawings and approval first',
+        paras: [
+          'Estate rules, plot use and building lines decide what can be built, so start there before any steel is ordered. Ask the estate office which drawings they need, whether a site plan with setbacks is required, and how long their review takes. A frame that is fabricated before approval can mean changes that cost more than the drawings did.',
+        ],
+      },
+      {
+        kind: 'section',
+        h2: 'Span, bays and column spacing',
+        paras: [
+          'The span is the distance across the building, and the bay is the spacing between frames along its length. Wider spans need deeper rafters and heavier columns, so a clear floor with no internal columns costs more steel. Many workshops choose bays that suit the machine layout and the turning space for trucks, and the engineer confirms the final numbers after the survey.',
+        ],
+      },
+      {
+        kind: 'section',
+        h2: 'Cranes and heavy machines',
+        paras: [
+          'If you plan an overhead crane, give the engineer the crane capacity, hook height and span before the frame is designed. Crane runway beams and bracket columns carry extra load, and they are much harder to add later without strengthening the main frame.',
+        ],
+      },
+      {
+        kind: 'section',
+        h2: 'Roof, walls and ventilation',
+        paras: [
+          'Sandwich panels keep the inside cooler and quieter than bare PPGI sheet, while PPGI is the lighter budget option. Ridge ventilators and high side openings let hot air leave during the Lahore summer, which matters for workers and for machines that run all day. Compare the two roof types before you choose.',
+        ],
+      },
+      {
+        kind: 'section',
+        h2: 'Drainage and floor levels',
+        paras: [
+          'Set the finished floor above the road or yard level and slope it away from the building. Gutters and downpipes should discharge into a proper drain, not onto the walkway, and the foundation pads should be checked against the soil before the steel arrives.',
+        ],
+      },
+      {
+        kind: 'section',
+        h2: 'Maintenance before the monsoon',
+        paras: [
+          'Check bolts, sheet laps, gutters and seals before the monsoon. Loose screws and blocked gutters are the usual causes of roof leaks in sheds, and both are cheap to fix when found early.',
+        ],
+      },
+      {
+        kind: 'links',
+        h2: 'Related',
+        links: [
+          ['/industrial-sheds-lahore', 'Industrial sheds in Lahore'],
+          ['/blog/sandwich-panel-vs-ppgi-roof', 'Sandwich panel vs PPGI roof'],
+          ['/blog/factory-shed-design-lahore', 'Factory shed design in Lahore'],
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: 'Sundar Industrial Estate mein shed ke liye drawing approval zaroori hai?',
+        answer: 'Aam tor par haan. Estate ke rules, plot ka use aur setback estate office se confirm karein, phir hi steel ka order dein. Approved drawing ke baghair banai gayi shed baad mein tabdeel karni pad sakti hai.',
+      },
+      {
+        question: 'How many columns does a workshop shed need?',
+        answer: 'It depends on the width, the bay spacing and the machines inside. Our engineer sets the column layout after the free site survey, so the floor stays usable.',
+      },
+      {
+        question: 'Do you give a quote before the work starts?',
+        answer: 'Yes. After a free site survey we give a written quotation for the size, frame, roof and doors you choose. Cost depends on span, height, sheet type and steel, so no fixed price is given in this guide.',
+      },
+    ],
+  },
+  // ─────────────────────────────────────────────────────────────
+  {
+    key: 'blog-godown-rwp',
+    path: '/blog/godown-shed-rawalpindi',
+    label: 'Godown Shed Rawalpindi',
+    title: 'Godown Shed in Rawalpindi and Islamabad: Design Guide | MTE',
+    description:
+      'Godown shed planning for Rawalpindi and Islamabad: truck door width, stacking height, roof, ventilation, drainage and approvals. Free survey, written quote.',
+    eyebrow: 'Guide · Storage',
+    h1: 'Godown Shed in Rawalpindi and Islamabad: What to Plan',
+    lead: 'A godown is a covered storage shed for stock, goods and small warehouse work, usually built on a steel frame with a sheeted roof and walls. Start from how goods move in and out: the door width for trucks, the height needed for stacking and the space for loading. Then choose the roof, ventilation and floor level to suit that daily work.',
+    ogImage: '/images/hero.jpg',
+    breadcrumbParent: ['/blog', 'Blog'],
+    article: { published: '2026-12-14', updated: '2026-12-14', readMins: 5 },
+    blocks: [
+      {
+        kind: 'section',
+        h2: 'Size the godown from the goods',
+        paras: [
+          'Measure the stock you will keep, the racking or stacking height and the aisles that forklifts or trolleys need. A godown that is only long enough for today stock will feel tight within a year, so plan room to extend the frame at one end.',
+        ],
+      },
+      {
+        kind: 'section',
+        h2: 'Doors and truck access',
+        paras: [
+          'Plan the roller shutter or door width for the largest vehicle that will load there, and check the turning space outside. A level loading apron and a short ramp save far more daily effort than a steep step at the threshold.',
+        ],
+      },
+      {
+        kind: 'section',
+        h2: 'Height and ventilation',
+        paras: [
+          'Eave height should follow the stacking plan and the forklift mast height, which the engineer needs before the frame is designed. Ridge ventilators or high side openings let hot air out in summer and reduce heat build-up under a metal roof.',
+        ],
+      },
+      {
+        kind: 'section',
+        h2: 'Roof and walls',
+        paras: [
+          'PPGI sheet is the lower-cost option. Sandwich panels cost more but cut the noise of rain and the heat of the sun, which matters for stored goods and for the people working inside. Read the sandwich panel and PPGI comparison before you decide.',
+        ],
+      },
+      {
+        kind: 'section',
+        h2: 'Drainage, plinth and floor',
+        paras: [
+          'Raise the floor above the road level and slope it outward so rainwater does not enter at the door. Gutters and downpipes should discharge into a proper drain, and the foundation pads should be checked against the soil.',
+        ],
+      },
+      {
+        kind: 'section',
+        h2: 'Fire exits and approvals',
+        paras: [
+          'Check the local building and fire requirements with the relevant authority before construction, including exit positions and clear space around the building. Requirements depend on the use of the building, so do not assume a standard layout is approved.',
+        ],
+      },
+      {
+        kind: 'links',
+        h2: 'Related',
+        links: [
+          ['/industrial-sheds', 'Industrial sheds'],
+          ['/blog/cold-storage-shed-guide', 'Cold storage shed guide'],
+          ['/blog/sandwich-panel-vs-ppgi-roof', 'Sandwich panel vs PPGI roof'],
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: 'Godown ke liye kitni height kaafi hai?',
+        answer: 'Ye stacking height aur forklift ke mast par depend karti hai. Engineer ko bataein ke kitni oonchai tak saman rakhna hai, phir eaves height tay hogi.',
+      },
+      {
+        question: 'Is a steel godown better than a masonry one?',
+        answer: 'A steel shed is usually quicker to build and gives a wide, clear floor with less foundation work. Masonry can suit some sites, so compare both with the approval rules and a written quotation.',
+      },
+      {
+        question: 'Do you visit the site before quoting?',
+        answer: 'Yes. We do a free site survey, then give a written quotation for the size, frame, roof and doors you choose.',
+      },
+    ],
+  },
+  // ─────────────────────────────────────────────────────────────
+  {
+    key: 'blog-sail-garden-lahore',
+    path: '/blog/sail-shade-garden-lahore',
+    label: 'Sail Shade Garden Lahore',
+    title: 'Sail Shade for Garden and Lawn in Lahore: Design Guide | MTE',
+    description:
+      'Sail shades for gardens, lawns and terraces in Lahore: sail shape, post heights, shade net or coated fabric, and drainage. Free site survey.',
+    eyebrow: 'Guide · Designs',
+    h1: 'Sail Shade for a Garden or Lawn in Lahore',
+    lead: 'A sail shade is a triangular or four-cornered piece of fabric stretched between posts or walls, and in a Lahore garden it gives shade over a lawn, seating or a pool edge. Choose the fabric by how much rain you need to keep off, place the corners so water runs to a safe edge, and keep posts clear of trees and walking paths.',
+    ogImage: '/images/hero.jpg',
+    breadcrumbParent: ['/blog', 'Blog'],
+    article: { published: '2026-12-14', updated: '2026-12-14', readMins: 5 },
+    blocks: [
+      {
+        kind: 'section',
+        h2: 'Why sails suit gardens',
+        paras: [
+          'A sail is held at a few points, so it takes up little ground space and does not need a heavy roof. Its angle can be set to block the low afternoon sun from the west, which makes it useful over lawns, terraces and pool edges.',
+        ],
+      },
+      {
+        kind: 'section',
+        h2: 'Choosing the sail shape',
+        paras: [
+          'Triangles suit a single corner or a small seating area. Squares and four-corner hyper sails cover more ground and look modern. For a bigger garden, several sails at different heights can overlap, but keep the low corners where people will not walk into them.',
+        ],
+      },
+      {
+        kind: 'section',
+        h2: 'Post heights and anchor points',
+        paras: [
+          'Corners must be high enough for a person to walk under and for water to run off. Posts need footings sized for the fabric tension, and any wall anchor must be checked for strength. Ask the engineer for the height and footing details before fabrication.',
+        ],
+      },
+      {
+        kind: 'section',
+        h2: 'Fabric: shade net or coated membrane',
+        paras: [
+          'Shade net lets light and air through and gives good shade, but rain passes through it. A coated PVC or PVDF membrane keeps rain off when the sail has a proper slope, and it resists UV and dust for longer. Choose by whether you need rain protection, not by look alone.',
+        ],
+      },
+      {
+        kind: 'section',
+        h2: 'Lahore summer heat and airflow',
+        paras: [
+          'Under a sail the air should still move, so leave sides open where you can and keep the fabric clear of hot walls. Light colours reflect more heat than dark ones, which helps the seating area stay usable in the afternoon.',
+        ],
+      },
+      {
+        kind: 'section',
+        h2: 'Care after storms',
+        paras: [
+          'Check tension and corner fixings after strong wind or pre-monsoon storms. Clear leaves and dust from the fabric so water does not pool on it.',
+        ],
+      },
+      {
+        kind: 'links',
+        h2: 'Related',
+        links: [
+          ['/blog/tensile-shapes-explained', 'Tensile shapes explained'],
+          ['/car-porch-shades', 'Car porch shades'],
+          ['/blog/monsoon-shade-checklist', 'Monsoon shade checklist'],
+          ['/tensile-structures-lahore', 'Tensile structures in Lahore'],
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: 'Garden sail shade ka size kaise tay karein?',
+        answer: 'Pehle wo jagah napein jo shade mein rehni hai, phir corners ki height aur post ki jagah tay karein. Chhote lawn ke liye ek ya do sails aksar kaafi hote hain, aur final size engineer site survey par batata hai.',
+      },
+      {
+        question: 'Will a sail shade stop rain?',
+        answer: 'Only a coated membrane with a proper slope keeps rain off. Open shade net gives shade and airflow but lets rain through.',
+      },
+      {
+        question: 'Can a sail shade go over a pool deck?',
+        answer: 'Yes, many pool decks use sails. Check the drainage, the chlorine and UV exposure of the fabric, and keep posts clear of the pool edge.',
+      },
+    ],
+  },
 ];

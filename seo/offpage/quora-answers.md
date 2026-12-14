@@ -4,7 +4,7 @@ Q1: What is the best material for car parking shade in Pakistan? [LIVE 2026-12-1
 A: For most homes and plazas in Pakistan, a tensile shade with international grade PVC-coated fabric on a painted or galvanized steel frame is the most practical choice. The fabric is waterproof, heat proof and UV stabilised, so it handles 45°C summers and monsoon rain. Metal sheet is cheaper but gets very hot underneath and is noisy in rain. Polycarbonate looks nice at first but yellows and scratches. Whatever you choose, ask for the fabric grade, steel sizes and warranty in writing.
 (Engr. Shaukat Rauf, Muzzayan Tensile Engineering - muzzayantensileengineering.com)
 
-Q2: How long does a tensile shade structure last?
+Q2: How long does a tensile shade structure last? [LIVE 2026-12-14: https://www.quora.com/How-long-does-a-tensile-structure-typically-last/answer/Waseem-Abbas-791]
 A: With good quality PVC fabric and a properly protected steel frame, a tensile shade lasts many years; quality fabric is rated for around 20 years of service life. The usual weak points are cheap fabric, rusting steel and shallow foundations, not the tensile system itself. Washing the fabric with plain water a few times a year and checking the tension once a year is all the maintenance it needs.
 
 Q3: What is a cantilever car parking shade?

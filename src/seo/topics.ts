@@ -409,9 +409,19 @@ export const MORE_TOPICS: TopicDef[] = [
         ],
       },
       {
+        kind: 'section',
+        h2: 'What we check at a Lahore porch survey',
+        items: [
+          'Gate swing and car door opening, so columns stay clear of them.',
+          'Driveway slope and where rainwater will drain.',
+          'Wall or footing strength if the shade is wall-mounted or cantilevered.',
+          'Fabric choice for your sun and rain exposure, then a written quotation.',
+        ],
+      },
+      {
         kind: 'links',
         h2: 'Plan your porch',
-        links: [['/car-parking-shed-size-calculator', 'Car parking shed size calculator'], ['/blog/car-porch-shade-designs', 'Car porch shade designs']],
+        links: [['/car-parking-shed-size-calculator', 'Car parking shed size calculator'], ['/blog/car-porch-shade-designs', 'Car porch shade designs'], ['/blog/car-parking-shade-size-guide', 'Car parking shade size guide'], ['/blog/sail-shade-garden-lahore', 'Sail shade for a garden or lawn']],
       },
       { kind: 'cityPrices', h2: 'Fabric options for car porches', intro: 'HDPE is the usual choice for a budget porch; PVC and PVDF are fully waterproof.', cities: ['lahore'] },
       { kind: 'solution', slug: 'cantilever', h2: 'Cantilever porch shade specifications' },
@@ -423,6 +433,10 @@ export const MORE_TOPICS: TopicDef[] = [
       {
         question: 'Which car parking shade is best for a home?',
         answer: 'Wall-mounted suits narrow driveways, while cantilever or post-supported porches suit wider frontages. Our engineers check the wall, gate and driveway width at the free site survey before recommending one.',
+      },
+      {
+        question: 'Do you make car porch shades in Lahore?',
+        answer: 'Yes. We build car porch shades in Lahore from our Ferozepur Road workshop. Every job starts with a free site survey, and you receive a written quotation before any work begins.',
       },
     ],
   },

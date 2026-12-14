@@ -100,7 +100,7 @@ export const Home: React.FC<HomeProps> = ({ setActivePage, openSurveyModal }) =>
 
               {/* Body Copy */}
               <p className="text-base sm:text-lg text-slate-700 dark:text-slate-300 leading-relaxed max-w-2xl font-normal">
-                Engineered zero-front-column cantilever car parking shades, commercial architectural membrane atriums, and heavy industrial PEB steel structures. Founded on 18+ years of Gulf and Pakistani structural engineering heritage.
+                Car parking shades from us are international-grade PVC tensile fabric roofs on a steel frame, with cantilever designs that have no front columns. Every job starts with a free on-site survey and a written quotation, and the structural warranty runs up to 15 years. We also build commercial membrane atriums and heavy industrial PEB steel structures, backed by 18+ years of Gulf and Pakistani structural engineering experience.
               </p>
 
               {/* High-Impact Actions Group */}

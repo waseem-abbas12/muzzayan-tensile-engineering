@@ -21,6 +21,16 @@ export const GUIDES: Record<string, PageGuideDef> = {
   '/car-parking-shades-lahore': {
     sections: [
       {
+        h2: 'Parking shade for hotels and guest houses in Lahore',
+        paras: [
+          'Hotels and guest houses need a covered drop-off plus parking rows. We plan the entrance first, then the bays behind it, and check turning space for staff cars and delivery vans at the free survey.',
+        ],
+        links: [
+          { label: 'Hotel and guest house parking shade guide', href: '/blog/hotel-guest-house-parking-shade' },
+          { label: 'Bus and van shelter shades', href: '/blog/bus-and-van-shelter-shades' },
+        ],
+      },
+      {
         h2: 'Types of car parking shades we build in Lahore',
         paras: [
           'Every Lahore site is different: a one-kanal house in DHA, a 5-marla house in Johar Town, a plaza on MM Alam Road and a society market all need a different kind of car shed. These are the designs we make most often, all fabricated at our Ferozepur Road workshop.',
@@ -129,6 +139,10 @@ export const GUIDES: Record<string, PageGuideDef> = {
       },
     ],
     faqs: [
+      {
+        question: 'Do you build parking shades for hotels in Lahore?',
+        answer: 'Yes. We plan a covered drop-off and parking rows for hotels and guest houses, starting with a free site survey and a written quotation before any work begins.',
+      },
       {
         question: 'Car parking shade ki warranty kitni hoti hai?',
         answer:
@@ -701,6 +715,22 @@ export const GUIDES: Record<string, PageGuideDef> = {
   '/tensile-structures-islamabad': {
     sections: [
       {
+        h2: 'Short answer: tensile structures in Islamabad',
+        paras: [
+          'We design and build tensile fabric structures in Islamabad using international-grade PVC fabric on a steel frame. Every job starts with a free site survey and a written quotation, and the shape, size and fabric are fixed after we see your site.',
+        ],
+        links: [
+          { label: 'Hotel and guest house parking shade', href: '/blog/hotel-guest-house-parking-shade' },
+          { label: 'Bus and van shelter shades', href: '/blog/bus-and-van-shelter-shades' },
+        ],
+      },
+      {
+        h2: 'Checks before a tensile shade in Islamabad',
+        paras: [
+          'Before the frame is fixed, confirm the column or wall positions, the drainage path to a gutter or drain, and which direction the afternoon sun hits the area. These three checks decide most of the layout, and we review them together at the survey.',
+        ],
+      },
+      {
         h2: 'Tensile structures we build in Islamabad',
         bullets: [
           'Office, embassy and hotel drop-off canopies.',
@@ -773,6 +803,10 @@ export const GUIDES: Record<string, PageGuideDef> = {
       },
     ],
     faqs: [
+      {
+        question: 'Do you do the site survey in Islamabad as well as Lahore?',
+        answer: 'Yes. Our Islamabad workshop is in G-12/4 near Suzuki Stop. The free site survey and written quotation work the same way in Islamabad as in Lahore.',
+      },
       {
         question: 'Is tensile shade ka fabric waterproof aur heat proof hai?',
         answer:

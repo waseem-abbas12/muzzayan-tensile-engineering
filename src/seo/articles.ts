@@ -4521,4 +4521,229 @@ export const ARTICLES: TopicDef[] = [
       },
     ],
   },
+  // ─────────────────────────────────────────────────────────────
+  {
+    key: 'blog-bus-van-shelter',
+    path: '/blog/bus-and-van-shelter-shades',
+    label: 'Bus and Van Shelter Shades',
+    title: 'Bus and Van Shelter Shades for Schools and Factories | MTE',
+    description:
+      'Bus and van shelter shades for schools and factories: length, boarding side, height clearance, drainage and lighting. Free survey, written quote.',
+    eyebrow: 'Guide · Transport',
+    h1: 'Bus and Van Shelter Shades for Schools and Factories: What to Plan',
+    lead: 'A bus or van shelter is a covered bay where vehicles stop and passengers or staff board, load or wait out the sun and rain. Answer the length, height and boarding-side questions first, because they decide the frame and where the posts can stand. Then choose the roof and lighting so the bay stays dry, bright and safe at pick-up time.',
+    ogImage: '/images/hero.jpg',
+    breadcrumbParent: ['/blog', 'Blog'],
+    article: { published: '2026-12-15', updated: '2026-12-15', readMins: 5 },
+    blocks: [
+      {
+        kind: 'section',
+        h2: 'Length and boarding side',
+        paras: [
+          'Measure the longest vehicle you park, then add room for its doors to open and for people to walk around the back. Decide which side passengers board from, because posts on that side can block doors and steps. Many schools put the posts on the far side and keep the boarding side open.',
+        ],
+      },
+      {
+        kind: 'section',
+        h2: 'Height clearance',
+        paras: [
+          'Measure the tallest vehicle including roof racks and roof-mounted air conditioning units, then add a safe margin. Check the lowest point of the roof beam, because a shelter that sits too low can catch a vehicle roof. Our engineer confirms the final height at the free site survey.',
+        ],
+      },
+      {
+        kind: 'section',
+        h2: 'Shade, rain and drainage',
+        paras: [
+          'PVC tensile fabric sheds rain and blocks much of the heat, and a sloped roof lets water run to a gutter. Keep the drip line away from the walkway so children do not stand under it, and place drains where vehicles will not pool water.',
+        ],
+      },
+      {
+        kind: 'section',
+        h2: 'Lighting and safety at pick-up time',
+        paras: [
+          'Pick-up often happens at dusk or in the evening. Plan light fittings on the posts or along the roof edge, keep the walkway clear of posts so people can be seen, and mark the boarding zone clearly. Keep bins and carts out of the path.',
+        ],
+      },
+      {
+        kind: 'section',
+        h2: 'Layout for factory vans',
+        paras: [
+          'For staff vans, plan one bay per vehicle with a turning space at one end of the row. A row of cantilever bays is often easier to drive under than one wide roof held up by many posts, because the front of each bay stays open.',
+        ],
+      },
+      {
+        kind: 'links',
+        h2: 'Related',
+        links: [
+          ['/blog/school-shade-structures-guide', 'School shade structures guide'],
+          ['/blog/school-shades-islamabad-rawalpindi', 'School shades in Islamabad and Rawalpindi'],
+          ['/car-parking-shades-lahore', 'Car parking shades in Lahore'],
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: 'How long should a school bus shelter be?',
+        answer: 'Start from the longest vehicle you park, add room for doors and walking space, then add a margin for future growth. The exact length is fixed at the free site survey, when we measure the bays and access.',
+      },
+      {
+        question: 'Bus ke shelter mein height kitni honi chahiye?',
+        answer: 'Sab se unchi gaari ki height, roof rack samet, naap kar us mein safe margin shamil karein. Survey mein engineer height confirm karta hai taake gaari ki chhat shade se na takraye.',
+      },
+      {
+        question: 'Do you give a quote for a factory van shelter?',
+        answer: 'Yes. After a free site survey we give a written quotation for the length, height, roof and posts you choose. Cost depends on span and steel, so this guide gives no fixed price.',
+      },
+    ],
+  },
+  // ─────────────────────────────────────────────────────────────
+  {
+    key: 'blog-nursery-shade',
+    path: '/blog/nursery-plant-sales-shade',
+    label: 'Nursery and Plant Sales Shade',
+    title: 'Nursery and Plant Sales Shade: Shade Net vs PVC Guide | MTE',
+    description:
+      'Shade for nursery and plant sales areas: shade net vs PVC fabric, shade percentage, airflow, drainage and layout. Free survey, written quote.',
+    eyebrow: 'Guide · Nursery',
+    h1: 'Shade for Nursery and Plant Sales Areas: Shade Net or PVC?',
+    lead: 'A nursery or plant sales area needs shade that cuts the harshest sun without trapping heat around young plants. Shade net and PVC fabric both work, but they behave differently in rain, wind and airflow. Most owners use net over the plant beds and fabric over the sales counters, and the mix depends on what you grow and how customers walk through the area.',
+    ogImage: '/images/hero.jpg',
+    breadcrumbParent: ['/blog', 'Blog'],
+    article: { published: '2026-12-15', updated: '2026-12-15', readMins: 5 },
+    blocks: [
+      {
+        kind: 'section',
+        h2: 'Shade net or PVC fabric?',
+        paras: [
+          'Shade net lets air and some water pass through, which suits seedling and plant beds. PVC tensile fabric blocks rain and gives a finished, weather-proof roof over counters, display tables and walkways. Many nurseries combine the two, with net over the beds and fabric over the customer area.',
+        ],
+      },
+      {
+        kind: 'section',
+        h2: 'Shade percentage',
+        paras: [
+          'Shade nets are sold by shade percentage. Ask your supplier for the exact figure on the product sheet and match it to your plant list, because sun-loving plants need a lower figure than seedlings. Do not copy a percentage from one plant to another without checking it first.',
+        ],
+      },
+      {
+        kind: 'section',
+        h2: 'Airflow and heat',
+        paras: [
+          'Open sides and a higher roof let hot air escape. Leave the sides partly open, and keep the lowest edge high enough that people and trolleys pass without touching it.',
+        ],
+      },
+      {
+        kind: 'section',
+        h2: 'Drainage and ground level',
+        paras: [
+          'Slope the roof so rain runs to a gutter and away from the beds and walkways. Check the ground level as well, so wet soil does not flood the sales area after heavy rain.',
+        ],
+      },
+      {
+        kind: 'section',
+        h2: 'Layout for busy sales days',
+        paras: [
+          'Plan a clear walkway, a shaded counter for payment and a separate covered spot for loading. Covered display tables keep plants out of the midday sun, which helps them look better when customers visit.',
+        ],
+      },
+      {
+        kind: 'links',
+        h2: 'Related',
+        links: [
+          ['/pvc-fabric-shades', 'PVC tensile fabric shades'],
+          ['/tensile-structures', 'Tensile structures in Pakistan'],
+          ['/blog/sail-shade-garden-lahore', 'Sail shade for a garden or lawn'],
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: 'Is shade net or PVC better for a plant nursery?',
+        answer: 'Both have a place. Shade net suits plant beds because air moves through it, while PVC tensile fabric suits covered sales areas where rain protection matters. Tell us your plant list at the survey and we will suggest the mix.',
+      },
+      {
+        question: 'Nursery mein shade net aur PVC mein kya farq hai?',
+        answer: 'Shade net hawa aur kuch had tak paani guzarne deta hai, is liye paudon ke beds par munasib hai. PVC fabric barish se bachata hai aur sales counter ke liye behtar hai. Dono ko mila kar bhi istemal kiya ja sakta hai.',
+      },
+      {
+        question: 'Do you give a written quote for a nursery shade?',
+        answer: 'Yes. After a free site survey we give a written quotation for the size, frame, roof and fabric you choose. Cost depends on span, height and steel, so no fixed price is given in this guide.',
+      },
+    ],
+  },
+  // ─────────────────────────────────────────────────────────────
+  {
+    key: 'blog-hotel-parking',
+    path: '/blog/hotel-guest-house-parking-shade',
+    label: 'Hotel and Guest House Parking Shade',
+    title: 'Hotel and Guest House Parking Shade: Layout Guide | MTE',
+    description:
+      'Parking shade for hotels and guest houses: a covered drop-off plus parking rows, bay sizes, turning space and drainage. Free survey, written quote.',
+    eyebrow: 'Guide · Hospitality',
+    h1: 'Hotel and Guest House Parking Shade: What to Plan',
+    lead: 'A hotel or guest house usually needs two things from its shade: a covered drop-off where guests step out dry, and parking rows that protect cars all day. Plan the drop-off first, because it sets the width and height of the entrance canopy. Then add parking bays behind it, sized to your car mix and to the turning space your staff need.',
+    ogImage: '/images/hero.jpg',
+    breadcrumbParent: ['/blog', 'Blog'],
+    article: { published: '2026-12-15', updated: '2026-12-15', readMins: 5 },
+    blocks: [
+      {
+        kind: 'section',
+        h2: 'Drop-off canopy first',
+        paras: [
+          'The drop-off should be wide enough for a car to stop with its doors clear of posts, and high enough for the tallest car plus a margin. Keep posts out of the stopping point, and light the entrance so late arrivals are easy to see.',
+        ],
+      },
+      {
+        kind: 'section',
+        h2: 'Parking rows and bays',
+        paras: [
+          'Measure your largest car and plan bay widths from it, then add room for doors to open. A row of posts down the centre is usually cheaper but blocks doors, while a cantilever row keeps the bays open. Our engineer checks both options at the survey.',
+        ],
+      },
+      {
+        kind: 'section',
+        h2: 'Turning space and staff access',
+        paras: [
+          'Leave a turning space at the end of each row and a clear lane for staff cars and delivery vans. Mark the lane clearly so parked cars do not block the drop-off.',
+        ],
+      },
+      {
+        kind: 'section',
+        h2: 'Drainage and water',
+        paras: [
+          'Slope the roof so rain runs to a gutter, not onto the drop-off or the parked cars. Check where the downpipes discharge, because pooled water at the entrance is one of the first things guests notice.',
+        ],
+      },
+      {
+        kind: 'section',
+        h2: 'Fabric, lighting and yearly checks',
+        paras: [
+          'PVC tensile fabric is waterproof and keeps parked cars cooler than an open bay in summer. Plan light fittings on the posts or along the roof edge, and schedule a yearly check of fabric tension and fixings.',
+        ],
+      },
+      {
+        kind: 'links',
+        h2: 'Related',
+        links: [
+          ['/car-parking-shades-lahore', 'Car parking shades in Lahore'],
+          ['/car-parking-shades-islamabad', 'Car parking shades in Islamabad'],
+          ['/blog/car-parking-shade-size-guide', 'Car parking shade size guide'],
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: 'Can a hotel get a drop-off canopy and parking rows on one plan?',
+        answer: 'Yes. We usually design the drop-off first, then add parking rows that connect to it, so the whole layout works as one plan. Every plan is confirmed at the free site survey.',
+      },
+      {
+        question: 'Hotel ki parking shade ki warranty kitni hai?',
+        answer: 'Structural warranty up to 15 saal tak hoti hai. Exact shartein written quotation mein likhi jati hain.',
+      },
+      {
+        question: 'Do you give a written quote for a guest house shade?',
+        answer: 'Yes. After a free site survey we give a written quotation for the size, frame and fabric you choose. No fixed price is given in this guide, because cost depends on span, height and steel.',
+      },
+    ],
+  },
 ];

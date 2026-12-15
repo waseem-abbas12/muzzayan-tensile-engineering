@@ -179,6 +179,16 @@ export const GUIDES: Record<string, PageGuideDef> = {
   '/car-parking-shades-islamabad': {
     sections: [
       {
+        h2: 'Which car parking shade is best for an Islamabad house?',
+        paras: [
+          'For most Islamabad houses the best car parking shade is a waterproof PVC fabric shade on a steel frame: wall mounted where a solid wall and a narrow driveway leave no room for posts, cantilever where the front should stay open, and pole supported where several cars or a farmhouse yard need covering. Slope, fabric tension and foundations matter as much as the shape, because of monsoon rain, hail and wind.',
+        ],
+        links: [
+          { label: 'Wall mounted car shade guide', href: '/blog/wall-mounted-car-shade-guide' },
+          { label: 'Pole parking shed guide', href: '/blog/pole-parking-shed-guide' },
+        ],
+      },
+      {
         h2: 'Types of car parking shades we build in Islamabad',
         paras: [
           `All Islamabad shades are fabricated at our own workshop at ${ISB_WS}, and installed by the same team. The most requested designs in the capital are:`,
@@ -282,6 +292,34 @@ export const GUIDES: Record<string, PageGuideDef> = {
           { label: 'Car shade approval: DHA, LDA, CDA', href: '/blog/car-shade-approval-dha-lda-cda' },
         ],
       },
+      {
+        h2: 'Summer heat, winter leaves and after-storm care in Islamabad',
+        paras: [
+          'A shade needs little work, but a few checks keep water running off and the fabric tight. In summer, a light coloured roof reflects more sun and open sides let hot air leave. In tree-lined sectors, clear leaves and branches before they hold water on the fabric.',
+        ],
+        bullets: [
+          'Wash dust and leaves off with water and a soft brush; avoid sharp tools and harsh chemicals.',
+          'After hail or strong wind, look for pooled water, a loose edge or cable and movement at the base plates.',
+          'Keep tree branches clear so they do not rub the fabric in wind.',
+          'Have the fabric tension and fixings checked if you see sagging.',
+        ],
+        links: [
+          { label: 'Tensile shade maintenance guide', href: '/blog/tensile-shade-maintenance-guide' },
+          { label: 'Monsoon shade checklist', href: '/blog/monsoon-shade-checklist' },
+        ],
+      },
+      {
+        h2: 'What to check in a car parking shade quotation',
+        paras: ['Compare written quotations line by line, so two offers for the same driveway really cover the same work.'],
+        bullets: [
+          'Number of cars, covered width and depth, and clear height at the low edge.',
+          'Fabric type and weight, and the colour.',
+          'Steel sections, paint or rust protection, and foundation or wall fixing details.',
+          'Where rain water will fall, and whether a gutter is included.',
+          'What the warranty covers: our structural warranty is up to 15 years.',
+        ],
+        links: [{ label: 'What changes a car parking shade price', href: '/car-parking-shade-price' }],
+      },
     ],
     faqs: [
       {
@@ -317,6 +355,16 @@ export const GUIDES: Record<string, PageGuideDef> = {
         question: 'Heat proof aur waterproof shade mein kaun sa fabric hota hai?',
         answer:
           'Coated PVC ya PVDF fabric waterproof bhi hota hai aur garmi bhi wapas phenkta hai. HDPE net dhoop rokta hai lekin barish ka pani guzarne deta hai. Hamara international fabric heat proof aur waterproof hai.',
+      },
+      {
+        question: 'Islamabad ki garmi mein car shade ke neeche gaari thandi rehti hai?',
+        answer:
+          'Shade seedhi dhoop rokta hai, is liye gaari khuli dhoop ke muqable mein kaafi kam garam hoti hai. Light colour fabric, khuli sides aur munasib height se garam hawa nikalti rehti hai.',
+      },
+      {
+        question: 'How do I look after a car parking shade after a hailstorm?',
+        answer:
+          'Check from the ground for pooled water, tears, a loose edge or cable and any movement at the base plates. Do not climb on the fabric. If you see a problem, call us for a check before the next rain.',
       },
     ],
   },

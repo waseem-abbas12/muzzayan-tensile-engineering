@@ -311,6 +311,10 @@ export const TOPICS: TopicDef[] = [
     faqs: [
       ...pick([faqByQ(FABRIC_FAQ), faqByQ(AFFECTS_FAQ)]),
       {
+        question: 'Tensile structure kin jagahon par lagta hai?',
+        answer: 'Tensile structure car parking, ghar ke porch, building ke entrance, walkway, swimming pool aur marquee ya event area par lagta hai. Har jagah ke liye shape, steel aur fabric free site survey ke baad tay hote hain.',
+      },
+      {
         question: 'Is a tensile shade the same as a tensile structure?',
         answer:
           'A tensile shade is the smaller, common form of a tensile structure: the same tensioned fabric on a steel frame, used for car parking, porches and walkways. Larger tensile structures cover entrances, pools and event areas. See our guide to PVC tensile shades for the shade version.',
@@ -363,6 +367,18 @@ export const TOPICS: TopicDef[] = [
       {
         question: 'What is included in an industrial steel shed from MTE?',
         answer: `${sol('industrial-sheds').desc} Typical scope: ${sol('industrial-sheds').features.slice(0, 4).join('; ')}.`,
+      },
+      {
+        question: 'What does clear span mean in an industrial shed?',
+        answer: 'Clear span is the width of the shed floor that has no columns in it. A wider clear span gives more room for machines, racking and vehicles, and it also changes the frame and foundation design.',
+      },
+      {
+        question: 'What eave height should a warehouse with a forklift or racking have?',
+        answer: 'Plan the eave height from the tallest thing that must move or stand under it, such as a raised forklift mast, the top pallet on the racking or a truck being loaded, plus working clearance. Our engineers confirm the height after the free site survey.',
+      },
+      {
+        question: 'Industrial shed ke quotation ke liye kya batayein?',
+        answer: 'Plot ka naap, shed ka istemaal, clear span, eave height, darwazon ki jagah aur crane ya forklift ho to us ki detail batayein. Is ke baad free site survey hota hai aur likhit quotation milti hai.',
       },
       {
         question: 'Do you build industrial sheds outside Lahore?',
@@ -423,6 +439,17 @@ export const MORE_TOPICS: TopicDef[] = [
         h2: 'Plan your porch',
         links: [['/car-parking-shed-size-calculator', 'Car parking shed size calculator'], ['/blog/car-porch-shade-designs', 'Car porch shade designs'], ['/blog/car-parking-shade-size-guide', 'Car parking shade size guide'], ['/blog/sail-shade-garden-lahore', 'Sail shade for a garden or lawn']],
       },
+      {
+        kind: 'section',
+        h2: 'Porch shade ki dekh bhaal aur inspection',
+        items: [
+          'Fabric ko naram brush ya kapre, pani aur halke sabun se saaf karein; tez chemical istemaal na karein.',
+          'Fabric dheela lage ya us par pani kharra ho to tension check karwayein.',
+          'Gutter aur pani ke raaste se patte aur mitti nikalein, khas tor par monsoon se pehle.',
+          'Bolts, base plates aur steel ke paint ko dekhein; zang ya dheela joint nazar aaye to call karein.',
+        ],
+      },
+      { kind: 'links', h2: 'Maintenance guide', links: [['/blog/tensile-shade-maintenance-guide', 'Tensile shade maintenance guide']] },
       { kind: 'cityPrices', h2: 'Fabric options for car porches', intro: 'HDPE is the usual choice for a budget porch; PVC and PVDF are fully waterproof.', cities: ['lahore'] },
       { kind: 'solution', slug: 'cantilever', h2: 'Cantilever porch shade specifications' },
       { kind: 'projects', h2: 'Residential porch and driveway work', items: projectCards((p) => p.type === 'Residential' && /driveway|villa|porch/i.test(p.title)) },

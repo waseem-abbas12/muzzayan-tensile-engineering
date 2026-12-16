@@ -9,6 +9,7 @@ import { MapPin, MessageCircle, Calendar, ChevronRight, CloudSun, ShieldCheck, H
 const LOCAL_COPY: Record<string, {
   locationsH2: string; locationsIntro: string; weatherH2: string; weather: string; whyH2: string;
   points: { title: string; desc: string }[];
+  answerH2?: string; fabricH2?: string; servicesH2?: string; faqH2?: string;
 }> = {
   lahore: {
     locationsH2: 'Our Lahore workshop on Ferozepur Road and the areas we survey',
@@ -35,6 +36,40 @@ const LOCAL_COPY: Record<string, {
       { title: 'Built and installed by MTE', desc: 'We make and install new shades only; we do not repair old shades.' },
       { title: 'Reach us any time', desc: 'Call or WhatsApp 0302 4001063; the line is open 24 hours.' },
     ],
+  },
+  karachi: {
+    locationsH2: 'Karachi jobs: planned in Lahore, installed at your site',
+    locationsIntro: 'We have no Karachi office. Karachi shades are planned and fabricated at our Lahore workshop in Salman Park, Ashiana Road, Bank Stop, Ferozepur Road, and our crew installs them at your site.',
+    weatherH2: 'Salt air, sea wind and summer sun on a Karachi shade',
+    weather: 'Karachi is a coastal city, so the air carries humidity and salt and sea winds can be strong, especially around the monsoon. We plan hot-dip galvanised steel with a protective paint finish and corrosion-resistant bolts, base plates and fixings. Frame size, footings and fabric tension are set for gusty conditions, and sides are kept open where possible so wind can pass through.',
+    whyH2: 'From WhatsApp photos to installation in Karachi',
+    points: [
+      { title: 'Send photos first', desc: 'Share photos of the parking area and the number of cars on WhatsApp at 0302 4001063, so the visit and timeline are agreed before anyone travels.' },
+      { title: 'Survey and written quotation', desc: 'Our team measures the bays, walls and gate. The survey is free and the quotation is written, for your own site.' },
+      { title: 'Made in Lahore, installed in Karachi', desc: 'The steel frame is fabricated at our Lahore workshop and installed by our crew at your site. We make and install new shades only; we do not repair old ones.' },
+      { title: 'Society rules come first', desc: 'DHA, Clifton, Bahria Town and other societies have their own rules for permanent structures, so confirm with your society before fabrication.' },
+    ],
+    answerH2: 'Car parking shades for Karachi homes and offices, built from Lahore',
+    fabricH2: 'Fabric choices for a Karachi shade',
+    servicesH2: 'Shade and steel structure work we take on in Karachi',
+    faqH2: 'Karachi questions: coastal air, society rules and site visits',
+  },
+  rawalpindi: {
+    locationsH2: 'Rawalpindi jobs served from our Islamabad workshop',
+    locationsIntro: 'Rawalpindi is served from our workshop at G-12/4, near Suzuki Stop, Islamabad. We have no separate Rawalpindi office.',
+    weatherH2: 'Monsoon downpours, dust squalls and hail on a Rawalpindi roof',
+    weather: 'Rawalpindi has hot summers, monsoon downpours, sudden dust-and-wind squalls and, at times, hail. We tension the PVC with enough slope for rain and hail to slide off, and the steel frame is galvanised or painted against rust. At the survey we check where the roof water will land, so it does not end up on a neighbour\'s wall or your gate.',
+    whyH2: 'Survey to installation for Rawalpindi streets and societies',
+    points: [
+      { title: 'A short trip from G-12/4', desc: 'The survey team and the installation crew come from our Islamabad workshop, close enough for quick visits.' },
+      { title: 'Gate and street first', desc: 'Narrow lanes and tight gates affect how steel is delivered and lifted, so send the gate width and a photo of the street.' },
+      { title: 'Drawings for your application', desc: 'Where Bahria Town, DHA Rawalpindi or a Cantonment Board asks for drawings, we prepare them for the owner\'s application. Confirm the rules before fabrication.' },
+      { title: 'Free survey, written quotation', desc: 'There is no charge for the visit. Call or WhatsApp 0302 4001063, open 24 hours.' },
+    ],
+    answerH2: 'Car parking sheds in Rawalpindi: made in Islamabad, fitted at your gate',
+    fabricH2: 'Fabric options for a Rawalpindi parking shed',
+    servicesH2: 'Structures we build for Rawalpindi homes and businesses',
+    faqH2: 'Rawalpindi questions: society approvals, hail and survey visits',
   },
 };
 
@@ -102,7 +137,7 @@ export const CityPage: React.FC<CityPageProps> = ({ cityKey, setActivePage, open
       {/* Direct answer block (answer-engine friendly) */}
       <section className="glass-panel rounded-2xl p-6 md:p-8 border border-slate-200 dark:border-slate-800 space-y-3">
         <h2 className="text-xl sm:text-2xl font-heading font-bold text-slate-900 dark:text-white">
-          Why choose MTE for car parking shades in {city.name}?
+          {local?.answerH2 ?? `Why choose MTE for car parking shades in ${city.name}?`}
         </h2>
         <p className="text-sm text-slate-700 dark:text-slate-300 leading-relaxed">
           {company.name} builds car parking shades and tensile structures in {city.name} with international-grade fabric that is
@@ -177,7 +212,7 @@ export const CityPage: React.FC<CityPageProps> = ({ cityKey, setActivePage, open
             {city.name} Fabric Options
           </span>
           <h2 className="text-2xl font-heading font-bold text-slate-900 dark:text-white mt-1">
-            Fabric Options for Shades in {city.name}
+            {local?.fabricH2 ?? `Fabric Options for Shades in ${city.name}`}
           </h2>
           <p className="text-xs text-slate-500 dark:text-slate-400 mt-1">
             Every option includes steel fabrication, paint finish and on-site tensioning. Exact prices are quoted after a free site survey.
@@ -212,7 +247,7 @@ export const CityPage: React.FC<CityPageProps> = ({ cityKey, setActivePage, open
       {/* Services in this city */}
       <section className="space-y-4">
         <h2 className="text-2xl font-heading font-bold text-slate-900 dark:text-white">
-          Our Shade & Steel Structure Services in {city.name}
+          {local?.servicesH2 ?? `Our Shade & Steel Structure Services in ${city.name}`}
         </h2>
         <ul className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
           {solutions.map((s) => (
@@ -257,7 +292,7 @@ export const CityPage: React.FC<CityPageProps> = ({ cityKey, setActivePage, open
       {cityFaqs(cityKey).length > 0 && (
         <section className="space-y-4">
           <h2 className="text-2xl font-heading font-bold text-slate-900 dark:text-white">
-            {city.name} FAQs: Car Parking Shades & Tensile Structures
+            {local?.faqH2 ?? `${city.name} FAQs: Car Parking Shades & Tensile Structures`}
           </h2>
           <div className="space-y-3">
             {cityFaqs(cityKey).map((f) => (

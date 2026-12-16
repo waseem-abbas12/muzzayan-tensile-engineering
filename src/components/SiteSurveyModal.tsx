@@ -26,7 +26,7 @@ export const SiteSurveyModal: React.FC<SiteSurveyModalProps> = ({ isOpen, onClos
     setSubmitted(true);
     trackLead('form', 'survey');
     // Open WhatsApp with populated message
-    const msg = `Assalam-o-Alaikum MTE! I am booking a Free Site Survey:%0A- Name: ${formData.name}%0A- Phone: ${formData.phone}%0A- City: ${formData.city}%0A- Project: ${formData.projectType}%0A- Address / Area: ${formData.location}%0A- Notes: ${formData.notes || 'N/A'}`;
+    const msg = `Assalam-o-Alaikum MTE! I am booking a Free Site Survey:%0A- Name: ${formData.name}%0A- Phone: ${formData.phone}%0A- City: ${formData.city}%0A- Project: ${formData.projectType}%0A- Address / Area: ${formData.location || 'N/A'}%0A- Notes: ${formData.notes || 'N/A'}`;
     const url = `https://wa.me/${company.whatsapp}?text=${msg}`;
     window.open(url, '_blank');
   };
@@ -54,6 +54,17 @@ export const SiteSurveyModal: React.FC<SiteSurveyModalProps> = ({ isOpen, onClos
             <p className="text-xs text-slate-600 dark:text-slate-400 mt-1">
               Our structural engineers will visit your site in Lahore, Islamabad, Rawalpindi, or Karachi, take precision laser measurements, and present a custom 3D model.
             </p>
+
+            <a
+              href={`https://wa.me/${company.whatsapp}?text=${encodeURIComponent('Assalam-o-Alaikum MTE! I need a free site survey and quotation.')}`}
+              target="_blank"
+              rel="noopener noreferrer"
+              onClick={() => trackLead('whatsapp', 'survey-modal')}
+              className="mt-4 w-full py-3 px-4 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white font-bold text-sm flex items-center justify-center gap-2 shadow-sm"
+            >
+              <MessageCircle className="w-4 h-4" />
+              WhatsApp now
+            </a>
 
             <form onSubmit={handleSubmit} className="mt-6 space-y-4 text-xs">
               <div>
@@ -120,12 +131,11 @@ export const SiteSurveyModal: React.FC<SiteSurveyModalProps> = ({ isOpen, onClos
               </div>
 
               <div>
-                <label className="block text-slate-700 dark:text-slate-300 font-semibold mb-1">Area / Society & Location Details *</label>
+                <label className="block text-slate-700 dark:text-slate-300 font-semibold mb-1">Area / Society & Location Details (optional)</label>
                 <div className="relative">
                   <MapPin className="absolute left-3 top-1/2 -translate-y-1/2 w-4 h-4 text-slate-400" />
                   <input
                     type="text"
-                    required
                     placeholder="e.g. DHA Phase 6, Bahria Town, Gulberg 3"
                     value={formData.location}
                     onChange={(e) => setFormData({ ...formData, location: e.target.value })}

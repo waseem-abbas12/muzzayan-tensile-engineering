@@ -226,7 +226,7 @@ export const ARTICLES: TopicDef[] = [
         kind: 'section',
         h2: 'Heat: the biggest difference in Pakistan',
         paras: [
-          'In a Lahore summer the sun can push temperatures past 48°C. A light-coloured tensile membrane reflects a large share of that heat, so the car and the air under it stay noticeably cooler. Dark or clear sheets let the heat build up underneath, which is exactly what you are trying to avoid.',
+          'In a Lahore summer the sun is intense for months. A light-coloured tensile membrane reflects a large share of that heat, so the car and the air under it stay noticeably cooler. Dark or clear sheets let the heat build up underneath, which is exactly what you are trying to avoid.',
         ],
       },
       {

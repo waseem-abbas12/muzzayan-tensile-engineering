@@ -131,7 +131,11 @@ function AppContent({ initialPath }: { initialPath: string }) {
               Free Site Survey
             </span>
             <span className="truncate">
-              Serving DHA Lahore, Bahria Town, Islamabad Sectors, Saddar Rawalpindi & Karachi.
+              {route.page === 'city' && route.cityKey === 'lahore'
+                ? 'Lahore workshop on Ferozepur Road. Survey and written quotation are free.'
+                : route.page === 'city' && route.cityKey === 'islamabad'
+                ? 'Islamabad workshop at G-12/4, near Suzuki Stop. Survey and written quotation are free.'
+                : 'Serving DHA Lahore, Bahria Town, Islamabad Sectors, Saddar Rawalpindi & Karachi.'}
             </span>
           </div>
           <div className="hidden md:flex items-center gap-4 shrink-0 font-medium">

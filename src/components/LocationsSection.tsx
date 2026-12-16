@@ -7,9 +7,12 @@ interface LocationsSectionProps {
   initialCity?: string;
   /** When provided, city tabs become real links to the dedicated city pages */
   onCitySelect?: (key: string) => void;
+  /** Optional unique section heading / intro (used on city pages) */
+  heading?: string;
+  intro?: string;
 }
 
-export const LocationsSection: React.FC<LocationsSectionProps> = ({ initialCity = 'lahore', onCitySelect }) => {
+export const LocationsSection: React.FC<LocationsSectionProps> = ({ initialCity = 'lahore', onCitySelect, heading, intro }) => {
   const [activeCityKey, setActiveCityKey] = useState<string>(initialCity);
   useEffect(() => setActiveCityKey(initialCity), [initialCity]);
   const city = locations[activeCityKey] || locations.lahore;
@@ -29,10 +32,10 @@ export const LocationsSection: React.FC<LocationsSectionProps> = ({ initialCity 
             Nationwide Footprint & Local Offices
           </span>
           <h2 className="text-2xl sm:text-3xl font-heading font-bold text-slate-900 dark:text-white mt-1">
-            Engineered Across Pakistan's Key Metropolitans
+            {heading ?? "Engineered Across Pakistan's Key Metropolitans"}
           </h2>
           <p className="text-sm text-slate-600 dark:text-slate-400 mt-1">
-            Free on-site measurements and custom 3D surveys across Lahore, Islamabad, Rawalpindi & Karachi.
+            {intro ?? 'Free on-site measurements and custom 3D surveys across Lahore, Islamabad, Rawalpindi & Karachi.'}
           </p>
         </div>
         <div className="flex items-center gap-2 text-xs font-semibold text-emerald-600 dark:text-emerald-400 bg-emerald-500/10 px-3.5 py-1.5 rounded-lg border border-emerald-500/20 self-start md:self-auto">

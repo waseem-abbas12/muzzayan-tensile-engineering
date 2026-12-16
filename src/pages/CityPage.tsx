@@ -6,6 +6,38 @@ import { cityPath, CITY_KEYS, SERVICE_CITY_DEFS, SERVICE_CITY_KEYS, serviceCityP
 import { InlineCtaBand } from '../components/InlineCtaBand';
 import { MapPin, MessageCircle, Calendar, ChevronRight, CloudSun, ShieldCheck, HelpCircle } from 'lucide-react';
 
+const LOCAL_COPY: Record<string, {
+  locationsH2: string; locationsIntro: string; weatherH2: string; weather: string; whyH2: string;
+  points: { title: string; desc: string }[];
+}> = {
+  lahore: {
+    locationsH2: 'Our Lahore workshop on Ferozepur Road and the areas we survey',
+    locationsIntro: 'Frames for Lahore projects are made at our workshop in Salman Park, Ashiana Road, Bank Stop, Ferozepur Road.',
+    weatherH2: 'Lahore summer sun, monsoon rain and dust: what we plan for',
+    weather: 'Lahore has long hot summers, heavy monsoon rain and a lot of dust. Heat proof, waterproof PVC fabric keeps the sun and rain off the car, and the steel frame is hot-dip galvanized against rust. At the survey we check where rain water will run off, how open the bay is to wind and dust, and what your society allows.',
+    whyH2: 'What happens when you book a survey in Lahore',
+    points: [
+      { title: 'Measured on your driveway', desc: 'Our team visits your Lahore site, measures the bays, walls and gate, and notes society guidelines to follow.' },
+      { title: 'Made at our Ferozepur Road workshop', desc: 'The steel frame is fabricated in-house at our Lahore workshop.' },
+      { title: 'Written quotation after the visit', desc: 'The survey is free and you receive a written quotation for your site. Call or WhatsApp 0302 4001063, open 24 hours.' },
+      { title: 'Structural warranty up to 15 years', desc: 'The structure carries a structural warranty of up to 15 years.' },
+    ],
+  },
+  islamabad: {
+    locationsH2: 'Our Islamabad workshop at G-12/4 and the sectors we survey',
+    locationsIntro: 'Islamabad jobs are served from our workshop at G-12/4, near Suzuki Stop.',
+    weatherH2: 'Islamabad winter rain, hail and Margalla winds: what we plan for',
+    weather: 'Islamabad gets winter rain, occasional hail, strong summer sun and gusty wind from the Margalla side. We tension the PVC fabric with enough slope for rain and hail to run off instead of pooling, and the steel frame is hot-dip galvanized. At the survey we check slope, wind exposure and how the shade sits against your house or boundary wall.',
+    whyH2: 'How a free survey works in Islamabad sectors and societies',
+    points: [
+      { title: 'Survey at your gate', desc: 'Our team visits your Islamabad site from the G-12/4 workshop, measures the parking bay and checks drainage and wall fixing points.' },
+      { title: 'Written quotation', desc: 'After the visit you get a written quotation for your own site. There is no charge for the survey.' },
+      { title: 'Built and installed by MTE', desc: 'We make and install new shades only; we do not repair old shades.' },
+      { title: 'Reach us any time', desc: 'Call or WhatsApp 0302 4001063; the line is open 24 hours.' },
+    ],
+  },
+};
+
 interface CityPageProps {
   cityKey: string;
   setActivePage: (target: string) => void;
@@ -14,6 +46,7 @@ interface CityPageProps {
 
 export const CityPage: React.FC<CityPageProps> = ({ cityKey, setActivePage, openSurveyModal }) => {
   const city = locations[cityKey] ?? locations.lahore;
+  const local = LOCAL_COPY[cityKey];
 
   const go = (e: React.MouseEvent, target: string) => {
     e.preventDefault();
@@ -80,28 +113,28 @@ export const CityPage: React.FC<CityPageProps> = ({ cityKey, setActivePage, open
       </section>
 
       {/* City details, service areas, local projects */}
-      <LocationsSection initialCity={cityKey} onCitySelect={(key) => setActivePage(cityPath(key))} />
+      <LocationsSection initialCity={cityKey} heading={local?.locationsH2} intro={local?.locationsIntro} onCitySelect={(key) => setActivePage(cityPath(key))} />
 
       <InlineCtaBand topic={`car parking shades ${city.name}`} />
 
       {/* Local climate + why choose MTE in this city */}
-      {(city.climateChallenge || city.whyChoosePoints) && (
+      {(local || city.climateChallenge || city.whyChoosePoints) && (
         <section className="grid grid-cols-1 lg:grid-cols-2 gap-6">
-          {city.climateChallenge && (
+          {(local?.weather || city.climateChallenge) && (
             <div className="glass-panel rounded-2xl p-6 md:p-8 border border-slate-200 dark:border-slate-800">
               <h2 className="text-xl sm:text-2xl font-heading font-bold text-slate-900 dark:text-white flex items-center gap-2">
-                <CloudSun className="w-5 h-5 text-gold-500" /> Built for {city.name}&apos;s Weather
+                <CloudSun className="w-5 h-5 text-gold-500" /> {local?.weatherH2 ?? `Built for ${city.name}'s Weather`}
               </h2>
-              <p className="text-sm text-slate-700 dark:text-slate-300 leading-relaxed mt-3">{city.climateChallenge}</p>
+              <p className="text-sm text-slate-700 dark:text-slate-300 leading-relaxed mt-3">{local?.weather ?? city.climateChallenge}</p>
             </div>
           )}
-          {city.whyChoosePoints && (
+          {(local?.points || city.whyChoosePoints) && (
             <div className="glass-panel rounded-2xl p-6 md:p-8 border border-slate-200 dark:border-slate-800">
               <h2 className="text-xl sm:text-2xl font-heading font-bold text-slate-900 dark:text-white flex items-center gap-2">
-                <ShieldCheck className="w-5 h-5 text-gold-500" /> Why {city.name} Clients Choose MTE
+                <ShieldCheck className="w-5 h-5 text-gold-500" /> {local?.whyH2 ?? `Why ${city.name} Clients Choose MTE`}
               </h2>
               <ul className="mt-3 space-y-3">
-                {city.whyChoosePoints.map((p) => (
+                {(local?.points ?? city.whyChoosePoints ?? []).map((p) => (
                   <li key={p.title}>
                     <h3 className="text-sm font-bold text-slate-900 dark:text-white">{p.title}</h3>
                     <p className="text-xs sm:text-sm text-slate-600 dark:text-slate-400 mt-0.5">{p.desc}</p>

@@ -229,7 +229,8 @@ export const TopicPage: React.FC<TopicPageProps> = ({ topicKey, setActivePage, o
           <h1 className="text-3xl sm:text-5xl font-heading font-extrabold text-slate-900 dark:text-white mt-2">{t.h1}</h1>
           {t.article && (
             <p className="text-xs text-slate-500 dark:text-slate-400 mt-3">
-              By the MTE engineering team · Updated{' '}
+              By{' '}
+              <a href="/about" className="font-semibold hover:underline">Engr. Shaukat Rauf</a>, Founder & CEO · Updated{' '}
               <time dateTime={t.article.updated}>{new Date(t.article.updated + 'T00:00:00Z').toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' })}</time>{' '}
               · {t.article.readMins} min read
             </p>

@@ -567,7 +567,6 @@ function personNode() {
     '@id': `${SITE_URL}/about#founder`,
     name: ceo.name,
     jobTitle: ceo.title,
-    description: ceo.intro,
     worksFor: { '@id': BUSINESS_ID },
   };
 }
@@ -603,6 +602,7 @@ export function buildJsonLd(route: RouteDef) {
           });
       }
       if (t.faqs.length) Object.assign(webPage(), { mainEntity: faqEntities(t.faqs) });
+      if (t.article) graph.push(personNode());
       if (t.article)
         graph.push({
           '@type': 'BlogPosting',
@@ -613,7 +613,7 @@ export function buildJsonLd(route: RouteDef) {
           datePublished: t.article.published,
           dateModified: t.article.updated,
           inLanguage: t.rtl ? 'ur-PK' : 'en-PK',
-          author: { '@type': 'Organization', name: 'MTE engineering team', url: `${SITE_URL}/about` },
+          author: { '@id': `${SITE_URL}/about#founder` },
           publisher: { '@id': BUSINESS_ID },
           mainEntityOfPage: { '@id': `${abs(route.path)}#webpage` },
         });
@@ -682,13 +682,14 @@ export function buildLlmsTxt(): string {
     ''
   );
   lines.push('## Key facts');
+  lines.push(`- Business: ${company.name} (MTE); phone / WhatsApp 0302 4001063; ${company.workingHours}`);
+  lines.push(`- Engineer: ${ceo.name}, ${ceo.title}`);
+  lines.push(`- Workshops: ${offices.map((o) => `${o.city} — ${o.address}`).join('; ')}`);
+  lines.push('- We make and install new shades and structures only; we do not repair old shades.');
   lines.push(`- Experience: ${company.experienceYears} years (founder ${ceo.name}, ${ceo.title})`);
   lines.push(`- Projects completed: ${company.projectsCompleted}`);
   lines.push(`- Structural warranty: up to ${company.warrantyYears} years`);
-  lines.push(`- Phone / WhatsApp: ${company.phoneFormatted}`);
   lines.push(`- Email: ${company.email}`);
-  lines.push(`- Working hours: ${company.workingHours}`);
-  lines.push(`- Workshops: ${offices.map((o) => `${o.city} — ${o.address}`).join('; ')}`);
   lines.push('- Free site survey and written quotation anywhere in Pakistan (prices are not published; every project is quoted for its site)');
   lines.push('- Fabric: international-grade, heat proof and waterproof, designed for long service with basic care');
   lines.push('');

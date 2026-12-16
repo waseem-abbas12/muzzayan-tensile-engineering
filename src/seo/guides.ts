@@ -21,6 +21,25 @@ export const GUIDES: Record<string, PageGuideDef> = {
   '/car-parking-shades-lahore': {
     sections: [
       {
+        h2: 'Is a tensile parking shed a good choice in Lahore?',
+        paras: [
+          'Yes, for most houses, offices and plazas in Lahore a tensile parking shed is a good choice: a steel frame carries a tight, waterproof PVC fabric roof that shades the car in summer and keeps monsoon rain off it. It is the wrong choice where the roof must carry people or storage, or where you need a closed, lockable garage.',
+        ],
+        bullets: [
+          'May and June heat: pick a light fabric colour and keep the sides open so hot air can leave from under the roof.',
+          'Monsoon: the roof needs a clear fall towards a drain or lawn; ask for a gutter where water would otherwise land on the gate, the footpath or a neighbour’s wall.',
+          'Dust storms (andhi): ask for post size, base plates, anchor bolts and footing details in writing, and look for loose edges after a bad storm.',
+          'Hail: a sloped, tensioned roof lets hailstones roll off. Shade net is not a substitute, because water and melt pass through it.',
+          'Winter smog and dust: rinse the fabric with water and a soft brush, and do not use acid or a hard broom.',
+        ],
+        links: [
+          { label: 'Hail and car shade net: what protects a car', href: '/blog/hail-proof-car-shade-islamabad' },
+          { label: 'Pole parking shed: 2-post vs 4-post', href: '/blog/pole-parking-shed-guide' },
+          { label: 'Tensile shade maintenance guide', href: '/blog/tensile-shade-maintenance-guide' },
+          { label: 'Car parking sheds in Islamabad', href: '/car-parking-shades-islamabad' },
+        ],
+      },
+      {
         h2: 'Parking shade for hotels and guest houses in Lahore',
         paras: [
           'Hotels and guest houses need a covered drop-off plus parking rows. We plan the entrance first, then the bays behind it, and check turning space for staff cars and delivery vans at the free survey.',
@@ -139,6 +158,18 @@ export const GUIDES: Record<string, PageGuideDef> = {
       },
     ],
     faqs: [
+      {
+        question: 'Is a tensile parking shed better than a chadar (metal sheet) shed in Lahore?',
+        answer: 'For car parking it usually is: coated PVC fabric is waterproof, does not rust and is much quieter than metal sheet in rain. A chadar shed can still suit a store or workshop, so tell us what will sit under the roof at the free survey.',
+      },
+      {
+        question: 'Can a parking shed be built in front of a shop or plaza without closing the business?',
+        answer: 'Often yes. The frame is fabricated at our workshop, and site work can be planned bay by bay so part of the parking stays open. Posts, access and any permission needed are checked at the survey.',
+      },
+      {
+        question: 'Andhi ya tez barish ke baad parking shed mein kya check karein?',
+        answer: 'Dekhein ke fabric par paani jama na ho, koi kinara ya cable dheeli na ho, aur base plate ya bolt hil na rahe hon. In mein se kuch nazar aaye to 0302 4001063 par call karein, khud upar na charhein.',
+      },
       {
         question: 'Do you build parking shades for hotels in Lahore?',
         answer: 'Yes. We plan a covered drop-off and parking rows for hotels and guest houses, starting with a free site survey and a written quotation before any work begins.',

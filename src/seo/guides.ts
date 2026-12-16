@@ -1262,5 +1262,129 @@ export const GUIDES: Record<string, PageGuideDef> = {
   },
 };
 
+
+// ---------------------------------------------------------------------------
+// 2026-12-16 additions: answer-first Q&A blocks (40-60 words under a question H2),
+// contextual links from money pages to guides. No prices, no lifespan years.
+// ---------------------------------------------------------------------------
+const addSections = (path: string, sections: GuideSection[]) => {
+  (GUIDES[path] ??= { sections: [], faqs: [] }).sections.push(...sections);
+};
+const L = (label: string, href: string) => ({ label, href });
+
+addSections('/car-parking-shades', [
+  {
+    h2: 'How big a car parking shed do I need for 1, 2 or 3 cars?',
+    paras: [
+      'Plan about 2.5 to 3 m of width and 5 to 6 m of depth per car. One car needs 2.5 to 3 m of width, two cars 5 to 6 m and three cars 7.5 to 9 m, each 5 to 6 m deep. The engineer confirms exact size and gate clearance at the free site survey.',
+    ],
+    links: [L('car parking shed size calculator', '/car-parking-shed-size-calculator'), L('car parking shade size guide', '/blog/car-parking-shade-size-guide')],
+  },
+  {
+    h2: 'Does a car parking shade need society approval?',
+    paras: [
+      'Often yes in a housing society, but the rules differ by society and by what you build. Ask your society office for its written requirements on height, setbacks and materials before fabrication, and keep that letter. Our engineer checks the site against those requirements at the free site survey and tells you what needs approval.',
+    ],
+    links: [L('DHA, LDA and CDA approval for car shades', '/blog/car-shade-approval-dha-lda-cda')],
+  },
+  {
+    h2: 'Is a PVC car parking shade waterproof?',
+    paras: [
+      'Yes. International-grade PVC tensile fabric is waterproof and heat proof, so rain does not pass through the roof. What keeps a shade dry in daily use is slope and tension: the fabric needs a clear fall to a drain or lawn, and edges must be fitted properly. Our engineer checks the fall at the free site survey.',
+    ],
+    links: [L('tensile shade water ponding fix', '/blog/tensile-shade-water-ponding-fix'), L('pre-monsoon car shade checklist', '/blog/monsoon-shade-checklist')],
+  },
+  {
+    h2: 'Can a car parking shade handle hail?',
+    paras: [
+      'A tensioned, sloped PVC fabric shade usually sheds hail better than a flat, loose sheet, because the stones roll off instead of collecting. No roof can be promised against every storm, so the engineer checks slope, fabric tension and frame strength at the free site survey, especially for hail-prone areas such as Islamabad.',
+    ],
+    links: [L('hail proof car shade in Islamabad', '/blog/hail-proof-car-shade-islamabad')],
+  },
+  {
+    h2: 'Guides for common car shade problems',
+    paras: [
+      'These guides explain the site problems we see most often before a car parking shade is built or fixed.',
+    ],
+    links: [
+      L('car shade on a sloping driveway', '/blog/car-shade-sloping-driveway'),
+      L('car shade flapping in wind', '/blog/car-shade-flapping-fix'),
+      L('car parking shade designs in Pakistan', '/blog/car-parking-shade-designs-pakistan'),
+      L('hotel and guest house parking shade', '/blog/hotel-guest-house-parking-shade'),
+    ],
+  },
+]);
+
+addSections('/tensile-structures', [
+  {
+    h2: 'What is a tensile shade?',
+    paras: [
+      'A tensile shade is a roof made of tightly stretched fabric held by a steel frame, cables and anchor points. The fabric is pulled into a curved shape so rain runs off instead of pooling. Tensile shades are common over car parking, porches, walkways and seating areas, and each one is designed and quoted for its own site.',
+    ],
+    links: [L('PVC tensile shade explained', '/blog/pvc-tensile-shade-explained'), L('tensile shade maintenance guide', '/blog/tensile-shade-maintenance-guide')],
+  },
+  {
+    h2: 'Tensile shade problems and uses',
+    paras: ['Two guides cover a common fault and a common use of tensile fabric.'],
+    links: [L('tensile shade water ponding fix', '/blog/tensile-shade-water-ponding-fix'), L('shade for nursery and plant sales areas', '/blog/nursery-plant-sales-shade')],
+  },
+]);
+
+addSections('/cantilever-car-parking-shades', [
+  {
+    h2: 'Cantilever shade site guides',
+    paras: ['Ground level, wind and the wall beside the car all change how a cantilever shade is built. These guides cover the common cases.'],
+    links: [
+      L('car shade on a sloping driveway', '/blog/car-shade-sloping-driveway'),
+      L('car shade flapping in wind', '/blog/car-shade-flapping-fix'),
+      L('car shade foundation design', '/blog/car-shade-foundation-guide'),
+      L('wall mounted car shade guide', '/blog/wall-mounted-car-shade-guide'),
+    ],
+  },
+]);
+
+for (const city of ['lahore', 'islamabad', 'rawalpindi']) {
+  addSections(`/tensile-structures-${city}`, [
+    {
+      h2: `Tensile shade care and fixes for ${city[0].toUpperCase() + city.slice(1)} sites`,
+      paras: ['If a fabric roof collects water or needs routine care, these guides explain the cause and the fix.'],
+      links: [L('tensile shade water ponding fix', '/blog/tensile-shade-water-ponding-fix'), L('tensile shade maintenance guide', '/blog/tensile-shade-maintenance-guide')],
+    },
+  ]);
+}
+
+for (const city of ['lahore', 'islamabad', 'rawalpindi']) {
+  addSections(`/car-parking-shades-${city}`, [
+    {
+      h2: 'Site guides before you order',
+      paras: ['Two site problems decide how a shade is built: ground level and wind.'],
+      links: [L('car shade on a sloping driveway', '/blog/car-shade-sloping-driveway'), L('car shade flapping fix', '/blog/car-shade-flapping-fix')],
+    },
+  ]);
+}
+
+addSections('/industrial-sheds-lahore', [
+  {
+    h2: 'Industrial shed guide for Sundar Industrial Estate',
+    paras: ['Estate rules, drawings, crane loads and drainage decide the shed before any steel is ordered.'],
+    links: [L('industrial shed in Sundar Industrial Estate', '/blog/industrial-shed-sundar-estate')],
+  },
+]);
+for (const city of ['islamabad', 'rawalpindi']) {
+  addSections(`/industrial-sheds-${city}`, [
+    {
+      h2: 'Godown shed guide for Rawalpindi and Islamabad',
+      paras: ['Storage sheds need clear height, truck access and drainage planned first.'],
+      links: [L('godown shed in Rawalpindi', '/blog/godown-shed-rawalpindi')],
+    },
+  ]);
+}
+addSections('/industrial-sheds', [
+  {
+    h2: 'Industrial and godown shed planning guides',
+    links: [L('industrial shed in Sundar Industrial Estate', '/blog/industrial-shed-sundar-estate'), L('godown shed in Rawalpindi', '/blog/godown-shed-rawalpindi')],
+  },
+]);
+
 export const getGuide = (path: string): PageGuideDef | undefined => GUIDES[path];
 export const guideFaqs = (path: string) => GUIDES[path]?.faqs ?? [];

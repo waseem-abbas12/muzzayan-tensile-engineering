@@ -220,7 +220,7 @@ export const solutions: Solution[] = [
       "fabricType": "Commercial 95 HDPE Mesh (340 g/m²) or international grade PVDF",
       "uvProtection": "Up to 98% UVR Block",
       "corrosionProtection": "Grade 316 Stainless Steel rigging & marine primers",
-      "warranty": "10 to 15 years fabric & structural warranty"
+      "warranty": "Structural warranty up to 15 years"
     }
   }
 ];
@@ -450,7 +450,7 @@ export const faqCategories = [
       },
       {
         "question": "Do you offer a warranty?",
-        "answer": "Yes. We provide a structural warranty on all installed works. Fabric warranties follow the manufacturer's specification — typically 5–10 years for HDPE and 10–20 years for PVC."
+        "answer": "Yes. We provide a structural warranty on all installed works. The structural warranty is up to 15 years, and the written quotation states exactly what it covers."
       },
       {
         "question": "Can you repair an existing structure?",
@@ -482,7 +482,7 @@ export const locations: Record<string, LocationData> = {
     "tagline": "Premier Tensile Membrane Architecture & Cantilever Shades / Lahore",
     "metaTitle": "Parking Sheds & Car Parking Shades in Lahore | MTE",
     "metaDescription": "Car parking sheds and shades in Lahore: cantilever, porch and double-side for DHA, Bahria Town, Gulberg and Model Town. Own workshop, free site survey.",
-    "heroSub": "Custom engineered cantilever car parking shades, swimming pool canopies, entrance walkways and tensile membrane roofs built for Lahore's 48°C extreme summer heat. DHA and Bahria Town approved structural standards.",
+    "heroSub": "Custom engineered cantilever car parking shades, swimming pool canopies, entrance walkways and tensile membrane roofs built for Lahore's extreme summer heat, with society guidelines checked at survey.",
     "phone": "0302 4001063",
     "whatsapp": "923024001063",
     "address": "House 10, Street No. 1, Salman Park, Ashiana Road, Bank Stop, Ferozepur Road, Lahore, Punjab",
@@ -508,25 +508,25 @@ export const locations: Record<string, LocationData> = {
       {
         "material": "Commercial HDPE Shade Cloth",
         "durability": "Shorter-term service",
-        "warranty": "5 Years",
+        "warranty": "Structure: up to 15 years",
         "bestFor": "Residential car porch, swimming pool side, garden sunshade"
       },
       {
         "material": "International grade PVC Fabric (900 GSM)",
         "durability": "Long-term service",
-        "warranty": "10 Years",
+        "warranty": "Structure: up to 15 years",
         "bestFor": "Cantilever parking bays, DHA residences, commercial drop-offs"
       },
       {
         "material": "PVDF-coated Membrane (self-cleaning top coat)",
         "durability": "Long-term service",
-        "warranty": "15 Years",
+        "warranty": "Structure: up to 15 years",
         "bestFor": "Executive plazas, sports arenas, architectural conic canopies"
       },
       {
         "material": "PTFE Glass Fibre Architectural Membrane",
         "durability": "Long-term service",
-        "warranty": "20 Years",
+        "warranty": "Structure: up to 15 years",
         "bestFor": "Institutional landmarks, stadiums, airport-grade terminals"
       }
     ],
@@ -556,7 +556,7 @@ export const locations: Record<string, LocationData> = {
         "description": "Custom curved sail shade providing 95% UV blockage and 12°C ambient cooling over private heated pool."
       }
     ],
-    "climateChallenge": "Lahore experiences scorching summers exceeding 48°C, heavy monsoon cloudbursts, and high dust pollution. Standard metal or polycarbonate sheds heat up like ovens and crack under thermal expansion. Our tensile membrane structures reflect 85% of solar radiation, drop ambient temperatures by 10–15°C, and are 100% rustproofed with hot-dip galvanized steel frames.",
+    "climateChallenge": "Lahore experiences scorching summers, heavy monsoon cloudbursts, and high dust pollution. Standard metal or polycarbonate sheds heat up like ovens and crack under thermal expansion. Our tensile membrane structures reflect 85% of solar radiation, drop ambient temperatures by 10–15°C, and are 100% rustproofed with hot-dip galvanized steel frames.",
     "whyChoosePoints": [
       {
         "title": "DHA & Bahria Town Bylaws Compliance",
@@ -637,25 +637,25 @@ export const locations: Record<string, LocationData> = {
       {
         "material": "Commercial HDPE Shade Cloth",
         "durability": "Shorter-term service",
-        "warranty": "5 Years",
+        "warranty": "Structure: up to 15 years",
         "bestFor": "Residential driveway shade, garden canopy, school play zones"
       },
       {
         "material": "International grade PVC Fabric (900 GSM)",
         "durability": "Long-term service",
-        "warranty": "10 Years",
+        "warranty": "Structure: up to 15 years",
         "bestFor": "Cantilever parking bays, embassy villas, corporate plazas"
       },
       {
         "material": "PVDF-coated Membrane (self-cleaning top coat)",
         "durability": "Long-term service",
-        "warranty": "15 Years",
+        "warranty": "Structure: up to 15 years",
         "bestFor": "Luxury villas in F-sectors & Chak Shahzad, institutional buildings"
       },
       {
         "material": "Architectural Polycarbonate Canopies",
         "durability": "Medium-term service",
-        "warranty": "8 Years",
+        "warranty": "Structure: up to 15 years",
         "bestFor": "Waterproof walkways, security check posts, modern car porches"
       }
     ],
@@ -674,7 +674,7 @@ export const locations: Record<string, LocationData> = {
         "area": "980 m²",
         "location": "Constitution Avenue, Islamabad",
         "image": "/images/project_radio_pakistan.jpg",
-        "description": "Flagship institutional conical tensile membrane structure sheltering public walkways and executive parking bays with 15-year weatherproofing."
+        "description": "Flagship institutional conical tensile membrane structure sheltering public walkways and executive parking bays with weatherproof PVC fabric."
       },
       {
         "title": "Gulberg Greens Luxury Farmhouse Canopy",
@@ -723,7 +723,7 @@ export const locations: Record<string, LocationData> = {
       },
       {
         "question": "What is the warranty period for tensile structures in Islamabad?",
-        "answer": "We provide an official 10 to 15-year warranty on German PVC/PVDF fabrics and a 15-year structural warranty on all steel fabrication and welding connections."
+        "answer": "We provide a structural warranty of up to 15 years on the steel fabrication and welding connections. The fabric is international-grade PVC/PVDF, and the written quotation states exactly what the warranty covers."
       }
     ],
     "email": "info@muzzayantensile.com"

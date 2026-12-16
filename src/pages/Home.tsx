@@ -14,6 +14,7 @@ import { ProjectGallery } from '../components/ProjectGallery';
 import { LocationsSection } from '../components/LocationsSection';
 import { InteractiveSolutionsShowcase } from '../components/InteractiveSolutionsShowcase';
 import { FaqSection } from '../components/FaqSection';
+import { CityLinksBlock } from '../components/CityLinksBlock';
 import { 
   ArrowRight, 
   MessageCircle, 
@@ -43,7 +44,7 @@ export const Home: React.FC<HomeProps> = ({ setActivePage, openSurveyModal }) =>
       <section className="relative min-h-[96vh] flex items-center pt-28 pb-20 overflow-hidden">
         {/* Full-Bleed Cinematic Photography Background */}
         <div className="absolute inset-0 z-0 overflow-hidden">
-          <img
+          <img width={1376} height={768}
             src="/images/hero_luxury.jpg"
             alt="Muzzayan Tensile Engineering Cantilever Architecture"
             fetchPriority="high"
@@ -173,7 +174,7 @@ export const Home: React.FC<HomeProps> = ({ setActivePage, openSurveyModal }) =>
 
                 {/* Visual Imagery */}
                 <div className="relative aspect-[16/11] rounded-2xl overflow-hidden bg-slate-900 border border-slate-200 dark:border-slate-800 shadow-xl">
-                  <img loading="lazy" decoding="async"
+                  <img width={1376} height={768} loading="lazy" decoding="async"
                     src="/images/hero.jpg"
                     alt="Cantilever Car Parking Engineering Demonstration"
                     className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
@@ -275,7 +276,7 @@ export const Home: React.FC<HomeProps> = ({ setActivePage, openSurveyModal }) =>
               className="glass-panel rounded-2xl overflow-hidden border border-slate-200 dark:border-slate-800 hover:border-gold-500/40 transition-all duration-300 flex flex-col group"
             >
               <div className="relative aspect-[16/10] overflow-hidden bg-slate-900">
-                <img loading="lazy" decoding="async"
+                <img width={1376} height={768} loading="lazy" decoding="async"
                   src={sol.image}
                   alt={sol.name}
                   className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
@@ -434,6 +435,10 @@ export const Home: React.FC<HomeProps> = ({ setActivePage, openSurveyModal }) =>
         <LocationsSection />
       </section>
 
+      <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <CityLinksBlock setActivePage={setActivePage} />
+      </section>
+
       {/* 16. FAQS SECTION */}
       <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <FaqSection />
@@ -492,7 +497,7 @@ export const Home: React.FC<HomeProps> = ({ setActivePage, openSurveyModal }) =>
             </button>
 
             <div className="relative aspect-[16/9] w-full bg-slate-900 shrink-0">
-              <img loading="lazy" decoding="async"
+              <img width={1376} height={768} loading="lazy" decoding="async"
                 src={selectedMarqueeProject.image}
                 alt={selectedMarqueeProject.title}
                 className="w-full h-full object-cover"

@@ -106,7 +106,7 @@ export const Footer: React.FC<FooterProps> = ({ setActivePage, openSurveyModal }
               Regional Desks
             </h4>
             <ul className="space-y-2 text-xs">
-              {['Lahore', 'Islamabad', 'Rawalpindi', 'Karachi'].map((city) => (
+              {['Karachi', 'Rawalpindi', 'Faisalabad', 'Multan', 'Peshawar', 'Sialkot', 'Lahore', 'Islamabad'].map((city) => (
                 <li key={city}>
                   <a
                     href={`/car-parking-shades-${city.toLowerCase()}`}

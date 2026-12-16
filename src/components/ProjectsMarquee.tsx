@@ -42,11 +42,11 @@ export const ProjectsMarquee: React.FC<ProjectsMarqueeProps> = ({ onSelectProjec
               className="w-80 sm:w-96 rounded-2xl overflow-hidden glass-panel border border-slate-200 dark:border-slate-800/90 hover:border-gold-500/60 shadow-md dark:shadow-xl dark:hover:shadow-[0_0_30px_rgba(212,175,55,0.22)] transition-all duration-300 cursor-pointer group shrink-0 flex flex-col"
             >
               <div className="relative aspect-[16/10] overflow-hidden bg-slate-900">
-                <img
+                <img width={1376} height={768}
                   src={p.image}
                   alt={p.title}
                   className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
-                  loading="eager"
+                  loading="lazy"
                   onError={(e) => {
                     const t = e.currentTarget;
                     if (!t.src.includes('hero.jpg')) t.src = '/images/hero.jpg';

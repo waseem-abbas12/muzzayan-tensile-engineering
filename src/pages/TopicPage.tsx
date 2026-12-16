@@ -2,6 +2,8 @@ import React from 'react';
 import { PageGuide } from '../components/PageGuide';
 import { company, locations, solutions } from '../data/siteData';
 import { findTopic, type TopicBlock } from '../seo/topics';
+import { isMoneyPath } from '../seo/moneyPages';
+import { InlineCtaBand } from '../components/InlineCtaBand';
 import { Calendar, MessageCircle, ChevronRight, Check, HelpCircle } from 'lucide-react';
 
 interface TopicPageProps {
@@ -157,7 +159,7 @@ export const TopicPage: React.FC<TopicPageProps> = ({ topicKey, setActivePage, o
             <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
               {b.items.slice(0, 6).map((p) => (
                 <article key={p.title} className="rounded-xl overflow-hidden border border-slate-200 dark:border-slate-800 bg-white dark:bg-navy-900">
-                  <img src={p.image} alt={`${p.title} — ${p.place}`} className="w-full aspect-[16/10] object-cover" loading="lazy" />
+                  <img width={1376} height={768} src={p.image} alt={`${p.title} — ${p.place}`} className="w-full aspect-[16/10] object-cover" loading="lazy" />
                   <div className="p-4">
                     <h3 className="font-heading font-bold text-sm text-slate-900 dark:text-white">{p.title}</h3>
                     <p className="text-[11px] text-gold-600 dark:text-gold-400 font-semibold mt-0.5">
@@ -251,15 +253,22 @@ export const TopicPage: React.FC<TopicPageProps> = ({ topicKey, setActivePage, o
             </a>
           </div>
         </div>
-        <img
+        <img width={1376} height={768}
           src={t.ogImage}
           alt={`${t.h1} — ${company.name}`}
           className="w-full aspect-[4/3] object-cover rounded-2xl border border-slate-200 dark:border-slate-800 shadow-md"
-          loading="lazy"
+          loading="eager"
+          fetchPriority="high"
+          decoding="async"
         />
       </header>
 
-      {t.blocks.map(renderBlock)}
+      {t.blocks.map((b, i) => (
+        <React.Fragment key={i}>
+          {renderBlock(b, i)}
+          {isMoneyPath(t.path) && (i + 1) % 2 === 0 && <InlineCtaBand topic={t.label} />}
+        </React.Fragment>
+      ))}
 
       <PageGuide path={t.path} setActivePage={setActivePage} />
 

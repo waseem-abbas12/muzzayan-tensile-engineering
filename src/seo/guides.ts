@@ -320,8 +320,23 @@ export const GUIDES: Record<string, PageGuideDef> = {
         ],
         links: [{ label: 'What changes a car parking shade price', href: '/car-parking-shade-price' }],
       },
+      {
+        h2: 'Size planning before you ask for a quote',
+        paras: [
+          'Pehle car bay ki lambai aur chaurai naap lein, phir sabse lambi gaari ki height dekhein. Parking shed size calculator se pehla andaza mil jata hai, aur engineer free survey par use confirm karta hai.',
+        ],
+        links: [
+          { label: 'Parking shed size calculator', href: '/car-parking-shed-size-calculator' },
+          { label: 'Car parking shade size guide', href: '/blog/car-parking-shade-size-guide' },
+        ],
+      },
     ],
     faqs: [
+      {
+        question: 'Parking shed ya parking shade mein kya farq hai?',
+        answer:
+          'Koi bada farq nahi: dono lafz ek hi cheez ke liye use hote hain, yaani gaari ke liye covered bay. Hum dono naam istemal karte hain, aur aapke liye asal faisla size aur design se hota hai.',
+      },
       {
         question: 'Do I need CDA or society approval for a car parking shade in Islamabad?',
         answer:
@@ -982,8 +997,23 @@ export const GUIDES: Record<string, PageGuideDef> = {
           { label: 'Urdu guide', href: '/blog/car-parking-shade-price-urdu' },
         ],
       },
+      {
+        h2: 'Quote ke liye kya bhejein',
+        paras: [
+          'Survey se pehle ye cheezein bhejein, taake quotation aapki jagah par fit ho: site ki photo, driveway ki chaurai, kitni gaadiyan khadi hoti hain, aur wall ya post kahan lagana hai. Ye info bhejne se free survey jaldi hota hai.',
+        ],
+        links: [
+          { label: 'Free survey ke liye contact karein', href: '/contact' },
+          { label: 'Parking shed size calculator', href: '/car-parking-shed-size-calculator' },
+        ],
+      },
     ],
     faqs: [
+      {
+        question: 'Parking shed ki price kyun fix nahi hoti?',
+        answer:
+          'Kyunki fabric grade, span (do posts ke beech ka faasla), bays ki tadad, steel ki motai, installation aur aapki site ki shakl alag hoti hai. Free survey ke baad hum likhit quotation dete hain jis mein ye sab wazeh hota hai.',
+      },
       {
         question: 'Car parking shade ki qeemat kin cheezon par depend karti hai?',
         answer:

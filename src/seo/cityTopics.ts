@@ -73,7 +73,7 @@ export const CITY_TOPICS: TopicDef[] = [
       },
       {
         kind: 'section',
-        h2: 'What to send us for a Multan quotation',
+        h2: 'Photos and details that speed up a Multan quotation',
         paras: ['A short list is enough to get a written quotation moving. The more of it you send, the fewer questions we need to ask.'],
         items: [
           'Number of cars and the size of the largest one (SUV, double-cabin pickup).',
@@ -85,16 +85,21 @@ export const CITY_TOPICS: TopicDef[] = [
       },
       {
         kind: 'section',
-        h2: 'How the free site survey works for a Multan site',
+        h2: 'From WhatsApp photos to survey day in Multan',
         paras: [
-          `We do not run a workshop or office in Multan. Fabrication and planning are done from our Lahore workshop, and the survey team travels from there to your site. Before anyone travels we confirm the visit and the timeline by phone, and we ask you to send photos of the parking area on WhatsApp at ${PHONE}, so the engineer arrives already knowing the layout.`,
-          'At the visit we measure the space, check the wall or ground, note the sun and the gate, and confirm the design with you. A written quotation follows. The survey is free and carries no obligation.',
+          `We do not run a workshop or office in Multan. Fabrication and planning are done from our Lahore workshop, and the survey team travels from there to your site. The steps are short:`,
+        ],
+        items: [
+          `Send photos of the parking area on WhatsApp at ${PHONE}, with the number of cars.`,
+          'We confirm the visit and the timeline by phone before anyone travels.',
+          'On site the engineer measures the space, checks the wall or ground, and notes where the sun falls and where the gate swings.',
+          'A written quotation follows the visit. The survey is free and carries no obligation.',
         ],
       },
       {
         kind: 'section',
-        h2: 'What to check before building a parking shade in Multan',
-        paras: ['Four practical points before you order, specific to this city.'],
+        h2: 'Before you order in Multan: colour, airflow, sun path, dust',
+        paras: ['Four points we ask Multan customers to settle before fabrication starts.'],
         items: [
           'Fabric colour: choose a lighter or mid-tone fabric for the roof over the car, because it reflects more summer heat than a dark one.',
           'Airflow: keep at least two sides open, or leave a gap at the ridge, so hot air can leave instead of collecting under the roof.',
@@ -203,7 +208,7 @@ export const CITY_TOPICS: TopicDef[] = [
       },
       {
         kind: 'section',
-        h2: 'Quotation checklist for Peshawar',
+        h2: 'Details to send for a Peshawar quotation',
         paras: ['Send these details on WhatsApp and the quotation moves faster.'],
         items: [
           'Number and size of cars, and wall-mounted or freestanding.',
@@ -215,16 +220,16 @@ export const CITY_TOPICS: TopicDef[] = [
       },
       {
         kind: 'section',
-        h2: 'How the free survey works if you are in Peshawar',
+        h2: 'Survey steps when your site is in Peshawar',
         paras: [
-          `We have no office or workshop in Peshawar. The frame and fabric are made in our workshops, and the survey crew travels from our Islamabad or Lahore workshop. The first step is a phone call and WhatsApp photos to ${PHONE}, so we can confirm the visit date, the likely design and the timeline before travelling.`,
-          'On site the engineer measures, checks the ground and the wall, looks at drainage and wind exposure and agrees the design with you. The written quotation follows the visit.',
+          `Peshawar has no MTE office or workshop. The frame and fabric are made in our workshops, and the survey crew travels from our Islamabad or Lahore workshop. Everything starts with a call and WhatsApp photos to ${PHONE}; that lets us agree the visit date, the likely design and the timeline before the crew leaves.`,
+          'When the engineer arrives, the first job is the roof water: where it will run and where it will land. Then comes the ground and wall check, the wind exposure of the plot, and the final layout agreed with you. The written quotation follows the visit.',
         ],
       },
       {
         kind: 'section',
-        h2: 'What to check before building a parking shade in Peshawar',
-        paras: ['Four practical points before you order, specific to this city.'],
+        h2: 'Before you order in Peshawar: hail, wind, heat and access',
+        paras: ['Peshawar sites usually come down to these four points; agree them in the quotation.'],
         items: [
           'Hail and rain: ask for a firm slope and a clear low edge so rain and small hail run off, and decide where that water will land.',
           'Wind: footings and edge fixings must be sized for sudden strong wind, so tell us how open the site is.',
@@ -333,7 +338,7 @@ export const CITY_TOPICS: TopicDef[] = [
       },
       {
         kind: 'section',
-        h2: 'Quotation checklist for a Faisalabad site',
+        h2: 'Site details we need for a Faisalabad factory or office quote',
         paras: ['For a commercial or industrial quotation we need a little more than for a house. Send what you can; we will ask for the rest at the survey.'],
         items: [
           'A rough sketch or site plan with gates, lanes and building lines.',
@@ -346,16 +351,21 @@ export const CITY_TOPICS: TopicDef[] = [
       },
       {
         kind: 'section',
-        h2: 'How the free survey works for a Faisalabad site',
+        h2: 'Survey and installation for a Faisalabad yard',
         paras: [
-          `We do not have a Faisalabad office or workshop. Surveys and installation are run from our Lahore workshop, and the survey team travels to your site. The first step is a phone call and some photos or a sketch sent by WhatsApp to ${PHONE}; with that we confirm the survey date and give you a realistic timeline before anyone sets off.`,
-          'At the visit we measure the bays, check the ground, discuss how vehicles move and agree the layout. A written quotation follows, and nothing is fabricated until you approve it.',
+          `There is no Faisalabad office or workshop. Surveys and installation are run from our Lahore workshop. Send a sketch or photos on WhatsApp to ${PHONE} and we will confirm the survey date and a realistic timeline before the team sets off.`,
+        ],
+        items: [
+          'Survey: we measure the bays, check the ground and watch how vehicles move through the yard.',
+          'Layout: the column line and bay widths are agreed with you on site.',
+          'Quotation: a written quotation follows, and nothing is fabricated until you approve it.',
+          'Installation: our crew installs on your site, in phases if the yard has to keep working.',
         ],
       },
       {
         kind: 'section',
-        h2: 'What to check before building a parking shed in Faisalabad',
-        paras: ['Four practical points before you order, specific to this city.'],
+        h2: 'Yard planning points to settle before ordering in Faisalabad',
+        paras: ['A factory yard has more moving parts than a house, so settle these four points first.'],
         items: [
           'Yard plan: mark gates, truck turning paths and loading areas so columns sit between the lanes.',
           'Clear height: agree the clearance above the tallest vehicle that enters the shed, in writing.',
@@ -463,7 +473,7 @@ export const CITY_TOPICS: TopicDef[] = [
       },
       {
         kind: 'section',
-        h2: 'Quotation checklist for Sialkot',
+        h2: 'What to send for a Sialkot quotation',
         paras: ['A few details make a quotation faster and more accurate.'],
         items: [
           'Factory or home, number of cars and bikes, and any pickups or vans.',
@@ -475,16 +485,16 @@ export const CITY_TOPICS: TopicDef[] = [
       },
       {
         kind: 'section',
-        h2: 'How the free survey works if your site is in Sialkot',
+        h2: 'Survey day for a Sialkot compound or home',
         paras: [
-          `We do not have a Sialkot office or workshop. Planning and fabrication happen at our Lahore workshop, and our team travels to your site for the survey and the installation. Before the visit we speak by phone and look at the photos you send on WhatsApp (${PHONE}), so the survey date and the likely timeline are agreed in advance.`,
-          'On the day the engineer measures the space, checks the wall or ground and confirms the layout. You receive a written quotation after the survey. There is no charge for the visit.',
+          `Sialkot has no office or workshop of ours, so the engineer comes to you from Lahore. We speak by phone and look at the photos you send on WhatsApp (${PHONE}) first, which fixes the survey date and the likely timeline.`,
+          'On the day, expect the engineer to measure the gate and boundary wall, test the wall or ground that will carry the roof, and confirm where goods vehicles turn. The visit is free, and the written quotation arrives after it.',
         ],
       },
       {
         kind: 'section',
-        h2: 'What to check before building a parking shed in Sialkot',
-        paras: ['Four practical points before you order, specific to this city.'],
+        h2: 'Space and bay decisions before you order in Sialkot',
+        paras: ['In a tight Sialkot compound these four decisions save rework later.'],
         items: [
           'Compound space: measure the gate, boundary wall and goods-vehicle lanes; a wall-mounted or cantilever design suits tight space.',
           'Staff and visitor bays: decide whether to keep them separate so visitors get a neat bay near the entrance.',

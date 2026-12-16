@@ -69,6 +69,19 @@ function AppContent({ initialPath }: { initialPath: string }) {
     window.scrollTo({ top: 0, behavior: 'smooth' });
   };
 
+  const BANNER_BY_CITY: Record<string, string> = {
+    karachi: 'Karachi: planned at our Lahore workshop, installed at your site. Survey and written quotation are free.',
+    rawalpindi: 'Rawalpindi: served from our Islamabad workshop at G-12/4. Survey and written quotation are free.',
+    multan: 'Multan: send parking photos on WhatsApp, the survey team travels from Lahore. Survey is free.',
+    faisalabad: 'Faisalabad: factory, office and home sheds planned from Lahore. Survey and written quotation are free.',
+    peshawar: 'Peshawar: survey crew travels from our Islamabad or Lahore workshop. Survey is free.',
+    sialkot: 'Sialkot: plan from WhatsApp photos, survey by our Lahore team. Survey and quotation are free.',
+  };
+  const bannerLine = (r: { page: string; cityKey?: string; topicKey?: string }) => {
+    const key = r.page === 'city' ? r.cityKey : r.page === 'topic' ? r.topicKey?.replace('car-parking-shades-', '') : undefined;
+    return (key && BANNER_BY_CITY[key]) || 'Free site survey and written quotation. Call or WhatsApp 0302 4001063, open 24 hours.';
+  };
+
   // Render Page Content
   const renderContent = () => {
     switch (route.page) {
@@ -135,7 +148,7 @@ function AppContent({ initialPath }: { initialPath: string }) {
                 ? 'Lahore workshop on Ferozepur Road. Survey and written quotation are free.'
                 : route.page === 'city' && route.cityKey === 'islamabad'
                 ? 'Islamabad workshop at G-12/4, near Suzuki Stop. Survey and written quotation are free.'
-                : 'Serving DHA Lahore, Bahria Town, Islamabad Sectors, Saddar Rawalpindi & Karachi.'}
+                : bannerLine(route)}
             </span>
           </div>
           <div className="hidden md:flex items-center gap-4 shrink-0 font-medium">

@@ -77,3 +77,4 @@
 2026-12-16: refreshed: https://www.muzzayantensileengineering.com/car-parking-shade-price (new H2 'Quote ke liye kya bhejein' checklist with links; FAQ 'Parking shed ki price kyun fix nahi hoti?') https://www.muzzayantensileengineering.com/car-parking-shades-islamabad (new section 'Size planning before you ask for a quote' with 2 links; Roman Urdu FAQ 'Parking shed ya parking shade mein kya farq hai?'). Titles, H1s, descriptions unchanged.
 2026-12-16 daily-kw tensile shed / parking shed level A https://www.muzzayantensileengineering.com/car-parking-shades-lahore
 2026-12-16 competitor-review tensile structure, car porch shade lahore, industrial shed lahore, parking sheds in lahore
+2026-12-16 refresh (competitor items, sections/FAQs only): https://www.muzzayantensileengineering.com/industrial-sheds /car-porch-shades /tensile-structures

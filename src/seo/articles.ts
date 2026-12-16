@@ -4746,4 +4746,238 @@ export const ARTICLES: TopicDef[] = [
       },
     ],
   },
+  // ─────────────────────────────────────────────────────────────
+  {
+    key: 'blog-sloping-driveway-shade',
+    path: '/blog/car-shade-sloping-driveway',
+    label: 'Car Shade on a Sloping Driveway',
+    title: 'Car Shade on a Sloping Driveway in Islamabad | MTE',
+    description:
+      'Car shade for a sloping driveway: column heights, footings, fabric fall and drainage. Measure the slope at the parking bay. Free survey, written quote.',
+    eyebrow: 'Guide · Installation',
+    h1: 'Car Shade on a Sloping Driveway: What to Plan',
+    lead: 'A car shade on a sloping driveway needs posts cut to different heights so the roof still drains the right way. The engineer sets column heights, footing depth and fabric fall at a free site survey, after you measure the drop across the parking bay itself, because the car stands there and that is the spot the design must serve.',
+    ogImage: '/images/hero.jpg',
+    breadcrumbParent: ['/blog', 'Blog'],
+    article: { published: '2026-12-16', updated: '2026-12-16', readMins: 5 },
+    blocks: [
+      {
+        kind: 'section',
+        h2: 'Measure the slope where the car parks',
+        paras: [
+          'Measure the drop from the front to the back of the parking bay, and across its width. A bay that is level at the car door but sloped at the back needs a different plan from one that drops evenly along its length.',
+        ],
+      },
+      {
+        kind: 'section',
+        h2: 'Column heights on a slope',
+        paras: [
+          'On a slope the posts are usually different heights, while the top frame stays level or follows a planned fall. The taller columns sit on the lower side. Column height is one of the first things we fix, because it changes the steel and the footings.',
+        ],
+      },
+      {
+        kind: 'section',
+        h2: 'Footings and steps',
+        paras: [
+          'Footings must stay stable as the ground drops away. On steep ground a stepped footing may be needed, so no post rests on loose soil at its low side. The free site survey covers ground conditions before the design is confirmed.',
+        ],
+      },
+      {
+        kind: 'section',
+        h2: 'Fabric fall and drainage',
+        paras: [
+          'PVC tensile fabric has to shed water toward a gutter or a planned low corner, not let it collect in the middle. The fall comes from the frame, so the drainage side is chosen before the frame is fixed.',
+        ],
+      },
+      {
+        kind: 'section',
+        h2: 'Where the water goes',
+        paras: [
+          'Check where the downpipe discharges on a sloped site. Water from a higher roof should not run across the parking bay, the gate or a neighbour’s entrance. Plan a clear drain path before the work starts.',
+        ],
+      },
+      {
+        kind: 'links',
+        h2: 'Related',
+        links: [
+          ['/car-parking-shades-islamabad', 'Car parking shades in Islamabad'],
+          ['/blog/tensile-shade-water-ponding-fix', 'Tensile shade water ponding fix'],
+          ['/car-parking-shed-size-calculator', 'Parking shed size calculator'],
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: 'Can a car shade be built on a sloping driveway?',
+        answer:
+          'Yes. The posts are sized and cut for the slope, and the frame is planned so the fabric drains. The exact design is confirmed at a free site survey.',
+      },
+      {
+        question: 'Sloped driveway ke liye car shade ka survey zaroori hai?',
+        answer:
+          'Haan. Slope ka asal farq naap lene par hi pata chalta hai. Survey free hai, aur uske baad likhit quotation milta hai.',
+      },
+      {
+        question: 'Do you give a written quote for a sloped site?',
+        answer:
+          'Yes. After the free survey we send a written quotation that covers column heights, footings and fabric. No fixed price is given in this guide, because cost depends on the site.',
+      },
+    ],
+  },
+  // ─────────────────────────────────────────────────────────────
+  {
+    key: 'blog-tensile-water-ponding',
+    path: '/blog/tensile-shade-water-ponding-fix',
+    label: 'Tensile Shade Water Ponding',
+    title: 'Tensile Shade Water Ponding: Causes and Fixes | MTE',
+    description:
+      'Tensile shade holding water after rain? Causes, quick checks, re-tensioning, drainage fixes and when a re-pattern is needed. Free survey, written quote.',
+    eyebrow: 'Guide · Maintenance',
+    h1: 'Tensile Shade Water Ponding: Causes and Fixes',
+    lead: 'Water that stays on a tensile shade usually means the fabric has lost tension or the surface has no fall toward a drain. Check the low spots and edges first, then decide whether the fix is re-tensioning, a small change in slope, or a new panel pattern, and a quick walk after rain shows which one you need before any work is quoted.',
+    ogImage: '/images/hero.jpg',
+    breadcrumbParent: ['/blog', 'Blog'],
+    article: { published: '2026-12-16', updated: '2026-12-16', readMins: 5 },
+    blocks: [
+      {
+        kind: 'section',
+        h2: 'Why fabric holds water',
+        paras: [
+          'Tensile fabric is curved so that water runs off it. A sagging area acts like a bowl, and water collects there. Pooling usually starts where tension is lost, or where an edge, seam or fixing point has moved.',
+        ],
+      },
+      {
+        kind: 'section',
+        h2: 'Quick checks after rain',
+        paras: [
+          'Walk the shade after the next rain and mark every dip with chalk. Check whether the fabric edge is pulled tight along the frame, and whether the gutter and downpipe are blocked. Note whether water drains to one corner or stays in the middle.',
+        ],
+      },
+      {
+        kind: 'section',
+        h2: 'Re-tensioning',
+        paras: [
+          'If the fabric has stretched or the edge cables are slack, re-tensioning can restore the curve. This is a job for the installer, who adjusts the tension evenly so no corner is overloaded.',
+        ],
+      },
+      {
+        kind: 'section',
+        h2: 'Adding a slope or a drain point',
+        paras: [
+          'If one bay is flat, a small change in column height or a drain point at the low side can move water away. The engineer checks any such change against the frame before work starts, so the rest of the shade is not weakened.',
+        ],
+      },
+      {
+        kind: 'section',
+        h2: 'When the pattern needs changing',
+        paras: [
+          'If water keeps collecting in the same place after re-tensioning, the panel layout may not suit that roof. In that case a re-pattern or a new panel is the honest fix, and we explain it at the survey.',
+        ],
+      },
+      {
+        kind: 'links',
+        h2: 'Related',
+        links: [
+          ['/blog/car-shade-flapping-fix', 'Car shade flapping in wind'],
+          ['/blog/tensile-shade-maintenance-guide', 'Tensile shade maintenance guide'],
+          ['/pvc-fabric-shades', 'PVC tensile fabric shades'],
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: 'Why does my tensile shade hold water after rain?',
+        answer:
+          'Usually the fabric has lost tension or the surface has no fall toward a drain, so water sits in the low spots.',
+      },
+      {
+        question: 'Pani jama ho to kya fabric badalna zaroori hai?',
+        answer:
+          'Zaroori nahi. Pehle tension aur drainage check hote hain. Agar masla ek hi jagah par bar bar aaye, to pattern ya panel badalne ka faisla free survey ke baad hota hai.',
+      },
+      {
+        question: 'Can you fix water ponding without rebuilding the whole shade?',
+        answer:
+          'Often yes. Re-tensioning, a drain point or a small column change can fix many cases. The survey shows which fix suits your shade, and the written quotation lists it.',
+      },
+    ],
+  },
+  // ─────────────────────────────────────────────────────────────
+  {
+    key: 'blog-car-shade-flapping',
+    path: '/blog/car-shade-flapping-fix',
+    label: 'Car Shade Flapping in Wind',
+    title: 'Car Shade Flapping in Wind: Causes and Fixes | MTE',
+    description:
+      'Car shade flapping or booming in wind? Loose edges, cables and fixings, worn corners and pre-monsoon checks. Free site survey and written quotation.',
+    eyebrow: 'Guide · Maintenance',
+    h1: 'Car Shade Flapping in Wind: Causes and Fixes',
+    lead: 'A car shade that flaps or booms in wind usually has loose tension, a worn edge or a moved fixing. Check the edges and cables first, because a small tension fault makes far more noise than the wind itself, and do it before pre-monsoon storms start, since re-tensioning and checking fixings solve most cases and new fabric is usually not the first step.',
+    ogImage: '/images/hero.jpg',
+    breadcrumbParent: ['/blog', 'Blog'],
+    article: { published: '2026-12-16', updated: '2026-12-16', readMins: 5 },
+    blocks: [
+      {
+        kind: 'section',
+        h2: 'Why the fabric flaps',
+        paras: [
+          'A loose panel moves freely, so each gust lifts it and drops it again. That movement is what you hear as flapping or a booming sound, and it is strongest on open sites with no wall nearby.',
+        ],
+      },
+      {
+        kind: 'section',
+        h2: 'Check the edges and cables',
+        paras: [
+          'Walk around the shade and look at the edge cables and edge ties. A loose edge cable, a slack corner or a point where the fabric rubs on the frame are the most common sources of noise.',
+        ],
+      },
+      {
+        kind: 'section',
+        h2: 'Worn corners and fixings',
+        paras: [
+          'Corners take the most load. Look for stretched holes, worn fabric around fixing points, and bolts or clamps that have backed off. Tighten what is loose, and report anything torn to the installer.',
+        ],
+      },
+      {
+        kind: 'section',
+        h2: 'Gusts and pre-monsoon storms',
+        paras: [
+          'Sudden gusts and pre-monsoon storms test a shade hard. Check it before the first big storms of the season, and again after any strong wind that moved it.',
+        ],
+      },
+      {
+        kind: 'section',
+        h2: 'When to call the installer',
+        paras: [
+          'If re-tensioning does not stop the noise, or a corner has torn, ask for a site check. The free site survey covers the repair, and we give a written quotation for any work before it starts.',
+        ],
+      },
+      {
+        kind: 'links',
+        h2: 'Related',
+        links: [
+          ['/blog/tensile-shade-water-ponding-fix', 'Tensile shade water ponding fix'],
+          ['/blog/tensile-shade-maintenance-guide', 'Tensile shade maintenance guide'],
+          ['/contact', 'Free site survey'],
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: 'Why is my car shade making a loud noise in wind?',
+        answer:
+          'Most often a loose panel or edge cable lets the fabric move each time a gust passes.',
+      },
+      {
+        question: 'Hawa mein shade ki awaaz kaise band karein?',
+        answer:
+          'Pehle edges, cables aur fixings check karein. Aksar masla tension theek karne se hal ho jata hai. Agar awaaz jaari rahe, to free survey karwayein.',
+      },
+      {
+        question: 'Is a flapping shade a safety risk?',
+        answer:
+          'A shade that moves a lot can loosen its fixings over time, so do not ignore it. Ask for a site check and a written quotation for any repair.',
+      },
+    ],
+  },
 ];

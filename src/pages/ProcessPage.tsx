@@ -26,13 +26,13 @@ export const ProcessPage: React.FC<ProcessPageProps> = ({ openSurveyModal }) => 
       <TrustStrip />
 
       <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
-        <img
+        <img width={1376} height={768}
           src="/images/detail.jpg"
           alt="Close-up of a stainless steel turnbuckle, cable and fabric corner plate on a white tensile membrane canopy"
           loading="lazy"
           className="rounded-2xl w-full h-64 object-cover border border-slate-200 dark:border-slate-800"
         />
-        <img
+        <img width={1376} height={768}
           src="/images/project_cantilever_parking.jpg"
           alt="White tensile fabric cantilever car parking shade over two cars at a modern house"
           loading="lazy"

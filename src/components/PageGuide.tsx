@@ -1,6 +1,10 @@
 import React from 'react';
 import { Check, ArrowRight } from 'lucide-react';
 import { getGuide } from '../seo/guides';
+import { isMoneyPath } from '../seo/moneyPages';
+import { InlineCtaBand } from './InlineCtaBand';
+import { QuoteSendBlock } from './QuoteSendBlock';
+import { CityLinksBlock } from './CityLinksBlock';
 
 interface Props {
   path: string;
@@ -9,15 +13,19 @@ interface Props {
 
 export const PageGuide: React.FC<Props> = ({ path, setActivePage }) => {
   const g = getGuide(path);
-  if (!g || !g.sections.length) return null;
+  const money = isMoneyPath(path);
+  if ((!g || !g.sections.length) && !money) return null;
+  const sections = g?.sections ?? [];
+  const cityLinks = /^\/car-parking-shades(-[a-z]+)?$/.test(path);
   const go = (e: React.MouseEvent, href: string) => {
     e.preventDefault();
     setActivePage(href);
   };
   return (
     <div className="space-y-6">
-      {g.sections.map((s) => (
-        <section key={s.h2} className="glass-panel rounded-2xl p-6 md:p-8 border border-slate-200 dark:border-slate-800 space-y-3">
+      {sections.map((s, idx) => (
+        <React.Fragment key={s.h2}>
+        <section className="glass-panel rounded-2xl p-6 md:p-8 border border-slate-200 dark:border-slate-800 space-y-3">
           <h2 className="text-xl sm:text-2xl font-heading font-bold text-slate-900 dark:text-white">{s.h2}</h2>
           {s.paras?.map((p) => (
             <p key={p.slice(0, 40)} className="text-sm sm:text-base text-slate-700 dark:text-slate-300 leading-relaxed">{p}</p>
@@ -46,7 +54,11 @@ export const PageGuide: React.FC<Props> = ({ path, setActivePage }) => {
             </div>
           )}
         </section>
+        {money && (idx + 1) % 2 === 0 && <InlineCtaBand topic={path.slice(1).replace(/-/g, ' ')} />}
+        </React.Fragment>
       ))}
+      {money && <QuoteSendBlock topic={path.slice(1).replace(/-/g, ' ')} />}
+      {cityLinks && <CityLinksBlock setActivePage={setActivePage} currentPath={path} />}
     </div>
   );
 };

@@ -3,6 +3,7 @@ import { PageGuide } from '../components/PageGuide';
 import { LocationsSection } from '../components/LocationsSection';
 import { locations, company, solutions } from '../data/siteData';
 import { cityPath, CITY_KEYS, SERVICE_CITY_DEFS, SERVICE_CITY_KEYS, serviceCityPath, cityFaqs } from '../seo/routes';
+import { InlineCtaBand } from '../components/InlineCtaBand';
 import { MapPin, MessageCircle, Calendar, ChevronRight, CloudSun, ShieldCheck, HelpCircle } from 'lucide-react';
 
 interface CityPageProps {
@@ -80,6 +81,8 @@ export const CityPage: React.FC<CityPageProps> = ({ cityKey, setActivePage, open
 
       {/* City details, service areas, local projects */}
       <LocationsSection initialCity={cityKey} onCitySelect={(key) => setActivePage(cityPath(key))} />
+
+      <InlineCtaBand topic={`car parking shades ${city.name}`} />
 
       {/* Local climate + why choose MTE in this city */}
       {(city.climateChallenge || city.whyChoosePoints) && (
@@ -170,6 +173,8 @@ export const CityPage: React.FC<CityPageProps> = ({ cityKey, setActivePage, open
           </table>
         </div>
       </section>
+
+      <InlineCtaBand topic={`car parking shades ${city.name}`} />
 
       {/* Services in this city */}
       <section className="space-y-4">

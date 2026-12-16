@@ -46,6 +46,8 @@ export interface RouteDef {
   ogImage?: string;
   priority: number;
   changefreq: 'weekly' | 'monthly' | 'yearly';
+  /** Real last-modified date (blog articles); other routes fall back to the build date in the sitemap */
+  lastmod?: string;
 }
 
 export const CITY_KEYS = ['lahore', 'islamabad', 'rawalpindi', 'karachi'] as const;
@@ -236,6 +238,7 @@ const topicRoutes: RouteDef[] = TOPICS.map((t) => ({
   ogImage: t.ogImage,
   priority: 0.9,
   changefreq: 'monthly' as const,
+  lastmod: t.article?.updated,
 }));
 
 
@@ -318,6 +321,7 @@ function businessNode() {
     telephone: PHONE_E164,
     email: company.email,
     currenciesAccepted: 'PKR',
+    sameAs: ['https://pinterest.com/muzzayantensileengineering/'],
     address: {
       '@type': 'PostalAddress',
       streetAddress: 'House 10, Street No. 1, Muhallah Salman Park, Ashiana Road, Bank Stop, Ferozepur Road',
@@ -663,7 +667,7 @@ export function buildSitemap(lastmod: string): string {
   const urls = routes
     .map(
       (r) =>
-        `  <url>\n    <loc>${abs(r.path === '/' ? '/' : r.path)}</loc>\n    <lastmod>${lastmod}</lastmod>\n    <changefreq>${r.changefreq}</changefreq>\n    <priority>${r.priority.toFixed(1)}</priority>\n  </url>`
+        `  <url>\n    <loc>${abs(r.path === '/' ? '/' : r.path)}</loc>\n    <lastmod>${r.lastmod ?? lastmod}</lastmod>\n    <changefreq>${r.changefreq}</changefreq>\n    <priority>${r.priority.toFixed(1)}</priority>\n  </url>`
     )
     .join('\n');
   return `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls}\n</urlset>\n`;

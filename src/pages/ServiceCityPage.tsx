@@ -9,6 +9,7 @@ import {
   SERVICE_CITY_KEYS,
 } from '../seo/routes';
 import { getServiceLocal } from '../seo/serviceLocal';
+import { InlineCtaBand } from '../components/InlineCtaBand';
 import { MapPin, MessageCircle, Calendar, ChevronRight, Check, HelpCircle } from 'lucide-react';
 
 interface ServiceCityPageProps {
@@ -83,11 +84,13 @@ export const ServiceCityPage: React.FC<ServiceCityPageProps> = ({ serviceKey, ci
             </a>
           </div>
         </div>
-        <img
+        <img width={1376} height={768}
           src={def.ogImage}
           alt={`${def.name} by MTE in ${city.name}`}
           className="w-full aspect-[4/3] object-cover rounded-2xl border border-slate-200 dark:border-slate-800 shadow-md"
-          loading="lazy"
+          loading="eager"
+          fetchPriority="high"
+          decoding="async"
         />
       </header>
 
@@ -110,6 +113,8 @@ export const ServiceCityPage: React.FC<ServiceCityPageProps> = ({ serviceKey, ci
           </div>
         </section>
       )}
+
+      {!isIndustrial && <InlineCtaBand topic={`${def.name} ${city.name}`} />}
 
       {/* Features + specs */}
       <section className="grid grid-cols-1 lg:grid-cols-2 gap-6">
@@ -169,6 +174,8 @@ export const ServiceCityPage: React.FC<ServiceCityPageProps> = ({ serviceKey, ci
         )}
       </section>
 
+      {!isIndustrial && <InlineCtaBand topic={`${def.name} ${city.name}`} />}
+
       {/* Areas served */}
       <section className="space-y-3">
         <h2 className="text-xl sm:text-2xl font-heading font-bold text-slate-900 dark:text-white">
@@ -192,7 +199,7 @@ export const ServiceCityPage: React.FC<ServiceCityPageProps> = ({ serviceKey, ci
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
             {cityProjects.map((p) => (
               <article key={p.title} className="rounded-xl overflow-hidden border border-slate-200 dark:border-slate-800 bg-white dark:bg-navy-900">
-                <img src={p.image} alt={`${p.title} — ${p.location}`} className="w-full aspect-[16/10] object-cover" loading="lazy" />
+                <img width={1376} height={768} src={p.image} alt={`${p.title} — ${p.location}`} className="w-full aspect-[16/10] object-cover" loading="lazy" />
                 <div className="p-4">
                   <h3 className="font-heading font-bold text-sm text-slate-900 dark:text-white">{p.title}</h3>
                   <p className="text-[11px] text-gold-600 dark:text-gold-400 font-semibold mt-0.5">

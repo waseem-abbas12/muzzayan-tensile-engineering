@@ -895,6 +895,24 @@ export const GUIDES: Record<string, PageGuideDef> = {
           { label: 'Hail proof shades in Islamabad', href: '/blog/hail-proof-car-shade-islamabad' },
         ],
       },
+      {
+        h2: 'How does a tensile shade cope with heat, wind, monsoon and hail in Islamabad?',
+        paras: [
+          'A tensile shade handles all four when slope, tension and foundations are decided for the site before fabrication. Each season tests a different part, so ask about each one at the survey.',
+        ],
+        bullets: [
+          'Summer heat: give the shade enough clear height and leave the sides open, so warm air can move out from under the fabric.',
+          'Windstorms: exposed plots, rooftops and sites near the Margalla side catch more wind, so posts, anchor bolts and footings are checked for that exposure.',
+          'Monsoon: agree where the low edge drains. Before the rains, clear leaves from the fabric, gutter and drain so water does not pool.',
+          'Hail: tight, sloped fabric lets hail roll off. After a heavy storm, look for sagging, a loose cable or a small cut and get it seen early.',
+          'Winter: wash off dust and leaves with plain water and a soft brush. Do not scrape the coating with anything hard or sharp.',
+        ],
+        links: [
+          { label: 'Tensile shade maintenance guide', href: '/blog/tensile-shade-maintenance-guide' },
+          { label: 'Tensile fabric replacement guide', href: '/blog/tensile-fabric-replacement-guide' },
+          { label: 'Car porch shades', href: '/car-porch-shades' },
+        ],
+      },
     ],
     faqs: [
       {
@@ -920,6 +938,14 @@ export const GUIDES: Record<string, PageGuideDef> = {
         question: 'Is tensile fabric suitable for Islamabad winters?',
         answer:
           'Yes. Coated PVC and PVDF membranes stay flexible in the cold and shed rain and hail when they are properly sloped and tensioned.',
+      },
+      {
+        question: 'What should I check on my tensile shade after a storm in Islamabad?',
+        answer: 'Check for sagging fabric, water collecting on top, loose cables or bolts, and any cut near the edges or corners. Do not climb on the fabric; take photos from the ground and call 0302 4001063.',
+      },
+      {
+        question: 'Kya Islamabad ki aandhi mein tensile shade ka fabric utarna parta hai?',
+        answer: 'Aam tor par nahin, shade tensioned rehne ke liye banta hai. Aandhi se pehle shade ke neeche ya qareeb ka loose saaman hata dein, aur agar fabric dheela ya phata ho to pehle check karwayein.',
       },
     ],
   },

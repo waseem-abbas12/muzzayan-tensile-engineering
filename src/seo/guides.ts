@@ -1388,3 +1388,43 @@ addSections('/industrial-sheds', [
 
 export const getGuide = (path: string): PageGuideDef | undefined => GUIDES[path];
 export const guideFaqs = (path: string) => GUIDES[path]?.faqs ?? [];
+
+// ---------------------------------------------------------------------------
+// 2026-12-17 content run: answer-first Q&A blocks and one FAQ on money pages.
+// No prices, no invented projects, no new facts.
+// ---------------------------------------------------------------------------
+const addFaqs = (path: string, faqs: { question: string; answer: string }[]) => {
+  (GUIDES[path] ??= { sections: [], faqs: [] }).faqs.push(...faqs);
+};
+addSections('/tensile-structures-lahore', [
+  {
+    h2: 'Factory ya loading bay par tensile canopy: kya dekhna hai',
+    paras: [
+      'A canopy over a factory delivery gate or loading bay works when the tallest truck clears the frame, the turning space is enough and water drains away from the dock. The tallest vehicle that uses the gate sets the clear height, and the engineer measures the turning path at the free site survey.',
+      'Drainage is the last check: the fabric needs a fall to a gutter or drain, so rain does not land on the dock edge or the footpath. These points are confirmed before fabrication, and the written quotation states the height and slope it uses.',
+    ],
+    links: [L('Car shade installation process', '/blog/car-shade-installation-process'), L('Industrial sheds', '/industrial-sheds')],
+  },
+]);
+addFaqs('/tensile-structures-lahore', [
+  {
+    question: 'Factory ke delivery gate ya loading bay par tensile canopy lag sakti hai?',
+    answer: 'Haan, aksar lag sakti hai, agar sabse bari gaari ki height, turning space aur drainage theek hon. Survey mein ye teeno confirm hote hain, aur quotation mein height aur slope likhi jati hai.',
+  },
+]);
+addSections('/car-parking-shades', [
+  {
+    h2: 'Posts kahan lagte hain: aage, peeche (cantilever) ya deewar par',
+    paras: [
+      'The post position decides how the car enters and how much room there is to turn. Front posts can block a door opening in a narrow bay, so check the door swing and the turning path first.',
+      'A cantilever design carries the roof on one side of the bay and keeps the centre clear, which suits a bay where a column would be in the way. It still needs a firm base and a clear slope for water. A wall-side support saves a column, but it leaves holes in the wall, so the engineer confirms the wall type at the free site survey.',
+    ],
+    links: [L('Cantilever car parking shades', '/cantilever-car-parking-shades'), L('Car shade installation process', '/blog/car-shade-installation-process')],
+  },
+]);
+addFaqs('/car-parking-shades', [
+  {
+    question: 'Car parking shade ke posts kahan lagte hain?',
+    answer: 'Post ki jagah door opening, turning space aur site condition se tay hoti hai. Survey mein engineer har option ka plan dikhata hai, aur quotation mein wahi layout likha jata hai.',
+  },
+]);

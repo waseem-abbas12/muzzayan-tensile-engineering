@@ -98,6 +98,20 @@ export const CITY_TOPICS: TopicDef[] = [
       },
       {
         kind: 'section',
+        h2: 'How big should a car parking shade be for a Multan driveway?',
+        paras: [
+          'Size the shade from the car, not from the plot. Allow the car width plus door-opening room on each side, and extend the roof past the bumpers so the low morning and evening sun does not reach the paint. In Multan heat, a slightly deeper projection on the west side is usually worth more than extra width.',
+          'Height matters for comfort and access. Keep the lowest edge clear of SUVs and roof racks, and leave gaps or a high ridge so hot air can leave. Our free parking shed size calculator gives a first estimate, and photos of the driveway on WhatsApp let the engineer suggest a layout before the survey.',
+        ],
+        items: [
+          'Number of cars now, and whether a second car may be added later.',
+          'Width and depth of the space, and where the gate swings.',
+          'Tallest vehicle that will park under the shade.',
+          'Which side the afternoon sun comes from.',
+        ],
+      },
+      {
+        kind: 'section',
         h2: 'Before you order in Multan: colour, airflow, sun path, dust',
         paras: ['Four points we ask Multan customers to settle before fabrication starts.'],
         items: [
@@ -121,6 +135,10 @@ export const CITY_TOPICS: TopicDef[] = [
       },
     ],
     faqs: [
+      {
+        question: 'How do I choose the size of a car parking shade in Multan?',
+        answer: `Measure the car width plus door-opening room, and extend the roof beyond the bumpers so low sun does not reach the paint. Use our parking shed size calculator, then send photos on WhatsApp ${PHONE} so the engineer can suggest a layout before the free survey.`,
+      },
       {
         question: "Does a lighter fabric really make a difference in Multan's heat?",
         answer: 'A lighter fabric reflects more sunlight than a dark one, so the space under it stays cooler. Airflow matters as much as colour, so we also keep the sides open where the site allows. We show the options at the survey; call 0302 4001063 to arrange it.',

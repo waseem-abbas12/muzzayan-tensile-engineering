@@ -803,6 +803,11 @@ export const GUIDES: Record<string, PageGuideDef> = {
         answer:
           'Saada pani aur naram brush se saal mein chand dafa dhoyein, monsoon se pehle nikasi saaf karein, aur fabric dheela lage to tension check karwayein.',
       },
+      {
+        question: 'Survey mein kya dekha jata hai?',
+        answer:
+          'Engineer site ki photo, area, clear height, columns ki possible jagah aur drainage ka rukh dekhta hai. Ye maloomat ke baad written quotation banti hai, jis mein layout likha hota hai.',
+      },
     ],
   },
 

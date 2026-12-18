@@ -636,6 +636,16 @@ export const MORE_TOPICS: TopicDef[] = [
       },
       {
         kind: 'links',
+        h2: 'PVC fabric shade kahan kahan lagta hai',
+        links: [
+          ['/car-parking-shades', 'Car parking shades for cars and driveways'],
+          ['/car-porch-shades', 'Car porch shades for the front of the house'],
+          ['/industrial-sheds', 'Industrial sheds for factories and godowns'],
+          ['/blog/house-entrance-gate-canopy', 'Gate canopy for a house entrance'],
+        ],
+      },
+      {
+        kind: 'links',
         h2: 'Related',
         links: [
           ['/car-parking-shades-lahore', 'PVC car parking shades in Lahore'],

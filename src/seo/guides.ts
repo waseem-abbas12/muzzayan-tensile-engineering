@@ -361,8 +361,34 @@ export const GUIDES: Record<string, PageGuideDef> = {
           { label: 'Car parking shade size guide', href: '/blog/car-parking-shade-size-guide' },
         ],
       },
+      {
+        h2: 'Tensile parking shed or steel sheet shed in Islamabad?',
+        paras: [
+          'Both are a steel frame with a different roof, so compare how each roof handles sun, rain, hail and wind on your own plot. A tensioned PVC fabric roof is waterproof and heat proof, sheds water on a clear slope and can be shaped to the house front; a flat sheet roof can radiate heat onto the car in summer.',
+        ],
+        bullets: [
+          'Hail and Margalla gusts: ask how the fabric is tensioned and what foundation and anchor bolts the quotation includes.',
+          'Summer heat: ask the roof colour and finish, since light colours reflect more sun.',
+          'Quotation: it should name the fabric, steel sections, paint and foundation so two offers compare like for like.',
+        ],
+        links: [
+          { label: 'Can tensile shades survive storms?', href: '/blog/can-tensile-shades-survive-storms' },
+          { label: 'Tensile structures in Islamabad', href: '/tensile-structures-islamabad' },
+          { label: 'Pole parking shed guide', href: '/blog/pole-parking-shed-guide' },
+        ],
+      },
     ],
     faqs: [
+      {
+        question: 'What is a tensile parking shed in Islamabad?',
+        answer:
+          'A tensile parking shed is a steel frame with a tensioned PVC coated fabric roof that is waterproof and heat proof. It suits Islamabad because the sloped, tight fabric sheds rain and hail, and our engineer checks the wall, ground and wind at a free site survey before the design is fixed.',
+      },
+      {
+        question: 'Islamabad ke ghar ke liye tensile shed behtar hai ya sheet wala shed?',
+        answer:
+          'Agar halka rang, achi shape aur kam garmi chahiye to PVC tensile fabric shed theek rehta hai. Survey mein engineer deewar, driveway aur Margalla ki hawa ka rukh dekh kar batata hai ke aap ki jagah ke liye kaun sa design sahi hai.',
+      },
       {
         question: 'Parking shed ya parking shade mein kya farq hai?',
         answer:

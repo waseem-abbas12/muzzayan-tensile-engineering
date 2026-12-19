@@ -89,3 +89,4 @@
 2026-12-18: new: https://www.muzzayantensileengineering.com/blog/house-entrance-gate-canopy https://www.muzzayantensileengineering.com/blog/cattle-mandi-shade-guide https://www.muzzayantensileengineering.com/blog/factory-loading-bay-canopy (daily content: queue items 147-149; 6 sections, 3 FAQs incl. 1 Roman Urdu each, 4 links; no prices)
 2026-12-18: refreshed: https://www.muzzayantensileengineering.com/pvc-fabric-shades (use-case links H2; queue 7) https://www.muzzayantensileengineering.com/tensile-structures-lahore (survey FAQ; queue 11)
 2026-12-18 daily-kw car parking shade level B https://www.muzzayantensileengineering.com/car-parking-shades-multan
+2026-12-19 competitor-review tensile structure | car porch shade lahore | industrial shed lahore | parking sheds in lahore

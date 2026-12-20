@@ -232,6 +232,17 @@ export const TOPICS: TopicDef[] = [
       },
       {
         kind: 'section',
+        h2: 'Car parking shade ke fayde',
+        items: [
+          'Dhoop: shade parked gaari ko seedhi dhoop se bachata hai.',
+          'Barish: PVC fabric waterproof hai, isliye paani gaari ke upar nahi girta.',
+          'Gaari ki hifazat: dhool, patte aur gir ne wali cheezon se bachav.',
+          'Jagah ka behtar istemal: driveway, porch ya boundary wall ke saath layout banta hai.',
+        ],
+      },
+      { kind: 'links', h2: 'Agla qadam', links: [['/cantilever-car-parking-shades', 'Cantilever car parking shades'], ['/car-parking-shade-price', 'Car parking shade cost guide'], ['/car-parking-shed-size-calculator', 'Car parking shed size calculator']] },
+      {
+        kind: 'section',
         h2: 'Car parking shed types: fabric, cantilever or sheet roof',
         paras: [
           'A PVC tensile fabric shed is light, waterproof and keeps the space underneath cooler than a bare metal roof. A cantilever shed has no posts in front of the car, which suits narrow gates and wide doors. A steel frame with a polycarbonate or metal sheet roof is a common alternative, but it can be louder in rain and hotter underneath. A wall-mounted shed uses the boundary or house wall for one side, so it needs fewer posts if the wall is sound.',
@@ -268,6 +279,7 @@ export const TOPICS: TopicDef[] = [
       { kind: 'links', h2: 'Guides', links: [['/car-parking-shed-size-calculator', 'Parking shed size calculator'], ['/blog/car-parking-shade-size-guide', 'Car parking shade size guide'], ['/blog/apartment-society-parking-shade-guide', 'Shades for apartment and society parking'], ['/blog/car-showroom-parking-shade-guide', 'Shades for car showrooms'], ['/projects', 'Our projects'], ['/car-parking-shade-price', 'What decides the price'], ['/cantilever-car-parking-shades', 'Cantilever vs 4-post shades'], ['/engineering', 'PVC vs PVDF vs HDPE fabric']] },
     ],
     faqs: [
+      { question: 'Car parking shade ke liye free survey kab karwayein?', answer: 'Survey tab karwayein jab gate, wall ya driveway ka rukh tay karna ho. Survey mein measurements hote hain aur uske baad likhit quotation milta hai.' },
       ...pick([faqByQ(PRICE_FAQ), faqByQ(CANTI_FAQ), faqByQ(FABRIC_FAQ)]),
       { question: 'Parking shade ki dekh bhaal kaise karein?', answer: 'Periodic safai se fabric saaf rehta hai, tension aur bolts ki jaanch se dheeli jagah pakdi jati hai, aur drainage khula rakhna paani ko rokta hai. Tafseel maintenance guide mein hai.' },
       {
@@ -306,6 +318,18 @@ export const TOPICS: TopicDef[] = [
       { kind: 'links', h2: 'Learn more', links: [['/blog/what-is-a-tensile-structure', 'What is a tensile structure?'], ['/pvc-fabric-shades', 'PVC fabric shades'], ['/blog/pvc-tensile-shade-explained', 'PVC tensile shade'], ['/blog/pvc-vs-pvdf-lifespan', 'PVC vs PVDF lifespan'], ['/blog/tensile-shed-kya-hai-urdu', 'tensile shed kya hai']] },
       {
         kind: 'section',
+        h2: 'Tensile structure banwane se pehle kya tay karein',
+        items: [
+          'Use: car parking, porch, entrance, walkway ya event area. Use se shape tay hoti hai.',
+          'Span aur height: khuli jagah ki lambai, chaurai aur unchai naap kar bhejein.',
+          'Fabric: PVC ya PVDF, jo dhoop aur barish ke hisaab se munasib ho.',
+          'Steel frame aur footings: frame aur foundation mitti aur load ke hisaab se design hote hain.',
+          'Free site survey aur written quotation: survey ke baad likhit quotation milta hai.',
+        ],
+      },
+      { kind: 'links', h2: 'Mazeed parhein', links: [['/car-porch-shades', 'Car porch shades'], ['/blog/house-entrance-gate-canopy', 'Tensile canopy for a house entrance gate']] },
+      {
+        kind: 'section',
         h2: 'Tensile shades for car parking and porches',
         paras: [
           'A tensile shade is the smaller, common form of a tensile structure: tensioned fabric on a steel frame, built for cars, porches and walkways. It uses the same fabric and steel principles as a large membrane roof, scaled to a driveway or an entrance.',
@@ -324,6 +348,7 @@ export const TOPICS: TopicDef[] = [
       },
     ],
     faqs: [
+      { question: 'Tensile structure ka design kaun dekhta hai?', answer: 'Design ke liye steel frame, fabric aur foundation ko ek saath dekha jata hai. MTE ki engineering team free site survey ke baad design aur likhit quotation deti hai.' },
       ...pick([faqByQ(FABRIC_FAQ), faqByQ(AFFECTS_FAQ)]),
       {
         question: 'Tensile structure kin jagahon par lagta hai?',

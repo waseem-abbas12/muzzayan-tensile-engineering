@@ -93,3 +93,4 @@
 2026-12-19: new: https://www.muzzayantensileengineering.com/blog/shopfront-tensile-canopy https://www.muzzayantensileengineering.com/blog/factory-shed-cooling-ventilation https://www.muzzayantensileengineering.com/blog/overhead-crane-shed-design (daily content: queue items 140, 142, 144; 6 sections, 3 FAQs incl. 1 Roman Urdu each, 3-4 links; no prices; queue 141 skipped as duplicate of house-entrance-gate-canopy)
 2026-12-19: refreshed: https://www.muzzayantensileengineering.com/car-porch-shades (new H2 coverage plan + 2 newer links + FAQ; queue 1) https://www.muzzayantensileengineering.com/car-parking-shades (new H2 care section + 2 links + Roman Urdu FAQ; queue 2)
 2026-12-19 daily-kw tensile shed / parking shed level A https://www.muzzayantensileengineering.com/car-parking-shades-islamabad
+2026-12-20 competitor-review tensile shade, tensile shade lahore, tensile shade islamabad, car parking shade

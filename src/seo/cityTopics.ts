@@ -185,6 +185,20 @@ export const CITY_TOPICS: TopicDef[] = [
     blocks: [
       {
         kind: 'section',
+        h2: 'What is a tensile shade, and does it suit Peshawar?',
+        paras: [
+          'A tensile shade is a roof made of PVC coated fabric pulled tight over a steel frame, so it sheds rain, blocks direct sun and stays light. For Peshawar it suits well when the fabric has a clear slope and the frame is anchored for gusty wind, because hail, wind and rain are the conditions that test it, more than sun.',
+          'Compared with a flat metal sheet roof, a tight fabric roof is lighter on the frame and quieter in rain, and its curved or sloped shape lets water and small hail run to a low edge instead of sitting on the roof. It is not hail-proof: very large hail can damage any roof, so we judge each plot and explain the limits openly at the survey.',
+        ],
+        items: [
+          'Fabric: international grade PVC, waterproof and heat proof, welded and tensioned to the pattern.',
+          'Frame: steel, primed and painted, with footings and anchor bolts sized for the wind exposure of your plot.',
+          'Shape: a sloped or curved roof with a defined low edge, never a flat, slack sheet.',
+          'Cover: homes, offices, clinics, schools and shop frontages, wall-mounted, cantilever or multi-bay.',
+        ],
+      },
+      {
+        kind: 'section',
         h2: 'Planning a shed for hail, wind and rain',
         paras: [
           'Storms in Peshawar can arrive quickly, so the shade is judged on the worst afternoon, not the average one. The three things that matter most are how tight the fabric is, how steeply it falls and how well the frame is anchored.',
@@ -264,12 +278,22 @@ export const CITY_TOPICS: TopicDef[] = [
           ['/blog/monsoon-shade-checklist', 'Monsoon shade checklist'],
           ['/car-parking-shed-size-calculator', 'Parking shed size calculator'],
           ['/car-parking-shades-islamabad', 'Car parking shades in Islamabad'],
+          ['/tensile-structures-islamabad', 'Tensile shade structures in Islamabad'],
+          ['/tensile-structures-lahore', 'Tensile shade structures in Lahore'],
           ['/car-parking-shades-rawalpindi', 'Car parking shades in Rawalpindi'],
           ['/car-parking-shade-price', 'What decides the price'],
         ],
       },
     ],
     faqs: [
+      {
+        question: 'What is a tensile shade and is it good for Peshawar weather?',
+        answer: 'A tensile shade is a tight PVC coated fabric roof on a steel frame. It suits Peshawar when the roof has a clear slope, the fabric is properly tensioned and the footings are sized for gusty wind. Call 0302 4001063 for a free site survey.',
+      },
+      {
+        question: 'Peshawar mein tensile shade kitne arse tak chalta hai aur kis cheez par depend karta hai?',
+        answer: 'Ye fabric ki quality, tension, frame ke footings aur dekh-bhal par depend karta hai. Hamara structure warranty up to 15 years hai, exact terms quotation mein likhi hoti hain. Free survey ke liye 0302 4001063 par call/WhatsApp karein.',
+      },
       {
         question: 'Is a lighter fabric a good idea for Peshawar summers?',
         answer: 'Yes. Summers are hot and dry, and a lighter or mid-tone fabric reflects more sunlight than a dark one. Slope for rain and hail still comes first, and we explain the trade-off at the survey. Call 0302 4001063 for a site visit arrangement.',

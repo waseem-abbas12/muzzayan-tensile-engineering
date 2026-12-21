@@ -93,6 +93,24 @@ export const TOPICS: TopicDef[] = [
           'Extras such as LED lighting or rainwater gutters.',
         ],
       },
+      {
+        kind: 'bullets',
+        h2: 'Parking shade lene se pehle kya poochein',
+        items: [
+          'Kitni gaariyan aur kitne bays chahiye: 1, 2 ya 3 cars ke hisab se size tay hoti hai.',
+          'Sabse lambi gaari ki height, taake gate aur shade ke neeche clearance theek rahe.',
+          'Kaunsi taraf dhoop aur hawa aati hai, aur barish ka pani kahan jayega.',
+          'Free site survey aur written quotation, jis mein fabric, steel aur scope likha ho.',
+        ],
+      },
+      {
+        kind: 'links',
+        h2: 'Size aur Islamabad ke liye',
+        links: [
+          ['/blog/car-parking-shade-size-guide', 'Car parking shade size guide'],
+          ['/car-parking-shades-islamabad', 'Car parking shades Islamabad'],
+        ],
+      },
       { kind: 'cityPrices', h2: 'Fabric options and how long they last', intro: 'We use international-grade, heat proof and waterproof fabric. Lifespan and warranty by grade:', cities: ['lahore'] },
       {
         kind: 'text',
@@ -124,6 +142,10 @@ export const TOPICS: TopicDef[] = [
       {
         question: 'What does the written quotation from MTE include?',
         answer: 'It lists the covered area, the fabric grade, the steel specification and the scope of work, so you can compare it line by line with other quotations.',
+      },
+      {
+        question: 'Parking shade lene se pehle sab se zaroori kya hai?',
+        answer: 'Gaariyon ki tadaad aur bays ki size, sabse lambi gaari ki height, aur barish ka pani kahan jayega. Ye sab free survey mein dekhe jaate hain, phir likhi hui quotation milti hai.',
       },
     ],
   },
@@ -780,6 +802,8 @@ export const MORE_TOPICS: TopicDef[] = [
           ['/blog/tensile-shade-maintenance-guide', 'Tensile Shade Maintenance Guide'],
           ['/blog/car-shade-approval-dha-lda-cda', 'Do You Need DHA, LDA or CDA Approval?'],
           ['/blog/car-parking-shades-for-commercial-buildings', 'Parking Shades for Plazas, Hospitals & Societies'],
+          ['/blog/factory-shed-roof-leak-repair', 'Factory Shed Roof Leak Repair'],
+          ['/blog/rooftop-parking-shade-plaza', 'Rooftop Parking Shade for Plazas'],
           ['/blog/what-is-a-tensile-structure', 'What Is a Tensile Structure?'],
           ['/blog/peb-vs-conventional-steel-vs-rcc-sheds', 'PEB vs Conventional Steel vs RCC'],
           ['/blog/dairy-farm-shed-design-guide', 'Dairy Farm Shed Design Guide'],

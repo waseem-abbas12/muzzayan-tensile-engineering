@@ -98,3 +98,6 @@
 2026-12-20: refreshed: https://www.muzzayantensileengineering.com/tensile-structures (buying-guide H2 + 2 links + FAQ; queue 1) https://www.muzzayantensileengineering.com/car-parking-shades (benefits H2 + 3 links + survey FAQ; queue 2)
 2026-12-20 daily-kw tensile shade level B https://www.muzzayantensileengineering.com/car-parking-shades-peshawar
 2026-12-21 competitor-review car parking shades lahore, car parking shades islamabad, parking shed price in pakistan, pvc fabric shade
+2026-12-21 daily-content: queue 152, 154 (new); 1, 3 (refresh); poultry (110) skipped, service not confirmed
+2026-12-21: new: https://www.muzzayantensileengineering.com/blog/factory-shed-roof-leak-repair https://www.muzzayantensileengineering.com/blog/rooftop-parking-shade-plaza (daily content: 6 sections, 3 FAQs incl. 1 Roman Urdu each, 3-4 links; no prices)
+2026-12-21: refreshed: https://www.muzzayantensileengineering.com/car-parking-shade-price (new H2 'Parking shade lene se pehle' + links + Roman Urdu FAQ; queue 1) https://www.muzzayantensileengineering.com/car-parking-shades-islamabad (new survey H2; queue 3, partial)

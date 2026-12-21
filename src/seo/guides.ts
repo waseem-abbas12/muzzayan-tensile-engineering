@@ -107,6 +107,24 @@ export const GUIDES: Record<string, PageGuideDef> = {
         links: [{ label: 'Car parking shed size calculator', href: '/car-parking-shed-size-calculator' }],
       },
       {
+        h2: 'How big should a car parking shade in Lahore be?',
+        paras: [
+          'For one car plan about 3 m wide and 5.5 m deep; for two cars about 5.5 to 6 m wide and 5.5 m deep. Add overhang on the open side and keep clear height at 2.4 to 2.7 m on the low side so SUVs and vans fit under the fabric. Your driveway, gate and wall decide the final layout at the free site survey.',
+        ],
+        bullets: [
+          '1 car: a wall mounted shade (no posts) if the house wall is sound, otherwise a slim 2-post frame.',
+          '2 cars: a cantilever with posts on one side so both doors open freely, or a 4-post frame on an open lawn.',
+          '3 or more cars: a cantilever row with posts along the back, or a double-side shade from a central spine for plazas and offices.',
+          'Bikes and rickshaws: a separate low bay at the side keeps car doors clear.',
+          'Slope and drainage: always toward the lawn or a drain, never toward the gate or the neighbour’s wall.',
+        ],
+        links: [
+          { label: 'Car parking shade size guide', href: '/blog/car-parking-shade-size-guide' },
+          { label: 'Car parking shed size calculator', href: '/car-parking-shed-size-calculator' },
+          { label: 'Cantilever car parking shades', href: '/cantilever-car-parking-shades' },
+        ],
+      },
+      {
         h2: 'How a car parking shade project runs in Lahore',
         bullets: [
           `Call or WhatsApp ${PHONE}. We book a free site survey anywhere in Lahore.`,
@@ -158,6 +176,10 @@ export const GUIDES: Record<string, PageGuideDef> = {
       },
     ],
     faqs: [
+      {
+        question: 'Lahore mein 2 gaariyon ke liye car parking shade kitna bara chahiye?',
+        answer: 'Do gaariyon ke liye aam tor par takreeban 5.5 se 6 meter chaura aur 5.5 meter gehra shade chahiye, aur khuli taraf thora overhang. Aap ke gate aur driveway ke hisaab se final naap free site survey mein confirm hoti hai. Call 0302 4001063.',
+      },
       {
         question: 'Is a tensile parking shed better than a chadar (metal sheet) shed in Lahore?',
         answer: 'For car parking it usually is: coated PVC fabric is waterproof, does not rust and is much quieter than metal sheet in rain. A chadar shed can still suit a store or workshop, so tell us what will sit under the roof at the free survey.',

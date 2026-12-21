@@ -305,6 +305,17 @@ export const GUIDES: Record<string, PageGuideDef> = {
         ],
       },
       {
+        h2: 'Islamabad mein survey kaise hota hai',
+        paras: [
+          'Survey ke liye hamari team G-12/4 workshop se Islamabad ke ghar ya plaza par aati hai, aur ye bilkul free hai. Hum driveway ki chaurai aur lambai, gate ka khulna, gaari ki height aur barish ka pani kahan jayega, sab naap kar dekhte hain.',
+          'Survey ke baad aapko likhi hui quotation milti hai, jis mein fabric, steel ki spec aur kaam ka scope shamil hota hai, taake aap dusri quotations ke saath line by line muqabla kar sakein.',
+        ],
+        links: [
+          { label: 'What decides the price', href: '/car-parking-shade-price' },
+          { label: 'Tensile structures Islamabad', href: '/tensile-structures-islamabad' },
+        ],
+      },
+      {
         h2: 'Before the survey: what to measure at an Islamabad house',
         paras: [
           'A few measurements before our visit make the first drawing much closer to final. Measure the driveway width wall to wall, the depth from the gate to the porch or house wall, and the gate opening and swing. Note where the main drain, gas meter, water tank and any underground lines run, because cantilever columns sit at the back and their footings go deep.',

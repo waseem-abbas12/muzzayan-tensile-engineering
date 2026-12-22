@@ -582,8 +582,51 @@ export const GUIDES: Record<string, PageGuideDef> = {
           { label: 'Old shade? Fabric replacement guide', href: '/blog/tensile-fabric-replacement-guide' },
         ],
       },
+      {
+        h2: 'Which parking shed suits a Rawalpindi car: tensile, cantilever or pole shed?',
+        paras: [
+          'For most Rawalpindi homes and shops, a tensile parking shed (a steel frame with a tensioned PVC fabric roof) is the better fit, because it reflects more sun than a metal sheet roof, sheds rain and hail when it is sloped and tight, and can be shaped around a narrow plot. A pole parking shed still makes sense for a workshop, a farmhouse or a long row of vehicles where the lowest covered area matters more than the look.',
+          'Whatever the name, these are the buyer questions that decide the design:',
+        ],
+        bullets: [
+          'Width and depth of the space, and how many cars, SUVs or vans must fit with room to open the doors.',
+          'Height of the tallest vehicle, so posts and the low edge of the roof never get in the way.',
+          'Cantilever (one side of posts, open driveway) or four-post: a cantilever keeps the entry free, a four-post suits an open yard.',
+          'Rain and hail: a visible slope and a clear water outlet, so water does not run onto the gate, the wall or the neighbour.',
+          'Wind: footings and anchor bolts sized for gusts on an open plot, not only for the weight of the roof.',
+          'Summer heat: light fabric colours, a high roof and a gap at the top so hot air can leave.',
+          'Society rules: in Bahria Town, DHA or Askari housing, ask the society office about roof height, colour and boundary distance before the survey.',
+        ],
+        links: [
+          { label: 'Cantilever car parking shades', href: '/cantilever-car-parking-shades' },
+          { label: 'Car parking shade size guide', href: '/blog/car-parking-shade-size-guide' },
+          { label: 'Pole parking shed guide', href: '/blog/pole-parking-shed-guide' },
+          { label: 'Car parking shades in Islamabad', href: '/car-parking-shades-islamabad' },
+          { label: 'Free car parking shed size calculator', href: '/car-parking-shed-size-calculator' },
+        ],
+      },
+      {
+        h2: 'What to have ready before the Rawalpindi site survey',
+        bullets: [
+          'Photos of the driveway, gate and nearby walls, and a rough width and depth.',
+          'The number and type of vehicles, including any van or double-cabin that is taller than a car.',
+          'The side where rain or sun hits hardest and where water can safely run off.',
+          'Any society rule or boundary limit you already know about.',
+        ],
+        paras: [
+          `Send these on WhatsApp to ${PHONE}. We fabricate at our Islamabad workshop, survey free and give a written quotation after the visit.`,
+        ],
+      },
     ],
     faqs: [
+      {
+        question: 'Tensile parking shed aur sheet wala shed mein kya farq hai?',
+        answer: 'Tensile shed mein steel frame par tension wala PVC fabric lagta hai jo dhoop zyada wapas karta hai aur driveway ki shape ke mutabiq banta hai. Sheet shed workshop ya store ke liye theek hai. Free survey par engineer aap ki jagah dekh kar tay karta hai.',
+      },
+      {
+        question: 'Which car parking shed is best for Rawalpindi weather?',
+        answer: `A sloped, tightly tensioned PVC tensile shed on a steel frame with strong footings suits Rawalpindi: it handles summer sun, rain and the occasional hail, and a gutter keeps the driveway dry. Call ${PHONE} for a free survey.`,
+      },
       {
         question: 'Rawalpindi mein car shed ka survey free hai?',
         answer: `Ji haan. Rawalpindi mein kahin bhi site survey free hai. Call ya WhatsApp karein: ${PHONE}.`,

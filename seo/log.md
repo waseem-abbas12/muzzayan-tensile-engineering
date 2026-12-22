@@ -104,3 +104,4 @@
 2026-12-21 daily-kw car parking shade level A https://www.muzzayantensileengineering.com/car-parking-shades-lahore
 
 2026-12-22 competitor-review tensile structure, car porch shade lahore, industrial shed lahore, parking sheds in lahore
+2026-12-22 refreshed: https://www.muzzayantensileengineering.com/tensile-structures-islamabad (meta description rewritten to fit 160 chars with free survey + written quotation; queue 4) https://www.muzzayantensileengineering.com/car-parking-shades-lahore (link to car-parking-shade-price added; queue 3)

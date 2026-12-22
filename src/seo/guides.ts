@@ -37,6 +37,7 @@ export const GUIDES: Record<string, PageGuideDef> = {
           { label: 'Pole parking shed: 2-post vs 4-post', href: '/blog/pole-parking-shed-guide' },
           { label: 'Tensile shade maintenance guide', href: '/blog/tensile-shade-maintenance-guide' },
           { label: 'Car parking sheds in Islamabad', href: '/car-parking-shades-islamabad' },
+          { label: 'Car parking shade price', href: '/car-parking-shade-price' },
         ],
       },
       {

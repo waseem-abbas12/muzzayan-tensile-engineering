@@ -45,7 +45,7 @@ export const SERVICE_LOCAL: Record<string, Record<string, ServiceLocal>> = {
     },
     islamabad: {
       description:
-        'Tensile roofs and canopies in Islamabad from our G-12/4 workshop, designed for heavy rain, hail and Margalla wind. Heat proof, waterproof fabric.',
+        'Tensile roofs and canopies in Islamabad from our G-12/4 workshop. Free site survey and written quotation; heat proof PVC fabric.',
       lead: `Islamabad asks different things of a tensile roof than Lahore does. Summers are milder, but rain is heavier, spring hail is a real risk and gusts come down off the Margalla Hills. Our Islamabad workshop at ${ISB_WS} builds for the capital, so the steelwork and installation crew are local.`,
       needsTitle: 'What an Islamabad site needs from a tensile roof',
       needs: [

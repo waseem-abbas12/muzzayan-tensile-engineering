@@ -190,6 +190,14 @@ export const ARTICLES: TopicDef[] = [
         ],
         after: [`Send your measurements and photos to ${phone} and we will reply with a design suggestion and estimate.`],
       },
+      {
+        kind: 'section',
+        h2: 'Size tay hone ke baad',
+        paras: [
+          `Jab size pata chal jaye, to ${phone} par call ya WhatsApp karein. Hum free site survey karte hain: measurements, gate aur overhead rukawatein dekh kar written quotation diya jata hai, jis mein size aur design ki tafseel likhi hoti hai.`,
+        ],
+      },
+      { kind: 'links', h2: 'Agle qadam', links: [['/car-parking-shed-size-calculator', 'Car parking shed size calculator'], ['/car-parking-shades-lahore', 'Car parking shades in Lahore'], ['/car-parking-shades-islamabad', 'Car parking shades in Islamabad']] },
       { kind: 'links', h2: 'Related', links: [['/car-parking-shade-price', 'What decides the price'], ['/blog/car-parking-shade-designs-pakistan', '7 car parking shade designs']] },
     ],
     faqs: has([faq('What information do I need to provide?'), faq('Do you visit the site before quoting?'), { question: 'How many cars fit under one car parking shade?', answer: 'One shade bay of about 3 m × 5.5 m fits 1 car, a 5.5 m × 5.5 m shade fits 2 cars, an 11 m × 5.5 m shade with 2 bays fits 4 cars, and a 15 m × 11 m double-row shade fits 10 cars. These are the typical sizes in the table above, and the final size depends on your vehicles and space.' }]),

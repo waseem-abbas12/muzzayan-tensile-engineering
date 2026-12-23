@@ -1540,6 +1540,19 @@ addSections('/tensile-structures-lahore', [
     links: [L('Car shade installation process', '/blog/car-shade-installation-process'), L('Industrial sheds', '/industrial-sheds')],
   },
 ]);
+addSections('/tensile-structures-lahore', [
+  {
+    h2: 'Tensile structure kahan kahan lagta hai',
+    paras: [
+      'Car parking shade: gaadiyon ke liye, jahan roof sun aur barish se gaadi ko bachaye.',
+      'Car porch shade: ghar ke samne ka chhota shade, gate aur entry ke liye.',
+      'PVC fabric shades: waterproof aur heat proof international grade PVC fabric wale shades.',
+      'Cantilever parking: ek taraf se support, beech ka bay khula rahe.',
+      'Islamabad tensile page: Islamabad ke liye tensile structures, G-12/4 workshop se survey.',
+    ],
+    links: [L('Car parking shades', '/car-parking-shades'), L('Car porch shades', '/car-porch-shades'), L('PVC fabric shades', '/pvc-fabric-shades'), L('Cantilever car parking shades', '/cantilever-car-parking-shades'), L('Tensile structures Islamabad', '/tensile-structures-islamabad')],
+  },
+]);
 addFaqs('/tensile-structures-lahore', [
   {
     question: 'Factory ke delivery gate ya loading bay par tensile canopy lag sakti hai?',

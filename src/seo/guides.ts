@@ -478,6 +478,24 @@ export const GUIDES: Record<string, PageGuideDef> = {
   '/car-parking-shades-karachi': {
     sections: [
       {
+        h2: 'What is a tensile shade, and does it suit Karachi?',
+        paras: [
+          'A tensile shade is a roof of PVC coated fabric pulled tight over a steel frame. It keeps direct sun and rain off cars, bikes and walkways, and because the fabric is light, the frame can be slim with fewer posts. It suits Karachi when the frame is protected against salt air and the fabric is tensioned and sloped so sea breezes do not make it flap and rinse water does not sit on it.',
+          'Compared with a flat metal sheet roof, a tight fabric roof is lighter on the frame, quieter in rain and easier to rinse. It is not a solid concrete roof, so in severe storms it depends on correct tension and anchoring, and we explain how your site\'s exposure affects the design at the survey.',
+        ],
+        bullets: [
+          'Fabric: international grade PVC, waterproof and heat proof, welded and tensioned to the pattern.',
+          'Frame: steel with a corrosion-resistant coating system and fixings chosen for coastal air.',
+          'Shape: a sloped or curved roof with a defined low edge, never a flat or slack sheet.',
+          'Cover: house frontages, apartment lanes, offices, showrooms and staff parking.',
+        ],
+        links: [
+          { label: 'Tensile shade structures in Lahore', href: '/tensile-structures-lahore' },
+          { label: 'Tensile shade structures in Islamabad', href: '/tensile-structures-islamabad' },
+          { label: 'What is a tensile structure?', href: '/blog/what-is-a-tensile-structure' },
+        ],
+      },
+      {
         h2: 'What salt air and humidity do to a parking shed',
         paras: [
           'Near the sea the air carries fine salt and a lot of moisture. On a car parking shed the damage starts at the steel: salt settles on the frame, damp keeps it wet overnight, and any scratch or weak spot in the coating becomes the first place rust appears. The fabric itself is not what rusts, so a shed in a coastal city is mostly won or lost on the frame, the coating and the fixings.',
@@ -539,6 +557,16 @@ export const GUIDES: Record<string, PageGuideDef> = {
       },
     ],
     faqs: [
+      {
+        question: 'What is a tensile shade and is it suitable for Karachi?',
+        answer:
+          'A tensile shade is a tight PVC coated fabric roof on a steel frame. It suits Karachi when the frame has a corrosion-resistant coating with fixings chosen for coastal air, and the roof has a clear slope and proper tension for sea breezes. Call 0302 4001063 for a free site survey.',
+      },
+      {
+        question: 'Karachi mein tensile shade ke liye kaun si cheez sab se zaroori hai?',
+        answer:
+          'Frame ki corrosion protection, fixings, roof ka dhalwan aur fabric ki tension. Photos WhatsApp karein: 0302 4001063, design survey se pehle suggest ho jata hai aur survey free hai.',
+      },
       {
         question: 'Will a car parking shed rust near the sea in Karachi?',
         answer:

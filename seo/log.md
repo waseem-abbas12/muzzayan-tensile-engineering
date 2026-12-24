@@ -110,3 +110,4 @@
 2026-12-23 daily-content: refreshed: https://www.muzzayantensileengineering.com/tensile-structures-lahore (new H2 'Tensile structure kahan kahan lagta hai' with 5 linked lines; queue 1) https://www.muzzayantensileengineering.com/blog/car-parking-shade-size-guide (new 'Size tay hone ke baad' section + 'Agle qadam' links to calculator, Lahore and Islamabad pages; queue 2). No new pages: no distinct buyer-question items left in queue; sprint caps at 2 pages/day.
 2026-12-23 daily-kw tensile shade level B https://www.muzzayantensileengineering.com/car-parking-shades-karachi
 2026-12-24 weekly-review: queue items added (car-parking-shade-price owner decision, home meta review, size-guide H2). No page changed this run.
+2026-12-24 competitor-review car parking shades lahore, car parking shades islamabad, parking shed price in pakistan, pvc fabric shade

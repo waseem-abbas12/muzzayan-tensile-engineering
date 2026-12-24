@@ -380,6 +380,20 @@ export const CITY_TOPICS: TopicDef[] = [
       },
       {
         kind: 'section',
+        h2: 'Heat, dust and monsoon rain: what a Faisalabad parking shade must handle',
+        paras: [
+          'A car parking shade in Faisalabad has three jobs: cut the summer sun on cars and staff, shed monsoon rain without pooling, and stay tight when dust-laden wind pushes on the fabric. The frame and footings are sized for that wind load, and the fabric is tensioned so it never flaps or sags.',
+          'For heat, a light fabric colour reflects more sun, and an open gap between the roof edge and any wall lets hot air escape instead of trapping it over the cars. For rain, the roof needs a clear slope to a low edge, with the water released to a drain or a gutter, never across a walkway or a loading lane. In a dusty yard a smooth, coated PVC fabric washes clean with plain water, so we avoid designs with deep folds where dust collects.',
+        ],
+        items: [
+          'Wind: footings and anchor bolts are checked for uplift, and posts are kept out of truck turning paths.',
+          'Rain: slope toward a drain, with the low edge pointing away from gates and walkways.',
+          'Hail and storms: a tight, sloped roof sheds hail; loose fabric is the usual weak point.',
+          'Heat: light fabric colour and open air gaps keep the area under the shade cooler.',
+        ],
+      },
+      {
+        kind: 'section',
         h2: 'Site details we need for a Faisalabad factory or office quote',
         paras: ['For a commercial or industrial quotation we need a little more than for a house. Send what you can; we will ask for the rest at the survey.'],
         items: [
@@ -426,6 +440,10 @@ export const CITY_TOPICS: TopicDef[] = [
           ['/car-parking-shed-size-calculator', 'Parking shed size calculator'],
           ['/car-parking-shades-lahore', 'Car parking shades in Lahore'],
           ['/car-parking-shade-price', 'What decides the price'],
+          ['/pvc-fabric-shades', 'PVC fabric for parking shades'],
+          ['/cantilever-car-parking-shades', 'Cantilever car parking shades'],
+          ['/blog/monsoon-shade-checklist', 'Monsoon shade checklist'],
+          ['/blog/car-parking-shade-designs-pakistan', 'Car parking shade designs in Pakistan'],
         ],
       },
     ],
@@ -451,6 +469,14 @@ export const CITY_TOPICS: TopicDef[] = [
       {
         question: 'Faisalabad mein factory ya mill ke liye parking shed ka survey kaise hota hai?',
         answer: `Aap WhatsApp par site ka naqsha ya photos aur gari-bike ki tadaad bhejein: ${PHONE}. Phir hum phone par survey ka din aur waqt tay karte hain, Lahore workshop se team aap ki site par aati hai, naap leti hai aur likhi hui quotation deti hai. Survey free hai.`,
+      },
+      {
+        question: 'Will a parking shade in Faisalabad handle summer heat, dust and monsoon rain?',
+        answer: 'Yes, if it is planned for them: a tightly tensioned, sloped PVC roof on a steel frame with wind-rated footings sheds rain, resists dust-laden gusts and gives shade, and a light fabric colour reflects more sun. We confirm slope, drainage and footings at the free survey. Call 0302 4001063.',
+      },
+      {
+        question: 'Faisalabad mein garmi aur barish ke liye car parking shade mein kya dekhna chahiye?',
+        answer: `Fabric tight ho, dhalwan paani ko drain ki taraf le jaye, footings hawa ke hisaab se hon aur halka rang garmi kam kare. Free survey ke liye ${PHONE} par call ya WhatsApp karein.`,
       },
       {
         question: 'Can the shed be extended later?',

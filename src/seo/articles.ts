@@ -171,6 +171,15 @@ export const ARTICLES: TopicDef[] = [
       },
       {
         kind: 'section',
+        h2: 'Car parking shade ka size kitna ho? 4 aur 5 seater ke liye',
+        paras: [
+          'Ek 4 car parking ke liye upar di gayi table mein size 11 m × 5.5 m diya gaya hai. Ek 5 seater gaari ya SUV ke liye bhi wahi bay kaafi hoti hai, lekin depth aur front clearance zyada rakhni chahiye, kyunki gaari ki lambai aur darwaza khulne ki jagah barhti hai.',
+          'Aap apni jagah ke measurements se pehle size check kar sakte hain; exact size free site survey mein tay hota hai.',
+        ],
+      },
+      { kind: 'links', h2: 'Apna size check karein', links: [['/car-parking-shed-size-calculator', 'Car parking shed size calculator']] },
+      {
+        kind: 'section',
         h2: 'What changes the size you need',
         items: [
           'SUVs and pickups need more depth and front clearance than small cars.',

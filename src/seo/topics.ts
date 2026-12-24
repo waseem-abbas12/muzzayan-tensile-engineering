@@ -713,6 +713,22 @@ export const MORE_TOPICS: TopicDef[] = [
         after: [`For a free survey and fabric samples, call or WhatsApp ${company.phoneFormatted}.`],
       },
       {
+        kind: 'bullets',
+        h2: 'PVC fabric shade ke fayde',
+        items: [
+          'Waterproof: barish ka pani fabric ki satah par tikta nahi, isliye chhat aur gaari dono sukhi rehti hain.',
+          'Heat proof: yeh fabric garmi ke mausam mein bhi apni kaam karne ki salahiyat rakhta hai.',
+          'International grade PVC fabric use hota hai.',
+          'Structural warranty up to 15 years, aur warranty ki shartein likhi hui quotation mein di jaati hain.',
+          'Free site survey aur written quotation: size aur fabric ka faisla pehle dekh kar kiya jaata hai.',
+        ],
+      },
+      {
+        kind: 'links',
+        h2: 'PVC fabric ki qeemat ka andaza',
+        links: [['/car-parking-shade-price', 'Car parking shade cost guide']],
+      },
+      {
         kind: 'links',
         h2: 'PVC fabric shade kahan kahan lagta hai',
         links: [
